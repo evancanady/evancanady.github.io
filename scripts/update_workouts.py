@@ -68,6 +68,11 @@ GROUPS = {
         "standing calf raise",
     ],
 }
+# Lowercase log names logged per dumbbell; weekly weight counts both.
+PER_DUMBBELL = {
+    "incline db press", "seated db shoulder press", "db shrugs",
+    "db farmer carry", "lateral raise", "lateral raises",
+}
 GROUP_OF = {name: group for group, names in GROUPS.items() for name in names}
 
 
@@ -210,7 +215,8 @@ def build(sets):
         monday = d - timedelta(days=d.weekday())
         group = GROUP_OF.get(exercise.lower(), "other")
         week_sets[monday][group] += 1
-        week_lb[monday][group] += (reps or 0) * (weight or 0)
+        dumbbells = 2 if exercise.lower() in PER_DUMBBELL else 1
+        week_lb[monday][group] += (reps or 0) * (weight or 0) * dumbbells
     weeks = []
     monday = first - timedelta(days=first.weekday())
     while monday <= last:
