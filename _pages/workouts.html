@@ -15,6 +15,7 @@ author_profile: true
 }
 .wk h2 { margin: 2.5rem 0 .25rem; padding: 0; border: 0; font-size: 1.25rem; }
 .wk h3 { margin: 0; font-size: .95rem; }
+.wk h3.wk-next { margin-top: 1.75rem; }
 .wk p.wk-sub { margin: 0 0 1rem; font-size: .8rem; color: var(--ink-2); }
 .wk-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 @media (min-width: 768px) { .wk-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
@@ -60,9 +61,13 @@ author_profile: true
   <div id="wk-lifts-table"></div>
 
   <h2>Weekly volume</h2>
-  <p class="wk-sub">Completed sets per week, all exercises.</p>
   <div class="wk-legend" id="wk-legend"></div>
+  <h3>Sets</h3>
+  <p class="wk-sub">Completed sets per week, all exercises.</p>
   <div class="wk-chart" id="wk-volume"></div>
+  <h3 class="wk-next">Weight lifted</h3>
+  <p class="wk-sub">Reps × weight for every set, in pounds. Bodyweight isn’t counted, so pull-ups and dips add only the extra weight.</p>
+  <div class="wk-chart" id="wk-weight"></div>
   <div id="wk-volume-table"></div>
 
   <h2>Consistency</h2>

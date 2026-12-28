@@ -1687,241 +1687,513 @@
  "weeks": [
   {
    "week": "2026-05-04",
-   "push": 19,
-   "pull": 16,
-   "legs": 16,
-   "other": 0
+   "sets": {
+    "push": 19,
+    "pull": 16,
+    "legs": 16,
+    "other": 0
+   },
+   "lb": {
+    "push": 13190,
+    "pull": 15105,
+    "legs": 42950,
+    "other": 0
+   }
   },
   {
    "week": "2026-05-11",
-   "push": 17,
-   "pull": 18,
-   "legs": 8,
-   "other": 0
+   "sets": {
+    "push": 17,
+    "pull": 18,
+    "legs": 8,
+    "other": 0
+   },
+   "lb": {
+    "push": 12790,
+    "pull": 17210,
+    "legs": 24440,
+    "other": 0
+   }
   },
   {
    "week": "2026-05-18",
-   "push": 20,
-   "pull": 17,
-   "legs": 16,
-   "other": 0
+   "sets": {
+    "push": 20,
+    "pull": 17,
+    "legs": 16,
+    "other": 0
+   },
+   "lb": {
+    "push": 15415,
+    "pull": 16650,
+    "legs": 43525,
+    "other": 0
+   }
   },
   {
    "week": "2026-05-25",
-   "push": 19,
-   "pull": 16,
-   "legs": 16,
-   "other": 0
+   "sets": {
+    "push": 19,
+    "pull": 16,
+    "legs": 16,
+    "other": 0
+   },
+   "lb": {
+    "push": 14045,
+    "pull": 16130,
+    "legs": 38500,
+    "other": 0
+   }
   },
   {
    "week": "2026-06-01",
-   "push": 11,
-   "pull": 13,
-   "legs": 5,
-   "other": 0
+   "sets": {
+    "push": 11,
+    "pull": 13,
+    "legs": 5,
+    "other": 0
+   },
+   "lb": {
+    "push": 8960,
+    "pull": 11815,
+    "legs": 7200,
+    "other": 0
+   }
   },
   {
    "week": "2026-06-08",
-   "push": 17,
-   "pull": 21,
-   "legs": 13,
-   "other": 0
+   "sets": {
+    "push": 17,
+    "pull": 21,
+    "legs": 13,
+    "other": 0
+   },
+   "lb": {
+    "push": 13070,
+    "pull": 24270,
+    "legs": 31785,
+    "other": 0
+   }
   },
   {
    "week": "2026-06-15",
-   "push": 16,
-   "pull": 19,
-   "legs": 13,
-   "other": 0
+   "sets": {
+    "push": 16,
+    "pull": 19,
+    "legs": 13,
+    "other": 0
+   },
+   "lb": {
+    "push": 12890,
+    "pull": 28780,
+    "legs": 28997,
+    "other": 0
+   }
   },
   {
    "week": "2026-06-22",
-   "push": 16,
-   "pull": 16,
-   "legs": 16,
-   "other": 0
+   "sets": {
+    "push": 16,
+    "pull": 16,
+    "legs": 16,
+    "other": 0
+   },
+   "lb": {
+    "push": 13520,
+    "pull": 20055,
+    "legs": 39387,
+    "other": 0
+   }
   },
   {
    "week": "2026-06-29",
-   "push": 13,
-   "pull": 22,
-   "legs": 7,
-   "other": 0
+   "sets": {
+    "push": 13,
+    "pull": 22,
+    "legs": 7,
+    "other": 0
+   },
+   "lb": {
+    "push": 10365,
+    "pull": 31235,
+    "legs": 18698,
+    "other": 0
+   }
   },
   {
    "week": "2026-07-06",
-   "push": 17,
-   "pull": 23,
-   "legs": 12,
-   "other": 0
+   "sets": {
+    "push": 17,
+    "pull": 23,
+    "legs": 12,
+    "other": 0
+   },
+   "lb": {
+    "push": 10335,
+    "pull": 18210,
+    "legs": 23370,
+    "other": 0
+   }
   },
   {
    "week": "2026-07-13",
-   "push": 17,
-   "pull": 20,
-   "legs": 8,
-   "other": 0
+   "sets": {
+    "push": 17,
+    "pull": 20,
+    "legs": 8,
+    "other": 0
+   },
+   "lb": {
+    "push": 10800,
+    "pull": 18490,
+    "legs": 18015,
+    "other": 0
+   }
   },
   {
    "week": "2026-07-20",
-   "push": 17,
-   "pull": 24,
-   "legs": 14,
-   "other": 0
+   "sets": {
+    "push": 17,
+    "pull": 24,
+    "legs": 14,
+    "other": 0
+   },
+   "lb": {
+    "push": 12445,
+    "pull": 22265,
+    "legs": 30142,
+    "other": 0
+   }
   },
   {
    "week": "2026-07-27",
-   "push": 14,
-   "pull": 13,
-   "legs": 14,
-   "other": 0
+   "sets": {
+    "push": 14,
+    "pull": 13,
+    "legs": 14,
+    "other": 0
+   },
+   "lb": {
+    "push": 10225,
+    "pull": 12930,
+    "legs": 34471,
+    "other": 0
+   }
   },
   {
    "week": "2026-08-03",
-   "push": 14,
-   "pull": 21,
-   "legs": 15,
-   "other": 0
+   "sets": {
+    "push": 14,
+    "pull": 21,
+    "legs": 15,
+    "other": 0
+   },
+   "lb": {
+    "push": 6865,
+    "pull": 19195,
+    "legs": 37234,
+    "other": 0
+   }
   },
   {
    "week": "2026-08-10",
-   "push": 12,
-   "pull": 20,
-   "legs": 16,
-   "other": 0
+   "sets": {
+    "push": 12,
+    "pull": 20,
+    "legs": 16,
+    "other": 0
+   },
+   "lb": {
+    "push": 10885,
+    "pull": 20075,
+    "legs": 34884,
+    "other": 0
+   }
   },
   {
    "week": "2026-08-17",
-   "push": 18,
-   "pull": 14,
-   "legs": 13,
-   "other": 0
+   "sets": {
+    "push": 18,
+    "pull": 14,
+    "legs": 13,
+    "other": 0
+   },
+   "lb": {
+    "push": 13715,
+    "pull": 12045,
+    "legs": 25565,
+    "other": 0
+   }
   },
   {
    "week": "2026-08-24",
-   "push": 12,
-   "pull": 23,
-   "legs": 16,
-   "other": 0
+   "sets": {
+    "push": 12,
+    "pull": 23,
+    "legs": 16,
+    "other": 0
+   },
+   "lb": {
+    "push": 9970,
+    "pull": 17385,
+    "legs": 29660,
+    "other": 0
+   }
   },
   {
    "week": "2026-08-31",
-   "push": 15,
-   "pull": 16,
-   "legs": 11,
-   "other": 0
+   "sets": {
+    "push": 15,
+    "pull": 16,
+    "legs": 11,
+    "other": 0
+   },
+   "lb": {
+    "push": 11435,
+    "pull": 11675,
+    "legs": 22955,
+    "other": 0
+   }
   },
   {
    "week": "2026-09-07",
-   "push": 15,
-   "pull": 16,
-   "legs": 5,
-   "other": 0
+   "sets": {
+    "push": 15,
+    "pull": 16,
+    "legs": 5,
+    "other": 0
+   },
+   "lb": {
+    "push": 9875,
+    "pull": 15745,
+    "legs": 7320,
+    "other": 0
+   }
   },
   {
    "week": "2026-09-14",
-   "push": 29,
-   "pull": 21,
-   "legs": 13,
-   "other": 0
+   "sets": {
+    "push": 29,
+    "pull": 21,
+    "legs": 13,
+    "other": 0
+   },
+   "lb": {
+    "push": 14080,
+    "pull": 21460,
+    "legs": 19890,
+    "other": 0
+   }
   },
   {
    "week": "2026-09-21",
-   "push": 7,
-   "pull": 9,
-   "legs": 5,
-   "other": 0
+   "sets": {
+    "push": 7,
+    "pull": 9,
+    "legs": 5,
+    "other": 0
+   },
+   "lb": {
+    "push": 6250,
+    "pull": 6640,
+    "legs": 10980,
+    "other": 0
+   }
   },
   {
    "week": "2026-09-28",
-   "push": 17,
-   "pull": 18,
-   "legs": 13,
-   "other": 0
+   "sets": {
+    "push": 17,
+    "pull": 18,
+    "legs": 13,
+    "other": 0
+   },
+   "lb": {
+    "push": 7480,
+    "pull": 15715,
+    "legs": 27700,
+    "other": 0
+   }
   },
   {
    "week": "2026-10-05",
-   "push": 19,
-   "pull": 17,
-   "legs": 7,
-   "other": 0
+   "sets": {
+    "push": 19,
+    "pull": 17,
+    "legs": 7,
+    "other": 0
+   },
+   "lb": {
+    "push": 13155,
+    "pull": 12195,
+    "legs": 13608,
+    "other": 0
+   }
   },
   {
    "week": "2026-10-12",
-   "push": 9,
-   "pull": 28,
-   "legs": 15,
-   "other": 0
+   "sets": {
+    "push": 9,
+    "pull": 28,
+    "legs": 15,
+    "other": 0
+   },
+   "lb": {
+    "push": 7875,
+    "pull": 21785,
+    "legs": 26960,
+    "other": 0
+   }
   },
   {
    "week": "2026-10-19",
-   "push": 7,
-   "pull": 11,
-   "legs": 10,
-   "other": 0
+   "sets": {
+    "push": 7,
+    "pull": 11,
+    "legs": 10,
+    "other": 0
+   },
+   "lb": {
+    "push": 10140,
+    "pull": 10920,
+    "legs": 20050,
+    "other": 0
+   }
   },
   {
    "week": "2026-10-26",
-   "push": 15,
-   "pull": 21,
-   "legs": 13,
-   "other": 0
+   "sets": {
+    "push": 15,
+    "pull": 21,
+    "legs": 13,
+    "other": 0
+   },
+   "lb": {
+    "push": 17435,
+    "pull": 21380,
+    "legs": 22835,
+    "other": 0
+   }
   },
   {
    "week": "2026-11-02",
-   "push": 15,
-   "pull": 19,
-   "legs": 5,
-   "other": 0
+   "sets": {
+    "push": 15,
+    "pull": 19,
+    "legs": 5,
+    "other": 0
+   },
+   "lb": {
+    "push": 9960,
+    "pull": 18800,
+    "legs": 10244,
+    "other": 0
+   }
   },
   {
    "week": "2026-11-09",
-   "push": 5,
-   "pull": 10,
-   "legs": 12,
-   "other": 0
+   "sets": {
+    "push": 5,
+    "pull": 10,
+    "legs": 12,
+    "other": 0
+   },
+   "lb": {
+    "push": 3810,
+    "pull": 6960,
+    "legs": 23390,
+    "other": 0
+   }
   },
   {
    "week": "2026-11-16",
-   "push": 14,
-   "pull": 22,
-   "legs": 13,
-   "other": 0
+   "sets": {
+    "push": 14,
+    "pull": 22,
+    "legs": 13,
+    "other": 0
+   },
+   "lb": {
+    "push": 16400,
+    "pull": 13725,
+    "legs": 23415,
+    "other": 0
+   }
   },
   {
    "week": "2026-11-23",
-   "push": 7,
-   "pull": 9,
-   "legs": 4,
-   "other": 0
+   "sets": {
+    "push": 7,
+    "pull": 9,
+    "legs": 4,
+    "other": 0
+   },
+   "lb": {
+    "push": 5865,
+    "pull": 5850,
+    "legs": 10295,
+    "other": 0
+   }
   },
   {
    "week": "2026-11-30",
-   "push": 19,
-   "pull": 23,
-   "legs": 21,
-   "other": 0
+   "sets": {
+    "push": 19,
+    "pull": 23,
+    "legs": 21,
+    "other": 0
+   },
+   "lb": {
+    "push": 13420,
+    "pull": 22090,
+    "legs": 42332,
+    "other": 0
+   }
   },
   {
    "week": "2026-12-07",
-   "push": 23,
-   "pull": 17,
-   "legs": 16,
-   "other": 0
+   "sets": {
+    "push": 23,
+    "pull": 17,
+    "legs": 16,
+    "other": 0
+   },
+   "lb": {
+    "push": 14490,
+    "pull": 11850,
+    "legs": 24190,
+    "other": 0
+   }
   },
   {
    "week": "2026-12-14",
-   "push": 19,
-   "pull": 17,
-   "legs": 19,
-   "other": 0
+   "sets": {
+    "push": 19,
+    "pull": 17,
+    "legs": 19,
+    "other": 0
+   },
+   "lb": {
+    "push": 15150,
+    "pull": 12700,
+    "legs": 42877,
+    "other": 0
+   }
   },
   {
    "week": "2026-12-21",
-   "push": 11,
-   "pull": 13,
-   "legs": 18,
-   "other": 0
+   "sets": {
+    "push": 11,
+    "pull": 13,
+    "legs": 18,
+    "other": 0
+   },
+   "lb": {
+    "push": 9165,
+    "pull": 11970,
+    "legs": 31285,
+    "other": 0
+   }
   }
  ]
 }

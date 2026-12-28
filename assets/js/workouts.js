@@ -7,7 +7,7 @@
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
   var GROUPS = [["push", "Push"], ["pull", "Pull"], ["legs", "Legs"], ["other", "Other"]]
-    .filter(function (g) { return data.weeks.some(function (w) { return w[g[0]] > 0; }); });
+    .filter(function (g) { return data.weeks.some(function (w) { return w.sets[g[0]] > 0; }); });
 
   // Dates are handled in UTC throughout so days never shift by time zone.
   function time(iso) { return Date.parse(iso + "T00:00:00Z"); }
@@ -208,12 +208,17 @@
 
   // --- Weekly volume ---
 
-  function drawVolume(box) {
-    var H = 220, top = 10, bottom = 22, left = 30, right = 4;
-    var c = chart(box, H, "Completed sets per week. Use the arrow keys to read each week.");
-    var totals = data.weeks.map(function (w) {
-      return GROUPS.reduce(function (n, g) { return n + w[g[0]]; }, 0);
-    });
+  function sum(parts) {
+    return GROUPS.reduce(function (n, g) { return n + parts[g[0]]; }, 0);
+  }
+
+  // field is "sets" or "lb"
+  function drawVolume(box, field, name) {
+    var H = 220, top = 10, bottom = 22, left = 34, right = 4;
+    var unit = field === "lb" ? " lb" : " sets";
+    var parts = data.weeks.map(function (w) { return w[field]; });
+    var c = chart(box, H, name + ". Use the arrow keys to read each week.");
+    var totals = parts.map(sum);
     var ys = ticks(0, Math.max.apply(null, totals), 4);
     var hi = ys[ys.length - 1];
     var slot = (c.width - left - right) / data.weeks.length;
@@ -226,18 +231,18 @@
       svg(c.root, "line", {
         x1: left, x2: c.width - right, y1: y(v), y2: y(v), stroke: v ? "var(--grid)" : "var(--axis)"
       });
-      svgText(c.root, left - 6, y(v) + 4, v, "end");
+      svgText(c.root, left - 6, y(v) + 4, v && field === "lb" ? v / 1000 + "K" : v, "end");
     });
     monthAxis(c.root, first, time(data.last), x, H - 4, c.width - left - right);
 
-    var bars = data.weeks.map(function (w, i) {
-      var g = svg(c.root, "g", {}), sum = 0;
+    var bars = parts.map(function (w, i) {
+      var g = svg(c.root, "g", {}), base = 0;
       var x0 = left + i * slot + (slot - bar) / 2;
       var shown = GROUPS.filter(function (k) { return w[k[0]] > 0; });
       shown.forEach(function (k, n) {
-        var y1 = y(sum), y0 = y(sum + w[k[0]]), last = n === shown.length - 1;
-        sum += w[k[0]];
-        if (!last) y0 += 2;                               // surface gap
+        var y1 = y(base), y0 = y(base + w[k[0]]), last = n === shown.length - 1;
+        base += w[k[0]];
+        if (!last) y0 = Math.min(y1, y0 + 2);                               // surface gap
         var r = last ? Math.min(4, bar / 2, y1 - y0) : 0; // rounded top only
         svg(g, "path", {
           d: "M" + x0 + " " + y1 + "V" + (y0 + r) + "q0 " + -r + " " + r + " " + -r +
@@ -251,9 +256,9 @@
     interact(box, c.root, data.weeks.map(function (w, i) {
       return {
         i: i, x: left + (i + 0.5) * slot, y: y(totals[i]),
-        lines: [{ text: totals[i] + " sets", strong: true }]
+        lines: [{ text: totals[i].toLocaleString("en-US") + unit, strong: true }]
           .concat(GROUPS.slice().reverse().map(function (g) {
-            return { text: String(w[g[0]]), strong: true, after: g[1], key: "var(--" + g[0] + ")" };
+            return { text: w[field][g[0]].toLocaleString("en-US"), strong: true, after: g[1], key: "var(--" + g[0] + ")" };
           }))
           .concat({ text: "Week of " + label(time(w.week), true) })
       };
@@ -346,7 +351,8 @@
     var box = el(wrap, "div", "wk-chart");
     return function () { drawLift(box, l); };
   });
-  charts.push(function () { drawVolume(byId("wk-volume")); });
+  charts.push(function () { drawVolume(byId("wk-volume"), "sets", "Completed sets per week"); });
+  charts.push(function () { drawVolume(byId("wk-weight"), "lb", "Weight lifted per week in pounds"); });
   charts.push(function () { drawCalendar(byId("wk-calendar")); });
 
   GROUPS.forEach(function (g) {
@@ -364,10 +370,10 @@
   rows.sort(function (a, b) { return a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0; });
   table(byId("wk-lifts-table"), "Show as a table", ["Date", "Lift", "Best set", "Estimated max"], rows);
   table(byId("wk-volume-table"), "Show as a table",
-    ["Week of"].concat(GROUPS.map(function (g) { return g[1]; }), "Total"),
+    ["Week of"].concat(GROUPS.map(function (g) { return g[1] + " sets"; }), "Total sets", "Weight lifted"),
     data.weeks.slice().reverse().map(function (w) {
-      var n = GROUPS.map(function (g) { return w[g[0]]; });
-      return [w.week].concat(n, n.reduce(function (a, b) { return a + b; }, 0));
+      return [w.week].concat(GROUPS.map(function (g) { return w.sets[g[0]]; }),
+        sum(w.sets), sum(w.lb).toLocaleString("en-US") + " lb");
     }));
 
   var drawnAt = 0;

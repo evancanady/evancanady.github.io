@@ -205,15 +205,20 @@ def build(sets):
         })
 
     week_sets = defaultdict(Counter)
-    for d, exercise, _, _ in sets:
+    week_lb = defaultdict(Counter)      # reps x weight; bodyweight counts as 0
+    for d, exercise, reps, weight in sets:
         monday = d - timedelta(days=d.weekday())
-        week_sets[monday][GROUP_OF.get(exercise.lower(), "other")] += 1
+        group = GROUP_OF.get(exercise.lower(), "other")
+        week_sets[monday][group] += 1
+        week_lb[monday][group] += (reps or 0) * (weight or 0)
     weeks = []
     monday = first - timedelta(days=first.weekday())
     while monday <= last:
-        c = week_sets[monday]
-        weeks.append({"week": monday.isoformat(), "push": c["push"],
-                      "pull": c["pull"], "legs": c["legs"], "other": c["other"]})
+        weeks.append({
+            "week": monday.isoformat(),
+            "sets": {g: week_sets[monday][g] for g in (*GROUPS, "other")},
+            "lb": {g: round(week_lb[monday][g]) for g in (*GROUPS, "other")},
+        })
         monday += timedelta(days=7)
 
     return {
