@@ -4,6 +4,8 @@ main:
   #   url: https://mmistakes.github.io/minimal-mistakes/about/
    - title: "Workouts"
      url: /workouts/
+   - title: "Library"
+     url: /library/
    - title: "Posts By Year"
      url: /year-archive/
    - title: "Posts by Tag"

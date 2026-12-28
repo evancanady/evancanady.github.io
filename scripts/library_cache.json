@@ -1,0 +1,5158 @@
+{
+ "100 Deadly Skills|Clint Emerson|": {
+  "status": "confident",
+  "key": "OL20042293W",
+  "title": "100 deadly skills",
+  "authors": [
+   "Clint Emerson"
+  ],
+  "year": 2015,
+  "pages": 257,
+  "cover": 14652674,
+  "lcc": [
+   "U--0225.00000000.E64 2016"
+  ]
+ },
+ "1984|George Orwell|": {
+  "status": "confident",
+  "key": "OL1168083W",
+  "title": "1984",
+  "authors": [
+   "George Orwell"
+  ],
+  "year": 1949,
+  "pages": 314,
+  "cover": 15196195,
+  "lcc": [
+   "N--0005.00000000 1949",
+   "PR-6029.00000000 R8 N5 1949",
+   "PR-6029.00000000 R8 N5 1949A",
+   "PR-6029.00000000.O79 1983",
+   "PR-6029.00000000.O79 N666 2015",
+   "PR-6029.00000000.R8",
+   "PR-6029.00000000.R8 N49 1949",
+   "PR-6029.00000000.R8 N49 1961",
+   "PR-6029.00000000.R8 N49 1977",
+   "PR-6029.00000000.R8 N49 1981",
+   "PR-6029.00000000.R8 N49 1983",
+   "PR-6029.00000000.R8 N49 1984b"
+  ]
+ },
+ "A Brief History of Time|Stephen Hawking|": {
+  "status": "confident",
+  "key": "OL1892617W",
+  "title": "A Brief History of Time",
+  "authors": [
+   "Stephen Hawking"
+  ],
+  "year": 1988,
+  "pages": 241,
+  "cover": 14829099,
+  "lcc": [
+   "QB-0981.00000000",
+   "QB-0981.00000000.H3717 2007",
+   "QB-0981.00000000.H377 1988",
+   "QB-0981.00000000.H377 1989",
+   "QB-0981.00000000.H377 1996",
+   "QB-0981.00000000.H377 1998",
+   "QB-0981.00000000.H377 2014b",
+   "QB-0981.00000000.H377 S7412 1996x",
+   "QB-0981.00000000.H37714",
+   "QB-0981.00000000.H395 2017",
+   "QC-0173.59000000 S65",
+   "QC-0173.59000000.S65"
+  ]
+ },
+ "A Clockwork Orange|Anthony Burgess|": {
+  "status": "confident",
+  "key": "OL261794W",
+  "title": "A Clockwork Orange",
+  "authors": [
+   "Anthony Burgess"
+  ],
+  "year": 1962,
+  "pages": 192,
+  "cover": 12393415,
+  "lcc": [
+   "PR-6052.00000000.U638",
+   "PR-6052.00000000.U638 C5 1972",
+   "PR-6052.00000000.U638 C5 1986",
+   "PR-6052.00000000.U638 C5 1987",
+   "PR-6052.00000000.U638 C5 1988",
+   "PR-6052.00000000.U638 C5 2002",
+   "PR-6052.00000000.U638 C5 2011",
+   "PR-6052.00000000.U638 C5 2012",
+   "PR-6052.00000000.U638 C5 2012b",
+   "PR-6052.00000000.U638 C5'1972",
+   "PR-6052.00000000.U638 C56 2012",
+   "PR-6052.00000000.U638 Cl 1963"
+  ]
+ },
+ "A Collection of Essays|George Orwell|": {
+  "status": "confident",
+  "key": "OL15859978W",
+  "title": "A collection of essays",
+  "authors": [
+   "George Orwell"
+  ],
+  "year": 1946,
+  "pages": 320,
+  "cover": 10524320,
+  "lcc": [
+   "PR-6029.00000000.R8 A16 1954",
+   "PR-6029.00000000.R8 A6 1981",
+   "PR-6029.00000000.R8 A6 1993"
+  ]
+ },
+ "A Confederacy of Dunces|John Kennedy Toole|": {
+  "status": "confident",
+  "key": "OL3501723W",
+  "title": "A Confederacy of Dunces",
+  "authors": [
+   "John Kennedy Toole"
+  ],
+  "year": 1980,
+  "pages": 392,
+  "cover": 15772689,
+  "lcc": [
+   "PS-3568.00000000.O243",
+   "PS-3570.00000000.O5 .C6618 2012",
+   "PS-3570.00000000.O54 C66 1980",
+   "PS-3570.00000000.O54 C66 1981",
+   "PS-3570.00000000.O54 C66 1982",
+   "PS-3570.00000000.O54 C66 1987",
+   "PS-3570.00000000.O54 C66 1995",
+   "PS-3570.00000000.O54 C66 1999",
+   "PS-3570.00000000.O54 C66 2002",
+   "PS-3570.00000000.O54 C66 2014",
+   "PS-3570.00000000.O54.C66 1980",
+   "PS-3570.00000000.O54C66 1987"
+  ]
+ },
+ "A Confession and Other Religious Writings|Leo Tolstoy|": {
+  "status": "doubtful",
+  "key": "OL457378W",
+  "title": "A confession and other religious writings",
+  "authors": [
+   "Лев Толстой"
+  ],
+  "year": 1987,
+  "pages": 238,
+  "cover": 104027,
+  "lcc": [
+   "PG-3366.00000000.A17 1987"
+  ]
+ },
+ "A Day No Pigs Would Die|Robert Newton Peck|": {
+  "status": "confident",
+  "key": "OL1942337W",
+  "title": "A Day No Pigs Would Die",
+  "authors": [
+   "Robert Newton Peck"
+  ],
+  "year": 1972,
+  "pages": 150,
+  "cover": 14559621,
+  "lcc": [
+   "PS-3566.00000000 E28 D3",
+   "PS-3566.00000000.E254 D3",
+   "PZ-0007.00000000.P339",
+   "PZ-0007.00000000.P339 Day",
+   "PZ-0007.00000000.P339 Day 1972",
+   "PZ-0007.00000000.P339 Day 1974",
+   "PZ-0007.00000000.P339 Day 1987",
+   "PZ-0007.00000000.P339 Day 1994",
+   "PZ-0007.00000000.P339 Day4"
+  ]
+ },
+ "A Farewell to Arms|Ernest Hemingway|": {
+  "status": "confident",
+  "key": "OL63072W",
+  "title": "A Farewell to Arms",
+  "authors": [
+   "Ernest Hemingway"
+  ],
+  "year": 1929,
+  "pages": 332,
+  "cover": 14914194,
+  "lcc": [
+   "PS-3515.00000000 E37 F3 1932",
+   "PS-3515.00000000 E37 F3 1957",
+   "PS-3515.00000000.E37",
+   "PS-3515.00000000.E37 F2 1965c",
+   "PS-3515.00000000.E37 F3 1929",
+   "PS-3515.00000000.E37 F3 1935",
+   "PS-3515.00000000.E37 F3 1957",
+   "PS-3515.00000000.E37 F3 1969",
+   "PS-3515.00000000.E37 F3 1985",
+   "PS-3515.00000000.E37 F3 1986",
+   "PS-3515.00000000.E37 F3 1988",
+   "PS-3515.00000000.E37 F3 1990"
+  ]
+ },
+ "A Guide to the Good Life|William B. Irvine|": {
+  "status": "confident",
+  "key": "OL15597577W",
+  "title": "A Guide to the Good Life",
+  "authors": [
+   "William B. Irvine"
+  ],
+  "year": 2009,
+  "pages": 326,
+  "cover": 14949196,
+  "lcc": [
+   "B--0528.00000000.I78 2009"
+  ]
+ },
+ "A History of Knowledge|Charles Van Doren|": {
+  "status": "confident",
+  "key": "OL8599579W",
+  "title": "A History of Knowledge",
+  "authors": [
+   "Charles Lincoln Van Doren"
+  ],
+  "year": 1992,
+  "pages": 447,
+  "cover": 207830,
+  "lcc": []
+ },
+ "A Light in the Attic|Shel Silverstein|": {
+  "status": "confident",
+  "key": "OL3368239W",
+  "title": "A Light in the Attic",
+  "authors": [
+   "Shel Silverstein",
+   "S. . Silverstein",
+   "Xi Qiu Fu Si Tan (Shel Silverstein)"
+  ],
+  "year": 1981,
+  "pages": 169,
+  "cover": 8024958,
+  "lcc": [
+   "PS-3569.00000000.I47224 L5 1981",
+   "PS-3569.00000000.I47224 L5 2001",
+   "PS-3569.00000000.I47224 L5 2005",
+   "PS-3569.00000000.I47224 L5 2009",
+   "PS-3569.00000000.I47224L5 1981",
+   "PT-2625.00000000.A44 Lo6",
+   "PZ-0003.00000000.M3184 Lo6",
+   "PZ-0008.30000000.S5844 LIc"
+  ]
+ },
+ "A Long Way Gone|Ishmael Beah|": {
+  "status": "confident",
+  "key": "OL8034119W",
+  "title": "A Long Way Gone",
+  "authors": [
+   "Ishmael Beah"
+  ],
+  "year": 2007,
+  "pages": 240,
+  "cover": 14538589,
+  "lcc": [
+   "DT-0516.82800000",
+   "DT-0516.82800000.B43 A3 2007",
+   "DT-0516.82800000.B43 A3 2007b",
+   "DT-0516.82800000.B43 A3 2008",
+   "DT-0516.82800000.B43 B36",
+   "DT-0516.82800000.B43A3 2007"
+  ]
+ },
+ "A Man for All Seasons|Robert Bolt|": {
+  "status": "confident",
+  "key": "OL2139840W",
+  "title": "A Man for All Seasons",
+  "authors": [
+   "Robert Bolt"
+  ],
+  "year": 1960,
+  "pages": 123,
+  "cover": 7239644,
+  "lcc": [
+   "PR-2322.00000000 B64",
+   "PR-6003.00000000 O474 M3 1963",
+   "PR-6003.00000000 O474M3 1963",
+   "PR-6003.00000000.O47 M312",
+   "PR-6003.00000000.O474 M3 1960",
+   "PR-6052.00000000.O39 M3 1962",
+   "PR-6052.00000000.O39 M3 1967",
+   "PR-6052.00000000.O39 M3 1971",
+   "PR-6052.00000000.O39 M3 1990"
+  ]
+ },
+ "A Portrait of the Artist as a Young Man|James Joyce|": {
+  "status": "confident",
+  "key": "OL86343W",
+  "title": "A Portrait of the Artist as a Young Man",
+  "authors": [
+   "James Joyce"
+  ],
+  "year": 1818,
+  "pages": 252,
+  "cover": 10718609,
+  "lcc": [
+   "PR-0000.00000000",
+   "PR-6019.00000000 O9 P619",
+   "PR-6019.00000000 O9 P63 1944",
+   "PR-6019.00000000.O9",
+   "PR-6019.00000000.O9 .J693 1993eb",
+   "PR-6019.00000000.O9 P 1977c",
+   "PR-6019.00000000.O9 P12",
+   "PR-6019.00000000.O9 P14",
+   "PR-6019.00000000.O9 P20",
+   "PR-6019.00000000.O9 P23",
+   "PR-6019.00000000.O9 P25",
+   "PR-6019.00000000.O9 P30"
+  ]
+ },
+ "A Short Stay in Hell|Steven L. Peck|": {
+  "status": "confident",
+  "key": "OL16653954W",
+  "title": "A Short Stay in Hell",
+  "authors": [
+   "Steven L. Peck"
+  ],
+  "year": 2009,
+  "pages": 108,
+  "cover": 13012357,
+  "lcc": [
+   "PS-3616.00000000.E27 S56 2012"
+  ]
+ },
+ "A Sport and a Pastime|James Salter|": {
+  "status": "confident",
+  "key": "OL2009183W",
+  "title": "A sport and a pastime",
+  "authors": [
+   "James Salter"
+  ],
+  "year": 1967,
+  "pages": 208,
+  "cover": 12165437,
+  "lcc": [
+   "PR-0000.00000000",
+   "PS-3569.00000000.A4622",
+   "PS-3569.00000000.A4622 S6 1980",
+   "PS-3569.00000000.A4622 S6 1985",
+   "PS-3569.00000000.A4622 S6 1995",
+   "PS-3569.00000000.A4622 S6 2006",
+   "PS-3569.00000000.A4622 Sp",
+   "PS-3569.00000000.A4622S6 1995",
+   "PS-3569.00000000.A4622S6 2006",
+   "PZ-0004.00000000.S177 Sp"
+  ]
+ },
+ "A Supposedly Fun Thing I'll Never Do Again|David Foster Wallace|": {
+  "status": "confident",
+  "key": "OL2943597W",
+  "title": "A supposedly fun thing I'll never do again",
+  "authors": [
+   "David Foster Wallace"
+  ],
+  "year": 1997,
+  "pages": 353,
+  "cover": 191074,
+  "lcc": [
+   "PS-3573.00000000.A425635 S86 1997",
+   "PS-3573.00000000.A425635S86"
+  ]
+ },
+ "A Voyage for Madmen|Peter Nichols|": {
+  "status": "confident",
+  "key": "OL270880W",
+  "title": "A Voyage for Madmen",
+  "authors": [
+   "Peter Nichols"
+  ],
+  "year": 2001,
+  "pages": 328,
+  "cover": 8330986,
+  "lcc": [
+   "GV-0832.00000000",
+   "GV-0832.00000000.N53 2001"
+  ]
+ },
+ "Against the Gods|Peter L. Bernstein|": {
+  "status": "confident",
+  "key": "OL3294011W",
+  "title": "Against the gods",
+  "authors": [
+   "Peter L. Bernstein"
+  ],
+  "year": 1996,
+  "pages": 383,
+  "cover": 300823,
+  "lcc": [
+   "HD-0061.00000000.B466 1996"
+  ]
+ },
+ "Agent Garbo|Stephan Talty|": {
+  "status": "confident",
+  "key": "OL16521655W",
+  "title": "Agent Garbo",
+  "authors": [
+   "Stephan Talty"
+  ],
+  "year": 2012,
+  "pages": 323,
+  "cover": 7401552,
+  "lcc": [
+   "D--0810.00000000.S8 P883 2012",
+   "D--0810.00000000.S8 P883 2013",
+   "D--0810.00000000.S8P883 2012"
+  ]
+ },
+ "Alexander Hamilton|Ron Chernow|": {
+  "status": "confident",
+  "key": "OL2665176W",
+  "title": "Alexander Hamilton",
+  "authors": [
+   "Ron Chernow"
+  ],
+  "year": 2004,
+  "pages": 832,
+  "cover": 12856240,
+  "lcc": [
+   "E--0302.60000000",
+   "E--0302.60000000.H2",
+   "E--0302.60000000.H2 C48 2004",
+   "E--0302.60000000.H2 C48 2005",
+   "E--0302.60000000.H2 C48 2005eb",
+   "E--0302.60000000.H2C48 2004",
+   "E--0302.60000000.H2C48 2017",
+   "E--0302.60000000.H2C48 2020",
+   "E--3002.60000000.H2C48 2004"
+  ]
+ },
+ "All the King's Men|Robert Penn Warren|": {
+  "status": "confident",
+  "key": "OL11369328W",
+  "title": "All the king's men",
+  "authors": [
+   "Robert Penn Warren"
+  ],
+  "year": 1946,
+  "pages": 464,
+  "cover": 14866646,
+  "lcc": [
+   "LEC0000.00000000 no. 556",
+   "PS-3511.00000000.A86",
+   "PS-3545.00000000 A748 A7 2001",
+   "PS-3545.00000000.A748",
+   "PS-3545.00000000.A748 A6 2000",
+   "PS-3545.00000000.A748 A65",
+   "PS-3545.00000000.A748 A6514",
+   "PS-3545.00000000.A748 A7 1946b",
+   "PS-3545.00000000.A748 A7 1960",
+   "PS-3545.00000000.A748 A7 1980",
+   "PS-3545.00000000.A748 A7 1980z",
+   "PS-3545.00000000.A748 A7 1982"
+  ]
+ },
+ "American Pastoral|Philip Roth|": {
+  "status": "confident",
+  "key": "OL74666W",
+  "title": "American Pastoral",
+  "authors": [
+   "Philip Roth"
+  ],
+  "year": 1997,
+  "pages": 432,
+  "cover": 10659120,
+  "lcc": [
+   "PS-3568.00000000.O855",
+   "PS-3568.00000000.O855 A44 2016",
+   "PS-3568.00000000.O855 A63 2007",
+   "PS-3568.00000000.O855 A77 1997",
+   "PS-3568.00000000.O855 A77 1998",
+   "PS-3568.00000000.O855A77 1997",
+   "PS-3568.00000000.O855A77 1998"
+  ]
+ },
+ "American Prometheus|Kai Bird, Martin J. Sherwin|": {
+  "status": "confident",
+  "key": "OL1905682W",
+  "title": "American Prometheus",
+  "authors": [
+   "Kai Bird",
+   "Martin J. Sherwin"
+  ],
+  "year": 2005,
+  "pages": 721,
+  "cover": 14988042,
+  "lcc": [
+   "QC-0016.00000000.O62 B57 2005",
+   "QC-0016.00000000.O62B57 2005",
+   "QC-0016.00000000.O62B57 2009",
+   "QC-0016.00000000.O62B57 2023"
+  ]
+ },
+ "American Sphinx|Joseph J. Ellis|": {
+  "status": "confident",
+  "key": "OL53118W",
+  "title": "American Sphinx",
+  "authors": [
+   "Joseph J. Ellis"
+  ],
+  "year": 1997,
+  "pages": 440,
+  "cover": 418532,
+  "lcc": [
+   "E--0332.20000000",
+   "E--0332.20000000.E45 1997",
+   "E--0332.20000000.E45 2000"
+  ]
+ },
+ "Animal Farm|George Orwell|": {
+  "status": "confident",
+  "key": "OL1168007W",
+  "title": "Animal Farm",
+  "authors": [
+   "George Orwell"
+  ],
+  "year": 1945,
+  "pages": 128,
+  "cover": 15246098,
+  "lcc": [
+   "PR-0000.00000000",
+   "PR-6029.00000000 R8 A65 1946B",
+   "PR-6029.00000000 R8 A65 1962",
+   "PR-6029.00000000 R8 A6517 1971",
+   "PR-6029.00000000 R8 A8 1951",
+   "PR-6029.00000000.A63 O79 1996",
+   "PR-6029.00000000.R8",
+   "PR-6029.00000000.R8 A5 1996",
+   "PR-6029.00000000.R8 A63",
+   "PR-6029.00000000.R8 A63 1990",
+   "PR-6029.00000000.R8 A63 1990b",
+   "PR-6029.00000000.R8 A63 1993"
+  ]
+ },
+ "Anna Karenina|Leo Tolstoy|": {
+  "status": "confident",
+  "key": "OL44552713W",
+  "title": "Anna Karenina",
+  "authors": [
+   "Leo Tolstoy",
+   "Phillip Breen"
+  ],
+  "year": 1944,
+  "pages": 810,
+  "cover": 15381828,
+  "lcc": []
+ },
+ "As Consciousness Is Harnessed to Flesh|Susan Sontag|": {
+  "status": "confident",
+  "key": "OL16215468W",
+  "title": "As consciousness is harnessed to flesh",
+  "authors": [
+   "Susan Sontag"
+  ],
+  "year": 2012,
+  "pages": 544,
+  "cover": 11348796,
+  "lcc": [
+   "PS-3569.00000000.O6547 Z46 2012",
+   "PS-3569.00000000.O6547Z46 2012",
+   "PS-3569.00000000.O6547Z46 2013"
+  ]
+ },
+ "As I Lay Dying|William Faulkner|": {
+  "status": "confident",
+  "key": "OL82929W",
+  "title": "As I Lay Dying",
+  "authors": [
+   "William Faulkner"
+  ],
+  "year": 1915,
+  "pages": 250,
+  "cover": 12620040,
+  "lcc": [
+   "PS-3511.00000000 A86 A714 1934",
+   "PS-3511.00000000.A86",
+   "PS-3511.00000000.A86 1986 vol. 7",
+   "PS-3511.00000000.A86 A85 1987",
+   "PS-3511.00000000.A86 A85 1990",
+   "PS-3511.00000000.A86 A85 1996",
+   "PS-3511.00000000.A86 A85 2000",
+   "PS-3511.00000000.A86 A85 2010",
+   "PS-3511.00000000.A86 A85 2012",
+   "PS-3511.00000000.A86 A853",
+   "PS-3511.00000000.A86 As",
+   "PS-3511.00000000.A86 As3"
+  ]
+ },
+ "At Home in the Universe|Stuart Kauffman|": {
+  "status": "confident",
+  "key": "OL3493381W",
+  "title": "At home in the universe",
+  "authors": [
+   "Stuart A. Kauffman"
+  ],
+  "year": 1995,
+  "pages": 321,
+  "cover": 122878,
+  "lcc": [
+   "QH-0325.00000000.K388 1995",
+   "QH-0325.00000000.K388 1996"
+  ]
+ },
+ "Atlas Shrugged|Ayn Rand|": {
+  "status": "confident",
+  "key": "OL731644W",
+  "title": "Atlas Shrugged",
+  "authors": [
+   "Ayn Rand"
+  ],
+  "year": 1936,
+  "pages": 1096,
+  "cover": 15312209,
+  "lcc": [
+   "PS-3511.00000000.A86",
+   "PS-3535.00000000.A547",
+   "PS-3535.00000000.A547 A85 1996",
+   "PS-3535.00000000.A547 A94 1989",
+   "PS-3535.00000000.A547 A94 1992",
+   "PS-3535.00000000.A547 A94 1992b",
+   "PS-3535.00000000.A547 A94 1996",
+   "PS-3535.00000000.A547 A94 2005",
+   "PS-3535.00000000.A547 A94 2007",
+   "PS-3535.00000000.A547 At",
+   "PS-3535.00000000.A547A94 1992",
+   "PZ-0003.00000000.R152 At"
+  ]
+ },
+ "Basic Writings of Kant|Immanuel Kant|": {
+  "status": "confident",
+  "key": "OL407816W",
+  "title": "Basic writings of Kant",
+  "authors": [
+   "Immanuel Kant"
+  ],
+  "year": 2001,
+  "pages": 495,
+  "cover": 230358,
+  "lcc": [
+   "B--2758.00000000.B352 2001"
+  ]
+ },
+ "Behave|Robert M. Sapolsky|": {
+  "status": "confident",
+  "key": "OL17835813W",
+  "title": "Behave",
+  "authors": [
+   "Robert M. Sapolsky"
+  ],
+  "year": 2017,
+  "pages": 795,
+  "cover": 15240830,
+  "lcc": [
+   "GN-0060.00000000",
+   "QP-0351.00000000.S27 2017",
+   "QP-0351.00000000.S27 2018"
+  ]
+ },
+ "Billy Budd and The Piazza Tales|Herman Melville|": {
+  "status": "confident",
+  "key": "OL43013537W",
+  "title": "Billy Budd and THe Piazza  Tales",
+  "authors": [
+   "Herman Melville"
+  ],
+  "year": 1956,
+  "pages": 322,
+  "cover": 14884507,
+  "lcc": []
+ },
+ "Blood Meridian|Cormac McCarthy|": {
+  "status": "confident",
+  "key": "OL40879W",
+  "title": "Blood Meridian",
+  "authors": [
+   "Cormac McCarthy"
+  ],
+  "year": 1985,
+  "pages": 353,
+  "cover": 15248079,
+  "lcc": [
+   "PS-3563.00000000.C337",
+   "PS-3563.00000000.C337 B4 1985",
+   "PS-3563.00000000.C337 B4 1986",
+   "PS-3563.00000000.C337 B4 1992",
+   "PS-3563.00000000.C337 B4 2001",
+   "PS-3563.00000000.C337B4 1985",
+   "PS-3563.00000000.C337B4 1986",
+   "PS-3563.00000000.C337B4 1992",
+   "PS-3563.00000000.C337B4 2001",
+   "PS-3563.00000000.C337B418 2010"
+  ]
+ },
+ "Born to Run|Christopher McDougall|": {
+  "status": "confident",
+  "key": "OL13805586W",
+  "title": "Born to Run",
+  "authors": [
+   "Christopher McDougall",
+   "Fred Sanders"
+  ],
+  "year": 2009,
+  "pages": 287,
+  "cover": 12063992,
+  "lcc": [
+   "GV-1061.23000000.M6 M33 2009",
+   "GV-1061.23000000.M6 M33 2011",
+   "GV-1061.23000000.M6 M3318 2010",
+   "GV-1061.23000000.M6 M3318 2011",
+   "GV-1061.23000000.M6M33 2009",
+   "GV-1061.23000000.M6M3318",
+   "GV-1061.23000000.M6M3318 2010",
+   "GV-1062.00000000 M47 2009",
+   "GV-1062.00000000.M47 2009",
+   "GV-1065.00000000"
+  ]
+ },
+ "Brave New World|Aldous Huxley|": {
+  "status": "confident",
+  "key": "OL64365W",
+  "title": "Brave New World",
+  "authors": [
+   "Aldous Huxley"
+  ],
+  "year": 1932,
+  "pages": 238,
+  "cover": 15170943,
+  "lcc": [
+   "PE-1121.00000000.C3 2008",
+   "PR-6015.00000000 U9",
+   "PR-6015.00000000 U9 B65 1960",
+   "PR-6015.00000000.U9",
+   "PR-6015.00000000.U9 B65 1932",
+   "PR-6015.00000000.U9 B65 1932a",
+   "PR-6015.00000000.U9 B65 1932b",
+   "PR-6015.00000000.U9 B65 1946",
+   "PR-6015.00000000.U9 B65 1960",
+   "PR-6015.00000000.U9 B65 1964",
+   "PR-6015.00000000.U9 B65 1974",
+   "PR-6015.00000000.U9 B65 1983"
+  ]
+ },
+ "Breakfast of Champions|Kurt Vonnegut|": {
+  "status": "confident",
+  "key": "OL98488W",
+  "title": "Breakfast of Champions",
+  "authors": [
+   "Kurt Vonnegut",
+   "María Medem",
+   "Irma Triginé",
+   "Daniel Martí i Colom"
+  ],
+  "year": 1973,
+  "pages": 302,
+  "cover": 280213,
+  "lcc": [
+   "PR-6019.00000000.O9",
+   "PS-0659.00000000.V6 .B718 1999",
+   "PS-3572.00000000.O5",
+   "PS-3572.00000000.O5 1991",
+   "PS-3572.00000000.O5 B7 1973b",
+   "PS-3572.00000000.O5 B7 1999",
+   "PS-3572.00000000.O5 B7 2006",
+   "PS-3572.00000000.O5 B7 2011",
+   "PS-3572.00000000.O5 B714 1974",
+   "PS-3572.00000000.O5 Br",
+   "PS-3572.00000000.O5 Br 1999",
+   "PS-3572.00000000.O5 Br3"
+  ]
+ },
+ "Butcher's Crossing|John Williams|": {
+  "status": "confident",
+  "key": "OL3511457W",
+  "title": "Butcher's Crossing",
+  "authors": [
+   "John Williams"
+  ],
+  "year": 1960,
+  "pages": 274,
+  "cover": 11335214,
+  "lcc": [
+   "PS-3545.00000000.I5286 B8 1988",
+   "PS-3545.00000000.I5286 B8 2007",
+   "PS-3545.00000000.I5286 Bu 1978",
+   "PS-3545.00000000.I5286B8 2007",
+   "PS-3545.00000000.I5286B8 2014",
+   "PZ-0003.00000000.W6744 Bu 1978"
+  ]
+ },
+ "Capitalism and Freedom|Milton Friedman|": {
+  "status": "confident",
+  "key": "OL2747782W",
+  "title": "Capitalism and freedom",
+  "authors": [
+   "Milton Friedman"
+  ],
+  "year": 1962,
+  "pages": 202,
+  "cover": 4326336,
+  "lcc": [
+   "HB-0501.00000000",
+   "HB-0501.00000000.F7",
+   "HB-0501.00000000.F7 1982",
+   "HB-0501.00000000.F7 1982eb",
+   "HB-0501.00000000.F7 2002"
+  ]
+ },
+ "Catch-22|Joseph Heller|": {
+  "status": "confident",
+  "key": "OL276798W",
+  "title": "Catch-22",
+  "authors": [
+   "Joseph Heller"
+  ],
+  "year": 1961,
+  "pages": 463,
+  "cover": 9367155,
+  "lcc": [
+   "PS-3515.00000000 E325 C3",
+   "PS-3515.00000000.E325 C3166 1995",
+   "PS-3515.00000000.E3537 C3 1970",
+   "PS-3515.00000000.E476 C3'1966",
+   "PS-3558.00000000.E476",
+   "PS-3558.00000000.E476 C3 1961",
+   "PS-3558.00000000.E476 C3 1962",
+   "PS-3558.00000000.E476 C3 1964",
+   "PS-3558.00000000.E476 C3 1978",
+   "PS-3558.00000000.E476 C3 1979",
+   "PS-3558.00000000.E476 C3 1994",
+   "PS-3558.00000000.E476 C3 1995"
+  ]
+ },
+ "Churchill on Leadership|Steven F. Hayward|": {
+  "status": "confident",
+  "key": "OL642001W",
+  "title": "Churchill on leadership",
+  "authors": [
+   "Steven F. Hayward"
+  ],
+  "year": 1997,
+  "pages": 202,
+  "cover": 321718,
+  "lcc": [
+   "DA-0566.90000000.C5 H33 1997",
+   "DA-0566.90000000.C5 H33 2004"
+  ]
+ },
+ "Classic American Autobiographies|William L. Andrews|": {
+  "status": "confident",
+  "key": "OL5478572W",
+  "title": "Classic American Autobiographies",
+  "authors": [
+   "William L. Andrews"
+  ],
+  "year": 2003,
+  "pages": 464,
+  "cover": 295785,
+  "lcc": []
+ },
+ "Classic Krakauer|Jon Krakauer|": {
+  "status": "confident",
+  "key": "OL20464316W",
+  "title": "Classic Krakauer",
+  "authors": [
+   "Jon Krakauer"
+  ],
+  "year": 2019,
+  "pages": null,
+  "cover": 9129782,
+  "lcc": [
+   "PS-3561.00000000.R238A6 2019"
+  ]
+ },
+ "Cloud Atlas|David Mitchell|": {
+  "status": "confident",
+  "key": "OL482454W",
+  "title": "Cloud Atlas",
+  "authors": [
+   "David Mitchell"
+  ],
+  "year": 2004,
+  "pages": 544,
+  "cover": 15610463,
+  "lcc": [
+   "PR-6063.00000000",
+   "PR-6063.00000000 I785 C46 2012",
+   "PR-6063.00000000.I785",
+   "PR-6063.00000000.I785 C58 2004",
+   "PR-6063.00000000.I785 C58 2004b",
+   "PR-6063.00000000.I785 C58 2012",
+   "PR-6063.00000000.I785C58 2004",
+   "PR-6063.00000000.I785C58 2012"
+  ]
+ },
+ "Collected Essays|James Baldwin|": {
+  "status": "doubtful",
+  "key": "OL228709W",
+  "title": "Nobody Knows My Name",
+  "authors": [
+   "James Baldwin"
+  ],
+  "year": 1961,
+  "pages": 208,
+  "cover": 929368,
+  "lcc": [
+   "E--0185.61000000",
+   "E--0185.61000000.B197",
+   "E--0185.61000000.B197 1961",
+   "E--0185.61000000.B197 1963",
+   "E--0185.61000000.B197 1993",
+   "PS-3552.00000000.A45 A16 1998",
+   "PS-3552.00000000.A45A16 1998"
+  ]
+ },
+ "Common Sense, Rights of Man, and Other Essential Writings|Thomas Paine|": {
+  "status": "confident",
+  "key": "OL14997578W",
+  "title": "Common Sense, The Rights of Man, and Other Essential Writings",
+  "authors": [
+   "Thomas Paine"
+  ],
+  "year": 1984,
+  "pages": 288,
+  "cover": 296017,
+  "lcc": []
+ },
+ "Complexity|M. Mitchell Waldrop|": {
+  "status": "confident",
+  "key": "OL4300551W",
+  "title": "Complexity",
+  "authors": [
+   "M. Mitchell Waldrop"
+  ],
+  "year": 1992,
+  "pages": 380,
+  "cover": 9822938,
+  "lcc": [
+   "Q--0175.00000000.W258 1992",
+   "Q--0175.00000000.W258 1993"
+  ]
+ },
+ "Complexity|Roger Lewin|": {
+  "status": "confident",
+  "key": "OL1944674W",
+  "title": "Complexity",
+  "authors": [
+   "Roger Lewin"
+  ],
+  "year": 1992,
+  "pages": 242,
+  "cover": 7087773,
+  "lcc": [
+   "B--0105.00000000.C473 L48 1992",
+   "B--0105.00000000.C473 L48 1993",
+   "B--0105.00000000.C473 L48 1999",
+   "B--0105.00000000.C473 L48 1999X",
+   "B--0105.00000000.C473L48 1999"
+  ]
+ },
+ "Crime and Punishment|Fyodor Dostoevsky|": {
+  "status": "confident",
+  "key": "OL45018229W",
+  "title": "Crime and Punishment",
+  "authors": [
+   "Fyodor Dostoevsky"
+  ],
+  "year": 1917,
+  "pages": 581,
+  "cover": 15395429,
+  "lcc": []
+ },
+ "Critical Thinking|Jonathan Haber|": {
+  "status": "confident",
+  "key": "OL20747556W",
+  "title": "Critical Thinking",
+  "authors": [
+   "Jonathan Haber"
+  ],
+  "year": 2020,
+  "pages": 232,
+  "cover": 14622032,
+  "lcc": [
+   "LB-1590.30000000.H327 2020",
+   "LB-1590.30000000.H334 2020"
+  ]
+ },
+ "Death of a Salesman|Arthur Miller|": {
+  "status": "confident",
+  "key": "OL66346W",
+  "title": "Death of a Salesman",
+  "authors": [
+   "Arthur Miller"
+  ],
+  "year": 1940,
+  "pages": 139,
+  "cover": 14633422,
+  "lcc": [
+   "LEC0000.00000000 no. 540",
+   "PS-3525.00000000 I5156 D4 1968",
+   "PS-3525.00000000.I5156",
+   "PS-3525.00000000.I5156 D4",
+   "PS-3525.00000000.I5156 D4 1949",
+   "PS-3525.00000000.I5156 D4 1949b",
+   "PS-3525.00000000.I5156 D4 1951",
+   "PS-3525.00000000.I5156 D4 1967",
+   "PS-3525.00000000.I5156 D4 1968",
+   "PS-3525.00000000.I5156 D4 1976",
+   "PS-3525.00000000.I5156 D4 1977",
+   "PS-3525.00000000.I5156 D4 1981"
+  ]
+ },
+ "Demian|Hermann Hesse|": {
+  "status": "confident",
+  "key": "OL30457295W",
+  "title": "Demian",
+  "authors": [
+   "Hermann Hesse"
+  ],
+  "year": 1919,
+  "pages": 184,
+  "cover": 14858668,
+  "lcc": [
+   "PS-3537.00000000.T4753 T5",
+   "PT-2617.00000000.E85",
+   "PT-2617.00000000.E85 D4",
+   "PT-2617.00000000.E85 D4 1919",
+   "PT-2617.00000000.E85 D4 1925",
+   "PT-2617.00000000.E85 D4 1977",
+   "PT-2617.00000000.E85 D4 1985",
+   "PT-2617.00000000.E85 D4 1995",
+   "PT-2617.00000000.E85 D413 1968x",
+   "PT-2617.00000000.E85 D413 1999",
+   "PT-2617.00000000.E85 D413 2000",
+   "PT-2617.00000000.E85 D413 2002"
+  ]
+ },
+ "Democracy in America and Two Essays on America|Alexis de Tocqueville|OL278001W": {
+  "status": "pinned",
+  "key": "OL278001W",
+  "title": "De la démocratie en Amérique",
+  "authors": [
+   "Alexis de Tocqueville",
+   "Gustave de Beaumont"
+  ],
+  "year": 1835,
+  "pages": 436,
+  "cover": 6201435,
+  "lcc": [
+   "AC-0001.00000000.G72 1990 vol. 44",
+   "BP-0152.00000000.I112 1999",
+   "JC-0085.00000000.C7",
+   "JK-0000.00000000",
+   "JK-0216.00000000",
+   "JK-0216.00000000 T7 1900",
+   "JK-0216.00000000 T7 1946",
+   "JK-0216.00000000 T7 1956",
+   "JK-0216.00000000 T7 1961",
+   "JK-0216.00000000 T7 1969",
+   "JK-0216.00000000 T713 2000b",
+   "JK-0216.00000000.G72 1990 vol. 44"
+  ]
+ },
+ "Dubliners|James Joyce|": {
+  "status": "confident",
+  "key": "OL86320W",
+  "title": "Dubliners",
+  "authors": [
+   "James Joyce"
+  ],
+  "year": 1914,
+  "pages": 240,
+  "cover": 15215949,
+  "lcc": [
+   "LEC0000.00000000 no. 547",
+   "PE-1128.00000000",
+   "PR-0000.00000000",
+   "PR-6019.00000000 O9 D8 1956",
+   "PR-6019.00000000 O9 D8 1967",
+   "PR-6019.00000000 O9 D8 1968B",
+   "PR-6019.00000000.O9",
+   "PR-6019.00000000.O9 .D8 1996",
+   "PR-6019.00000000.O9 A42 vol. 1",
+   "PR-6019.00000000.O9 A63 1966",
+   "PR-6019.00000000.O9 D4",
+   "PR-6019.00000000.O9 D5"
+  ]
+ },
+ "East of Eden|John Steinbeck|": {
+  "status": "confident",
+  "key": "OL23166W",
+  "title": "East of Eden",
+  "authors": [
+   "John Steinbeck"
+  ],
+  "year": 1952,
+  "pages": 613,
+  "cover": 15238642,
+  "lcc": [
+   "PS-0000.00000000",
+   "PS-3537.00000000.T3234",
+   "PS-3537.00000000.T3234 E13 1990",
+   "PS-3537.00000000.T3234 E15",
+   "PS-3537.00000000.T3234 E25 1955",
+   "PS-3537.00000000.T3234 E3 1952",
+   "PS-3537.00000000.T3234 E3 1986",
+   "PS-3537.00000000.T3234 E3 1986b",
+   "PS-3537.00000000.T3234 E3 1992",
+   "PS-3537.00000000.T3234 E3 2000",
+   "PS-3537.00000000.T3234 E3 2002",
+   "PS-3537.00000000.T3234 E3 2003"
+  ]
+ },
+ "Econoclasts|Brian Domitrovic|": {
+  "status": "confident",
+  "key": "OL13783981W",
+  "title": "Econoclasts",
+  "authors": [
+   "Brian Domitrovic"
+  ],
+  "year": 2009,
+  "pages": 358,
+  "cover": 7924019,
+  "lcc": [
+   "HC-0106.80000000.D664 2009"
+  ]
+ },
+ "Economics in One Lesson|Henry Hazlitt|": {
+  "status": "confident",
+  "key": "OL541970W",
+  "title": "Economics in One Lesson",
+  "authors": [
+   "Henry Hazlitt"
+  ],
+  "year": 1946,
+  "pages": 205,
+  "cover": 10077343,
+  "lcc": [
+   "HB-0171.00000000.H445 1979",
+   "HB-0171.00000000.H445 1979b",
+   "HB-0171.00000000.H445 1979c",
+   "HB-0171.00000000.H445 1996",
+   "HB-0171.00000000.H47",
+   "HB-0171.00000000.H47 1946",
+   "HB-0171.00000000.H47 1948",
+   "HB-0171.00000000.H47 1974"
+  ]
+ },
+ "Elastic|Leonard Mlodinow|": {
+  "status": "confident",
+  "key": "OL20154839W",
+  "title": "Elastic",
+  "authors": [
+   "Leonard Mlodinow"
+  ],
+  "year": 2018,
+  "pages": 272,
+  "cover": 13113004,
+  "lcc": [
+   "RC-0337.00000000",
+   "RC-0337.00000000.M57 2018"
+  ]
+ },
+ "Endurance|Alfred Lansing|": {
+  "status": "confident",
+  "key": "OL874159W",
+  "title": "Endurance",
+  "authors": [
+   "Alfred Lansing",
+   "Elena Grau"
+  ],
+  "year": 1959,
+  "pages": 282,
+  "cover": 14435246,
+  "lcc": [
+   "G--0850.00000000",
+   "G--0850.00000000 1914 .S53 L36 1994",
+   "G--0850.00000000 1914 .S53 L36 1998",
+   "G--0850.00000000 1914 .S53 L36 1999",
+   "G--0850.00000000 1914 .S53 L36 1999b",
+   "G--0850.00000000 1914 .S53 L36 2000",
+   "G--0850.00000000 1914 .S53 L36 2004",
+   "G--0850.00000000 1914 .S53 L36 2014",
+   "G--0850.00000000 1914 .S53L36",
+   "G--0850.00000000 1914.S53 L36 2014",
+   "G--0875.00000000.S5"
+  ]
+ },
+ "Energy|Richard Rhodes|": {
+  "status": "confident",
+  "key": "OL21201203W",
+  "title": "Energy",
+  "authors": [
+   "Richard Rhodes"
+  ],
+  "year": 2018,
+  "pages": 480,
+  "cover": 10866099,
+  "lcc": [
+   "HD-9502.00000000.A2",
+   "TJ-0163.20000000.R498 2018"
+  ]
+ },
+ "Everything That Rises Must Converge|Flannery O'Connor|OL65289W": {
+  "status": "pinned",
+  "key": "OL65289W",
+  "title": "Everything That Rises Must Converge",
+  "authors": [
+   "Flannery O'Connor"
+  ],
+  "year": 1965,
+  "pages": 269,
+  "cover": 7140302,
+  "lcc": [
+   "PR-6019.00000000.O9",
+   "PS-3529.00000000 C553 E8 1968",
+   "PS-3565.00000000 C57 E9 1965",
+   "PS-3565.00000000.C57 E9 1984",
+   "PS-3565.00000000.C57 E93 1965",
+   "PS-3565.00000000.C57 Ev",
+   "PZ-0004.00000000.O183 Ev"
+  ]
+ },
+ "Factfulness|Hans Rosling, Ola Rosling, Anna Rosling Rönnlund|": {
+  "status": "confident",
+  "key": "OL17877260W",
+  "title": "Factfulness",
+  "authors": [
+   "Hans Rosling",
+   "Ola Rosling",
+   "Anna Rosling Rönnlund"
+  ],
+  "year": 2018,
+  "pages": 352,
+  "cover": 15226309,
+  "lcc": [
+   "BF-0444.00000000",
+   "CB-0161.00000000",
+   "HM-0901.00000000",
+   "HN-0025.00000000.R64 2018",
+   "RA-0785.00000000.R673 2018"
+  ]
+ },
+ "Fahrenheit 451|Ray Bradbury|": {
+  "status": "confident",
+  "key": "OL103123W",
+  "title": "Fahrenheit 451",
+  "authors": [
+   "Ray Bradbury"
+  ],
+  "year": 1953,
+  "pages": 190,
+  "cover": 15141082,
+  "lcc": [
+   "PS-3503.00000000",
+   "PS-3503.00000000.R118 F3 1967d",
+   "PS-3503.00000000.R16 F3 2001",
+   "PS-3503.00000000.R167",
+   "PS-3503.00000000.R167 F3 1967",
+   "PS-3503.00000000.R167 F3 1973",
+   "PS-3503.00000000.R167 F3 1982",
+   "PS-3503.00000000.R167 F3 1991",
+   "PS-3503.00000000.R167 F3 1993",
+   "PS-3503.00000000.R167 F3 1996",
+   "PS-3503.00000000.R167 F3 1997",
+   "PS-3503.00000000.R167 F3 2003"
+  ]
+ },
+ "Fallen Leaves|Will Durant|": {
+  "status": "confident",
+  "key": "OL17198565W",
+  "title": "Fallen Leaves",
+  "authors": [
+   "Will Durant"
+  ],
+  "year": 2014,
+  "pages": 208,
+  "cover": 7367105,
+  "lcc": [
+   "B--0934.00000000.D87 2014",
+   "BD-0450.00000000"
+  ]
+ },
+ "Fight Club|Chuck Palahniuk|": {
+  "status": "confident",
+  "key": "OL18941W",
+  "title": "Fight Club",
+  "authors": [
+   "Chuck Palahniuk"
+  ],
+  "year": 1996,
+  "pages": 222,
+  "cover": 9243864,
+  "lcc": [
+   "PS-3566.00000000.A4554",
+   "PS-3566.00000000.A4554 F5318 2012",
+   "PS-3566.00000000.A4554 F54 1996",
+   "PS-3566.00000000.A4554 F54 1997",
+   "PS-3566.00000000.A4554 F54 2005",
+   "PS-3566.00000000.A4554F54 1995",
+   "PS-3566.00000000.A4554F54 1996",
+   "PS-3566.00000000.A4554F54 1997"
+  ]
+ },
+ "Finite and Infinite Games|James P. Carse|": {
+  "status": "confident",
+  "key": "OL2669550W",
+  "title": "Finite and infinite games",
+  "authors": [
+   "James P. Carse",
+   "James Carse"
+  ],
+  "year": 1986,
+  "pages": 152,
+  "cover": 6499644,
+  "lcc": [
+   "BD-0311.00000000",
+   "BD-0431.00000000.C297 1986",
+   "BD-0431.00000000.C297 1987",
+   "D--0431.00000000.C297 1986"
+  ]
+ },
+ "Forty Ways to Look at Winston Churchill|Gretchen Rubin|": {
+  "status": "confident",
+  "key": "OL5838502W",
+  "title": "Forty ways to look at Winston Churchill",
+  "authors": [
+   "Gretchen Craft Rubin"
+  ],
+  "year": 2003,
+  "pages": 310,
+  "cover": 210501,
+  "lcc": [
+   "DA-0566.90000000.C5 R79 2003",
+   "DA-0566.90000000.C5 R79 2004",
+   "DA-0566.90000000.C5 R83 2003",
+   "DA-0566.90000000.C5R79 2004"
+  ]
+ },
+ "Founding Brothers|Joseph J. Ellis|": {
+  "status": "confident",
+  "key": "OL53120W",
+  "title": "Founding Brothers",
+  "authors": [
+   "Joseph J. Ellis"
+  ],
+  "year": 2000,
+  "pages": 304,
+  "cover": 225786,
+  "lcc": [
+   "E--0302.50000000.E45 2000"
+  ]
+ },
+ "Frankenstein|Mary Shelley|": {
+  "status": "confident",
+  "key": "OL450063W",
+  "title": "Frankenstein; or, The Modern Prometheus",
+  "authors": [
+   "Mary Shelley"
+  ],
+  "year": 1818,
+  "pages": 240,
+  "cover": 12621882,
+  "lcc": [
+   "AC-0001.00000000.E8 no. 616",
+   "J--0000.00000000",
+   "PE-1119.00000000",
+   "PE-1122.00000000.S54 F73 2005",
+   "PE-1126.00000000.A4B69 2013",
+   "PE-1126.00000000.A4T4 2008",
+   "PE-1128.00000000",
+   "PN-6727.00000000.B855 M37 2008",
+   "PN-6727.00000000.B855B87 2008",
+   "PN-6737.00000000.S43 F73 2008",
+   "PN-6737.00000000.S43F73 2008",
+   "PN-6738.00000000"
+  ]
+ },
+ "Franny and Zooey|J. D. Salinger|": {
+  "status": "confident",
+  "key": "OL3335291W",
+  "title": "Franny and Zooey",
+  "authors": [
+   "J. D. Salinger"
+  ],
+  "year": 1961,
+  "pages": 202,
+  "cover": 14964680,
+  "lcc": [
+   "PS-3537.00000000.A426",
+   "PS-3537.00000000.A426 F7",
+   "PS-3537.00000000.A426 F7 1961",
+   "PS-3537.00000000.A426 F7 1962",
+   "PS-3537.00000000.A426 F7 1964",
+   "PS-3537.00000000.A426 F7 1991",
+   "PS-3537.00000000.A426 Fr3",
+   "PS-3537.00000000.A426F7 2018",
+   "PS-3537.00000000.A426F7 2018b",
+   "PZ-0004.00000000.S165",
+   "PZ-0004.00000000.S165 Fr3"
+  ]
+ },
+ "Free to Choose|Milton Friedman, Rose Friedman|": {
+  "status": "confident",
+  "key": "OL2747779W",
+  "title": "Free to choose",
+  "authors": [
+   "Milton Friedman",
+   "Rose D. Friedman"
+  ],
+  "year": 1980,
+  "pages": 338,
+  "cover": 10010611,
+  "lcc": [
+   "HB-0095.00000000",
+   "HB-0171.00000000",
+   "HB-0501.00000000",
+   "HB-0501.00000000.F72",
+   "HB-0501.00000000.F72 1990",
+   "HB-0501.00000000.F7317x 1984b"
+  ]
+ },
+ "Getting Things Done|David Allen|": {
+  "status": "confident",
+  "key": "OL271504W",
+  "title": "Getting Things Done",
+  "authors": [
+   "David Allen",
+   "David Allen",
+   "David Allen"
+  ],
+  "year": 2001,
+  "pages": 282,
+  "cover": 15609050,
+  "lcc": [
+   "BF-0637.00000000.T5 A45 2001",
+   "BF-0637.00000000.T5 A45 2015",
+   "BF-0637.00000000.T5A45 2001",
+   "BF-0637.00000000.T5A45 2003",
+   "BF-0637.00000000.T5A45 2015",
+   "BF-0637.00000000.T5A45 2019",
+   "HD-0069.00000000.T54",
+   "HQ-2037.00000000"
+  ]
+ },
+ "Gilead|Marilynne Robinson|": {
+  "status": "confident",
+  "key": "OL1875009W",
+  "title": "Gilead",
+  "authors": [
+   "Marilynne Robinson"
+  ],
+  "year": 2004,
+  "pages": 257,
+  "cover": 6504880,
+  "lcc": [
+   "PS-3568.00000000.O3125 G47 2006",
+   "PS-3568.00000000.O3125 G55 2004",
+   "PS-3568.00000000.O3125 G55 2005",
+   "PS-3568.00000000.O3125 G55 2006",
+   "PS-3568.00000000.O3125G55 2004",
+   "PS-3568.03125000",
+   "PS-8000.00000000"
+  ]
+ },
+ "Good Profit|Charles G. Koch|": {
+  "status": "confident",
+  "key": "OL22444497W",
+  "title": "Good Profit",
+  "authors": [
+   "Charles G. Koch",
+   "Paul Michael"
+  ],
+  "year": 2015,
+  "pages": 289,
+  "cover": 15477469,
+  "lcc": [
+   "HD-0031.00000000",
+   "HD-0031.00000000.K5982137 2015"
+  ]
+ },
+ "Gray Fox|Burke Davis|": {
+  "status": "confident",
+  "key": "OL16015W",
+  "title": "Gray Fox",
+  "authors": [
+   "Burke Davis"
+  ],
+  "year": 1961,
+  "pages": 466,
+  "cover": 322051,
+  "lcc": [
+   "E--0467.10000000.L4 D3 1981",
+   "E--0467.10000000.L4 D3 1998",
+   "E--0467.10000000.L4D3 1998"
+  ]
+ },
+ "Guns, Germs, and Steel|Jared Diamond|": {
+  "status": "confident",
+  "key": "OL276558W",
+  "title": "Guns, Germs, and Steel",
+  "authors": [
+   "Jared Diamond"
+  ],
+  "year": 1997,
+  "pages": 528,
+  "cover": 15253013,
+  "lcc": [
+   "D--0020.00000000",
+   "HM-0206.00000000 D48 2003",
+   "HM-0206.00000000.D48 1997",
+   "HM-0206.00000000.D48 1999",
+   "HM-0206.00000000.D48 2005",
+   "HM-0206.00000000.D48 2017",
+   "HM-0206.00000000.D48166 1998",
+   "HM-0206.00000000.D49 1998",
+   "HM-0626.00000000.D525 2003"
+  ]
+ },
+ "Gödel, Escher, Bach|Douglas R. Hofstadter|": {
+  "status": "confident",
+  "key": "OL716850W",
+  "title": "Gödel, Escher, Bach",
+  "authors": [
+   "Douglas R. Hofstadter"
+  ],
+  "year": 1979,
+  "pages": 777,
+  "cover": 7884848,
+  "lcc": [
+   "BC-0135.00000000",
+   "QA-0000.00000000",
+   "QA-0008.00000000 H63",
+   "QA-0009.80000000",
+   "QA-0009.80000000.H63",
+   "QA-0009.80000000.H63 1980",
+   "QA-0009.80000000.H63 1999"
+  ]
+ },
+ "Heart of Darkness and The Secret Sharer|Joseph Conrad|": {
+  "status": "confident",
+  "key": "OL37533424W",
+  "title": "Heart of Darkness and the Secret Sharer",
+  "authors": [
+   "Joseph Conrad"
+  ],
+  "year": 1950,
+  "pages": 162,
+  "cover": 14902024,
+  "lcc": []
+ },
+ "Hidden Order|John H. Holland|": {
+  "status": "confident",
+  "key": "OL2679207W",
+  "title": "Hidden order",
+  "authors": [
+   "Holland, John H."
+  ],
+  "year": 1995,
+  "pages": 185,
+  "cover": 8658633,
+  "lcc": [
+   "TJ-0217.00000000.H64 1995",
+   "TJ-0217.00000000.H64 1996"
+  ]
+ },
+ "How Democracies Die|Steven Levitsky, Daniel Ziblatt|": {
+  "status": "confident",
+  "key": "OL18139175W",
+  "title": "How Democracies Die",
+  "authors": [
+   "Steven Levitsky",
+   "Daniel Ziblatt"
+  ],
+  "year": 2017,
+  "pages": 320,
+  "cover": 15161407,
+  "lcc": [
+   "JC-0423.00000000",
+   "JC-0423.00000000.L4855 2018",
+   "JC-0423.00000000.L4855 2019"
+  ]
+ },
+ "How Fascism Works|Jason Stanley|": {
+  "status": "confident",
+  "key": "OL17929883W",
+  "title": "How Fascism Works",
+  "authors": [
+   "Jason Stanley"
+  ],
+  "year": 2018,
+  "pages": 224,
+  "cover": 8259064,
+  "lcc": [
+   "JC-0481.00000000.S67 2018"
+  ]
+ },
+ "How to Calculate Quickly|Henry Sticker|": {
+  "status": "confident",
+  "key": "OL7507386W",
+  "title": "How to calculate quickly",
+  "authors": [
+   "Henry Sticker"
+  ],
+  "year": 1955,
+  "pages": 185,
+  "cover": 6886752,
+  "lcc": [
+   "QA-0111.00000000.S84 1955"
+  ]
+ },
+ "How to Live|Sarah Bakewell|OL15406919W": {
+  "status": "pinned",
+  "key": "OL15406919W",
+  "title": "How to Live",
+  "authors": [
+   "Sarah Bakewell"
+  ],
+  "year": 2010,
+  "pages": 389,
+  "cover": 6626129,
+  "lcc": [
+   "PQ-1643.00000000.B34 2010b"
+  ]
+ },
+ "How to Read a Book|Mortimer J. Adler, Charles Van Doren|": {
+  "status": "confident",
+  "key": "OL487444W",
+  "title": "How to Read a Book",
+  "authors": [
+   "Mortimer J. Adler"
+  ],
+  "year": 1940,
+  "pages": 398,
+  "cover": 15265864,
+  "lcc": [
+   "PN-0083.00000000",
+   "PN-0083.00000000.A43 1940a",
+   "PN-0083.00000000.A43 1972",
+   "PN-0083.00000000.A43 1992",
+   "PN-0083.00000000.A43 2014"
+  ]
+ },
+ "How to Solve It|G. Polya|": {
+  "status": "confident",
+  "key": "OL4569830W",
+  "title": "How to solve it",
+  "authors": [
+   "George Pólya"
+  ],
+  "year": 1945,
+  "pages": 253,
+  "cover": 15177896,
+  "lcc": [
+   "QA-0011.00000000 P6 1948",
+   "QA-0011.00000000.P6",
+   "QA-0011.00000000.P6 1945",
+   "QA-0011.00000000.P6 1957",
+   "QA-0011.00000000.P6 1971",
+   "QA-0011.00000000.P6 2004",
+   "QA-0011.00000000.P6 2009",
+   "QA-0011.00000000.P614 1965",
+   "QA-0011.20000000.P6 2004",
+   "QA-0063.00000000.P6 2004",
+   "QA-0063.00000000.P6 2014",
+   "QA-0076.00000000"
+  ]
+ },
+ "How to Stay Alive in the Woods|Bradford Angier|": {
+  "status": "confident",
+  "key": "OL18538469W",
+  "title": "How to stay alive in the woods",
+  "authors": [
+   "Bradford Angier"
+  ],
+  "year": 1960,
+  "pages": 285,
+  "cover": 9222882,
+  "lcc": []
+ },
+ "I Am a Strange Loop|Douglas R. Hofstadter|": {
+  "status": "confident",
+  "key": "OL8067922W",
+  "title": "I Am a Strange Loop",
+  "authors": [
+   "Douglas R. Hofstadter"
+  ],
+  "year": 2007,
+  "pages": 424,
+  "cover": 8312244,
+  "lcc": [
+   "B--0029.00000000.H578 2007",
+   "BD-0438.50000000.H64 2007",
+   "BF-0311.00000000",
+   "BF-0311.00000000.H64 2007"
+  ]
+ },
+ "I Will Bear Witness 1933–1941|Victor Klemperer|": {
+  "status": "doubtful",
+  "key": "OL801444W",
+  "title": "Ich will Zeugnis ablegen bis zum letzten",
+  "authors": [
+   "Victor Klemperer"
+  ],
+  "year": 1995,
+  "pages": 550,
+  "cover": 13808004,
+  "lcc": [
+   "DD-0247.00000000.H5",
+   "DS-0135.00000000",
+   "DS-0135.00000000.G3315 K513",
+   "DS-0135.00000000.G3315 K545 1995",
+   "DS-0135.00000000.G3315 K54513 1998",
+   "DS-0135.00000000.G3315 K54513 1998b",
+   "DS-0135.00000000.G3315 K54513 2001",
+   "DS-0135.00000000.G3315 K5452 2002",
+   "DS-0135.00000000.G3315K54513",
+   "PC-2064.00000000.K5 A3 1995",
+   "PC-2064.00000000.K5 A3 1998",
+   "PC-2064.00000000.K5 A3 1998bx"
+  ]
+ },
+ "I Will Bear Witness 1942–1945|Victor Klemperer|": {
+  "status": "doubtful",
+  "key": "OL801444W",
+  "title": "Ich will Zeugnis ablegen bis zum letzten",
+  "authors": [
+   "Victor Klemperer"
+  ],
+  "year": 1995,
+  "pages": 550,
+  "cover": 227664,
+  "lcc": [
+   "DD-0247.00000000.H5",
+   "DS-0135.00000000",
+   "DS-0135.00000000.G3315 K513",
+   "DS-0135.00000000.G3315 K545 1995",
+   "DS-0135.00000000.G3315 K54513 1998",
+   "DS-0135.00000000.G3315 K54513 1998b",
+   "DS-0135.00000000.G3315 K54513 2001",
+   "DS-0135.00000000.G3315 K5452 2002",
+   "DS-0135.00000000.G3315K54513",
+   "PC-2064.00000000.K5 A3 1995",
+   "PC-2064.00000000.K5 A3 1998",
+   "PC-2064.00000000.K5 A3 1998bx"
+  ]
+ },
+ "If Then|Jill Lepore|": {
+  "status": "confident",
+  "key": "OL20979914W",
+  "title": "If Then",
+  "authors": [
+   "Jill Lepore"
+  ],
+  "year": 2020,
+  "pages": 432,
+  "cover": 10316638,
+  "lcc": [
+   "HM-0846.00000000",
+   "QA-0076.90000000.D343 L47 2020",
+   "QA-0076.90000000.D343L47 2020"
+  ]
+ },
+ "In the Garden of Beasts|Erik Larson|": {
+  "status": "confident",
+  "key": "OL15738124W",
+  "title": "In the garden of beasts",
+  "authors": [
+   "Erik Larson"
+  ],
+  "year": 2011,
+  "pages": 481,
+  "cover": 12607585,
+  "lcc": [
+   "D--0757.90000000",
+   "E--0748.00000000.D6 L37 2011",
+   "E--0748.00000000.D6 L37 2011b",
+   "E--0748.00000000.D6 L37 2012",
+   "E--0748.00000000.D6L37 2011"
+  ]
+ },
+ "Influence|Robert B. Cialdini|": {
+  "status": "confident",
+  "key": "OL3902892W",
+  "title": "Influence",
+  "authors": [
+   "Robert B. Cialdini"
+  ],
+  "year": 1983,
+  "pages": 275,
+  "cover": 14633417,
+  "lcc": [
+   "BF-0637.00000000.P4",
+   "BF-0637.00000000.P4 C5 1984",
+   "BF-0637.00000000.P4 C5 1985",
+   "BF-0637.00000000.P4 C5 1985b",
+   "BF-0774.00000000.C53 1988",
+   "BF-0774.00000000.C53 1993",
+   "BF-0774.00000000.C53 2001",
+   "BF-0774.00000000.C53 2009",
+   "BF-0774.00000000.C533 2007",
+   "BF-0774.00000000.C73 2001",
+   "BF-0774.00000000.C73 2007",
+   "BF-0774.00000000.C73 2008"
+  ]
+ },
+ "Into Thin Air|Jon Krakauer|": {
+  "status": "confident",
+  "key": "OL1974548W",
+  "title": "Into Thin Air",
+  "authors": [
+   "Jon Krakauer"
+  ],
+  "year": 1996,
+  "pages": 341,
+  "cover": 15626255,
+  "lcc": [
+   "F--0000.00000000 K89I",
+   "GV-0199.44000000",
+   "GV-0199.44000000.E85 K725 1997",
+   "GV-0199.44000000.E85 K725 1997ab",
+   "GV-0199.44000000.E85 K725 1997b",
+   "GV-0199.44000000.E85 K725 1998",
+   "GV-0199.44000000.E85 K725 1998b",
+   "GV-0199.44000000.E85K725",
+   "GV-0199.44000000.E85K725 199"
+  ]
+ },
+ "Into the Wild|Jon Krakauer|": {
+  "status": "confident",
+  "key": "OL1974546W",
+  "title": "Into the Wild",
+  "authors": [
+   "Jon Krakauer"
+  ],
+  "year": 1996,
+  "pages": 284,
+  "cover": 14302619,
+  "lcc": [
+   "CT-9971.00000000.M35 K73 1996",
+   "CT-9971.00000000.M35K73 1996",
+   "CT-9971.00000000.M38 K73 1997",
+   "CT-9971.00000000.M38 K73 2007",
+   "CT-9971.00000000.M38K73 1997",
+   "F--0910.70000000",
+   "PS-3561.00000000.R238"
+  ]
+ },
+ "Jane Eyre|Charlotte Brontë|": {
+  "status": "confident",
+  "key": "OL1095427W",
+  "title": "Jane Eyre",
+  "authors": [
+   "Charlotte Brontë"
+  ],
+  "year": 1847,
+  "pages": 484,
+  "cover": 12752089,
+  "lcc": [
+   "AC-0001.00000000.E8 no. 287",
+   "GV-1220.70000000.M45 1991",
+   "HQ-1155.00000000",
+   "PE-0000.00000000",
+   "PE-1126.00000000.A2 W478 1990",
+   "PE-1127.00000000.L6 B64 1957",
+   "PL-8689.40000000.M33 1974",
+   "PN-6737.00000000",
+   "PR-0000.00000000",
+   "PR-4165.00000000",
+   "PR-4166.00000000",
+   "PR-4167.00000000"
+  ]
+ },
+ "Jude the Obscure|Thomas Hardy|": {
+  "status": "confident",
+  "key": "OL44986W",
+  "title": "Jude the Obscure",
+  "authors": [
+   "Thomas Hardy"
+  ],
+  "year": 1895,
+  "pages": 451,
+  "cover": 15098740,
+  "lcc": [
+   "PR-4740.00000000",
+   "PR-4746.00000000",
+   "PR-4746.00000000 A1 1896",
+   "PR-4746.00000000 A1 1957",
+   "PR-4746.00000000 Ju 1978",
+   "PR-4746.00000000 Ju12",
+   "PR-4746.00000000 Ju16",
+   "PR-4746.00000000 Ju29",
+   "PR-4746.00000000 Ju3",
+   "PR-4746.00000000 Ju32",
+   "PR-4746.00000000 Ju33",
+   "PR-4746.00000000 Ju36"
+  ]
+ },
+ "Julius Caesar|William Shakespeare|": {
+  "status": "confident",
+  "key": "OL362702W",
+  "title": "Julius Caesar",
+  "authors": [
+   "William Shakespeare"
+  ],
+  "year": 1656,
+  "pages": 136,
+  "cover": 10871868,
+  "lcc": [
+   "B--0744.30000000.P7513 2016eb",
+   "PN-2093.00000000.A44 1877 no. Thr. E/J",
+   "PN-3448.00000000.P8 F7",
+   "PN-3448.00000000.P8 F7 1955",
+   "PQ-3989.20000000.M35 R6",
+   "PR-1243.00000000.D6 vol. 3, no. 2",
+   "PR-1243.00000000.I4 vol. 4",
+   "PR-2750.00000000",
+   "PR-2750.00000000.A08 1684",
+   "PR-2750.00000000.A1 2009",
+   "PR-2750.00000000.B08 1996",
+   "PR-2751.00000000.A1508 1925"
+  ]
+ },
+ "Kitchen Confidential|Anthony Bourdain|": {
+  "status": "confident",
+  "key": "OL3348011W",
+  "title": "Kitchen Confidential",
+  "authors": [
+   "Anthony Bourdain"
+  ],
+  "year": 2000,
+  "pages": 320,
+  "cover": 15139804,
+  "lcc": [
+   "TX-0649.00000000",
+   "TX-0649.00000000.B58 A3 2000",
+   "TX-0649.00000000.B58 A3 2000a",
+   "TX-0649.00000000.B58 A3 2001",
+   "TX-0649.00000000.B58 A3 2001a",
+   "TX-0649.00000000.B58 A3 2002",
+   "TX-0649.00000000.B58 A3 2007",
+   "TX-0649.00000000.B58 A3 2012",
+   "TX-0649.00000000.B58 A3 2018",
+   "TX-0649.00000000.B58A3 2000a",
+   "TX-0649.00000000.B58A3 2001a",
+   "TX-0649.00000000.B58A3 2007"
+  ]
+ },
+ "Last Orders|Graham Swift|": {
+  "status": "confident",
+  "key": "OL3260505W",
+  "title": "Last orders",
+  "authors": [
+   "Graham Swift",
+   "Graham Swift"
+  ],
+  "year": 1996,
+  "pages": 304,
+  "cover": 9650191,
+  "lcc": [
+   "PR-6069.00000000",
+   "PR-6069.00000000.W47",
+   "PR-6069.00000000.W47 L3 1996",
+   "PR-6069.00000000.W47 L3 1996a",
+   "PR-6069.00000000.W47 L3 1997",
+   "PR-6069.00000000.W47 L38 1996",
+   "PR-6069.00000000.W476 L3 1996",
+   "PR-6069.00000000.W47L3 1996"
+  ]
+ },
+ "Leviathan|Thomas Hobbes|": {
+  "status": "confident",
+  "key": "OL653987W",
+  "title": "Leviathan",
+  "authors": [
+   "Thomas Hobbes"
+  ],
+  "year": 1651,
+  "pages": 508,
+  "cover": 6976075,
+  "lcc": [
+   "B--0065.00000000.H62 1958",
+   "JC-0000.00000000",
+   "JC-0153.00000000",
+   "JC-0153.00000000 H65 1904",
+   "JC-0153.00000000 H65 1907",
+   "JC-0153.00000000 H65 1946",
+   "JC-0153.00000000 H682 1914",
+   "JC-0153.00000000.H583 2009",
+   "JC-0153.00000000.H6 1887",
+   "JC-0153.00000000.H63 1894x",
+   "JC-0153.00000000.H65",
+   "JC-0153.00000000.H65 1651a"
+  ]
+ },
+ "Life and Fate|Vasily Grossman|OL157104W": {
+  "status": "pinned",
+  "key": "OL157104W",
+  "title": "Жизнь и судьба",
+  "authors": [
+   "Василий Семёнович Гроссман"
+  ],
+  "year": 1980,
+  "pages": 880,
+  "cover": 12849038,
+  "lcc": [
+   "PG-3476.00000000.G7",
+   "PG-3476.00000000.G7 Z2127 2015",
+   "PG-3476.00000000.G7 Z35 1980",
+   "PG-3476.00000000.G7 Z35 1988",
+   "PG-3476.00000000.G7 Z35 1990",
+   "PG-3476.00000000.G7 Z35 2006",
+   "PG-3476.00000000.G7 Z3513 1985",
+   "PG-3476.00000000.G7 Z3513 1986",
+   "PG-3476.00000000.G7 Z3513 1987",
+   "PG-3476.00000000.G7 Z3513 2006",
+   "PG-3476.00000000.G7 Z3518 2008",
+   "PG-3476.00000000.G7 Z48 2005"
+  ]
+ },
+ "Lincoln on Leadership|Donald T. Phillips|": {
+  "status": "confident",
+  "key": "OL1807678W",
+  "title": "Lincoln on Leadership",
+  "authors": [
+   "Donald T. Phillips"
+  ],
+  "year": 1992,
+  "pages": 198,
+  "cover": 285557,
+  "lcc": [
+   "E--0457.20000000.P54 1992"
+  ]
+ },
+ "Lonesome Dove|Larry McMurtry|": {
+  "status": "confident",
+  "key": "OL134601W",
+  "title": "Lonesome Dove",
+  "authors": [
+   "Larry McMurtry"
+  ],
+  "year": 1985,
+  "pages": 945,
+  "cover": 14819521,
+  "lcc": [
+   "PS-3563.00000000.A319",
+   "PS-3563.00000000.A319 L6 1985",
+   "PS-3563.00000000.A319 L6 1986",
+   "PS-3563.00000000.A319 L6 1986x",
+   "PS-3563.00000000.A319 L6 2000",
+   "PS-3563.00000000.A319 L6 2010",
+   "PS-3563.00000000.A319L6 1985",
+   "PS-3563.00000000.A319L6 2000"
+  ]
+ },
+ "Lost in the Cosmos|Walker Percy|": {
+  "status": "confident",
+  "key": "OL15843883W",
+  "title": "Lost in the cosmos",
+  "authors": [
+   "Walker Percy"
+  ],
+  "year": 1983,
+  "pages": 262,
+  "cover": 177062,
+  "lcc": [
+   "PS-3566.00000000.E6912 L6 1983",
+   "PS-3566.00000000.E6912 L6 2000",
+   "PS-3566.00000000.E6912L6 1983",
+   "PS-3566.00000000.E6912L6 2000"
+  ]
+ },
+ "Marathon: The Ultimate Training Guide|Hal Higdon|": {
+  "status": "confident",
+  "key": "OL2660964W",
+  "title": "Marathon",
+  "authors": [
+   "Hal Higdon",
+   "Anita Zippin"
+  ],
+  "year": 1993,
+  "pages": 224,
+  "cover": 8633346,
+  "lcc": [
+   "GV-1065.00000000",
+   "GV-1065.00000000.H54 1993",
+   "GV-1065.17000000.T73 H55 1999",
+   "GV-1065.17000000.T73 H55 2005",
+   "PL-4251.00000000.N632 N38 2014",
+   "PS-3608.00000000.I356 M37 2009"
+  ]
+ },
+ "Meditations|Marcus Aurelius|": {
+  "status": "confident",
+  "key": "OL1317211W",
+  "title": "Meditations",
+  "authors": [
+   "Marcus Aurelius"
+  ],
+  "year": 1626,
+  "pages": 204,
+  "cover": 15175524,
+  "lcc": [
+   "AC-0001.00000000.E8 1948 no.9 DO NOT CLASS IN 'A'",
+   "AC-0001.00000000.E8 no. 9",
+   "B--0561.00000000.D5 E6",
+   "B--0580.00000000",
+   "B--0580.00000000 C65",
+   "B--0580.00000000 F35",
+   "B--0580.00000000 F37",
+   "B--0580.00000000 F37 1968",
+   "B--0580.00000000 G77",
+   "B--0580.00000000 J33",
+   "B--0580.00000000 L6 1880A",
+   "B--0580.00000000 L6 1885"
+  ]
+ },
+ "Moby-Dick|Herman Melville|": {
+  "status": "confident",
+  "key": "OL102749W",
+  "title": "Moby Dick",
+  "authors": [
+   "Herman Melville"
+  ],
+  "year": 1851,
+  "pages": 452,
+  "cover": 15185902,
+  "lcc": [
+   "AC-0001.00000000.E8 no. 179",
+   "AC-0001.00000000.E8 no. 179a",
+   "AC-0001.00000000.G7 V.48",
+   "AC-0001.00000000.G72 vol. 48",
+   "M--1540.00000000 H545 M6",
+   "N--7092.00000000.S9",
+   "PE-0000.00000000",
+   "PE-1119.00000000",
+   "PE-1127.00000000.L6 M4",
+   "PE-1128.00000000.E8 2008",
+   "PN-2287.00000000.D32 Z9577",
+   "PN-6727.00000000.F875 M63 2007"
+  ]
+ },
+ "Naked|David Sedaris|": {
+  "status": "confident",
+  "key": "OL2693083W",
+  "title": "Naked",
+  "authors": [
+   "David Sedaris"
+  ],
+  "year": 1997,
+  "pages": 319,
+  "cover": 10182778,
+  "lcc": [
+   "PS-3569.00000000.E314",
+   "PS-3569.00000000.E314 Z469 1997",
+   "PS-3569.00000000.E314 Z469 1997b",
+   "PS-3569.00000000.E314 Z469 1998",
+   "PS-3569.00000000.E314Z469 1997",
+   "PS-3569.00000000.E314Z469 2013"
+  ]
+ },
+ "Narcissus and Goldmund|Hermann Hesse|": {
+  "status": "confident",
+  "key": "OL37991055W",
+  "title": "Narcissus and Goldmund",
+  "authors": [
+   "Hermann Hesse"
+  ],
+  "year": 1971,
+  "pages": 322,
+  "cover": 15359206,
+  "lcc": []
+ },
+ "Night|Elie Wiesel|": {
+  "status": "confident",
+  "key": "OL13341644W",
+  "title": "Night",
+  "authors": [
+   "Elie Wiesel",
+   "Marion Wiesel"
+  ],
+  "year": 1960,
+  "pages": 152,
+  "cover": 7732035,
+  "lcc": [
+   "D--0810.00000000.J4 W514195 2010",
+   "D--0810.00000000.J4 W5166 2007",
+   "DS-0135.00000000.R73W54813 2017"
+  ]
+ },
+ "No Country for Old Men|Cormac McCarthy|": {
+  "status": "confident",
+  "key": "OL40875W",
+  "title": "No Country for Old Men",
+  "authors": [
+   "Cormac McCarthy"
+  ],
+  "year": 1900,
+  "pages": 302,
+  "cover": 15248080,
+  "lcc": [
+   "PS-3563.00000000.C337",
+   "PS-3563.00000000.C337 N6 2005",
+   "PS-3563.00000000.C337 N6 2005b",
+   "PS-3563.00000000.C337 N6 2007",
+   "PS-3563.00000000.C337 N618 2006",
+   "PS-3563.00000000.C337 N618 2008",
+   "PS-3563.00000000.C337 N619 2008",
+   "PS-3563.00000000.C337N6 2005",
+   "PS-3563.00000000.C337N6 2006"
+  ]
+ },
+ "Nobody Wants to Read Your Sh*t|Steven Pressfield|": {
+  "status": "confident",
+  "key": "OL22070361W",
+  "title": "Nobody Wants to Read Your Sh*t",
+  "authors": [
+   "Steven Pressfield",
+   "Shawn Coyne"
+  ],
+  "year": 2016,
+  "pages": 208,
+  "cover": 10434562,
+  "lcc": []
+ },
+ "Noise|Daniel Kahneman, Olivier Sibony, Cass R. Sunstein|": {
+  "status": "confident",
+  "key": "OL17962180W",
+  "title": "Noise",
+  "authors": [
+   "Daniel Kahneman",
+   "Olivier Sibony",
+   "Cass R. Sunstein"
+  ],
+  "year": 2021,
+  "pages": 480,
+  "cover": 11130073,
+  "lcc": [
+   "BF-0447.00000000.K34 2021",
+   "BF-0448.00000000",
+   "BF-0448.00000000.K3 2022",
+   "BF-0448.00000000.K35 2021"
+  ]
+ },
+ "Norwood|Charles Portis|": {
+  "status": "confident",
+  "key": "OL104534W",
+  "title": "Norwood",
+  "authors": [
+   "Charles Portis"
+  ],
+  "year": 1966,
+  "pages": 191,
+  "cover": 6946396,
+  "lcc": [
+   "PS-3566.00000000.O663 N6 1985",
+   "PS-3566.00000000.O663 N6 1999",
+   "PS-3566.00000000.O663 No",
+   "PS-3566.00000000.O663N6 1999",
+   "PZ-0004.00000000.P8496 No"
+  ]
+ },
+ "Nothing Is True and Everything Is Possible|Peter Pomerantsev|": {
+  "status": "confident",
+  "key": "OL18821170W",
+  "title": "Nothing is true and everything is possible",
+  "authors": [
+   "Peter Pomerantsev"
+  ],
+  "year": 2012,
+  "pages": 288,
+  "cover": 14828153,
+  "lcc": [
+   "HN-0530.20000000.A8",
+   "HN-0530.20000000.A8 P665 2014",
+   "HN-0530.20000000.A8 P665 2015",
+   "HN-0530.20000000.A8P665 2014"
+  ]
+ },
+ "On Grand Strategy|John Lewis Gaddis|": {
+  "status": "confident",
+  "key": "OL19742371W",
+  "title": "On grand strategy",
+  "authors": [
+   "John Lewis Gaddis"
+  ],
+  "year": 2018,
+  "pages": 384,
+  "cover": 11609575,
+  "lcc": [
+   "JC-0330.30000000",
+   "U--0162.00000000.G125 2018",
+   "U--0162.00000000.G23 2018"
+  ]
+ },
+ "On the Origin of Species|Charles Darwin|": {
+  "status": "confident",
+  "key": "OL515051W",
+  "title": "On the origin of species by means of natural selection",
+  "authors": [
+   "Charles Darwin"
+  ],
+  "year": 1859,
+  "pages": 502,
+  "cover": 8236303,
+  "lcc": [
+   "AC-0001.00000000.A4",
+   "AC-0001.00000000.A4 .O 1909",
+   "AC-0001.00000000.A4 Vol.11 1937",
+   "AC-0001.00000000.G72 1990 vol. 49",
+   "AC-0001.00000000.G72 vol. 49",
+   "E--0173.00000000.A4 1910",
+   "QH-0365.00000000",
+   "QH-0365.00000000 O2 1859a",
+   "QH-0365.00000000 O2 1880",
+   "QH-0365.00000000 O2 1900",
+   "QH-0365.00000000 O2 1902",
+   "QH-0365.00000000 O2 1910"
+  ]
+ },
+ "On the Wealth of Nations|P. J. O'Rourke|": {
+  "status": "confident",
+  "key": "OL21502158W",
+  "title": "On the Wealth of Nations",
+  "authors": [
+   "P. J. O'Rourke"
+  ],
+  "year": 2007,
+  "pages": 256,
+  "cover": 10793340,
+  "lcc": [
+   "HB-0161.00000000.O76 2007",
+   "HB-0161.00000000.O76 2008"
+  ]
+ },
+ "One Hundred Years of Solitude|Gabriel García Márquez|OL274505W": {
+  "status": "pinned",
+  "key": "OL274505W",
+  "title": "Cien años de soledad",
+  "authors": [
+   "Gabriel García Márquez"
+  ],
+  "year": 1967,
+  "pages": 432,
+  "cover": 11689779,
+  "lcc": [
+   "PQ-0000.00000000",
+   "PQ-8130.17000000.A73 C514 1980",
+   "PQ-8180.17000000 A73 C5 1968",
+   "PQ-8180.17000000.A3 C519 2007",
+   "PQ-8180.17000000.A67 C514 1995",
+   "PQ-8180.17000000.A73",
+   "PQ-8180.17000000.A73 C5",
+   "PQ-8180.17000000.A73 C5 1982",
+   "PQ-8180.17000000.A73 C5 1984",
+   "PQ-8180.17000000.A73 C5 1987",
+   "PQ-8180.17000000.A73 C5 1989",
+   "PQ-8180.17000000.A73 C5 1990"
+  ]
+ },
+ "One Long River of Song|Brian Doyle|": {
+  "status": "confident",
+  "key": "OL20641948W",
+  "title": "One Long River of Song",
+  "authors": [
+   "Brian Doyle",
+   "David James Duncan"
+  ],
+  "year": 2019,
+  "pages": 262,
+  "cover": 9261182,
+  "lcc": [
+   "PS-3604.00000000.O9547",
+   "PS-3604.00000000.O9547 A6 2019"
+  ]
+ },
+ "Other Minds|Peter Godfrey-Smith|": {
+  "status": "confident",
+  "key": "OL17894924W",
+  "title": "Other Minds",
+  "authors": [
+   "Peter Godfrey-Smith"
+  ],
+  "year": 2016,
+  "pages": 272,
+  "cover": 13304675,
+  "lcc": [
+   "BD-0418.30000000",
+   "QM-0451.00000000.G58 2016"
+  ]
+ },
+ "Outliers|Malcolm Gladwell|": {
+  "status": "confident",
+  "key": "OL5749847W",
+  "title": "Outliers",
+  "authors": [
+   "Malcolm Gladwell"
+  ],
+  "year": 2008,
+  "pages": 320,
+  "cover": 15032287,
+  "lcc": [
+   "BF-0637.00000000.S8",
+   "BF-0637.00000000.S8 G533 2008",
+   "BF-0637.00000000.S8 G533 2008eb",
+   "BF-0637.00000000.S8 G533 2011",
+   "BF-0637.00000000.S8 G533 2013",
+   "BF-0637.00000000.S8 G53318 2008",
+   "BF-0637.00000000.S8G533 2008",
+   "BJ-1611.20000000"
+  ]
+ },
+ "Pale Blue Dot|Carl Sagan|": {
+  "status": "confident",
+  "key": "OL2950948W",
+  "title": "Pale Blue Dot",
+  "authors": [
+   "Carl Sagan"
+  ],
+  "year": 1994,
+  "pages": 429,
+  "cover": 9242604,
+  "lcc": [
+   "QB-0500.26200000",
+   "QB-0500.26200000.S24 1994"
+  ]
+ },
+ "Paradise Lost|John Milton|": {
+  "status": "confident",
+  "key": "OL810991W",
+  "title": "Paradise Lost",
+  "authors": [
+   "John Milton"
+  ],
+  "year": 1667,
+  "pages": 333,
+  "cover": 6018370,
+  "lcc": [
+   "PR-0000.00000000",
+   "PR-3550.00000000",
+   "PR-3550.00000000.D77",
+   "PR-3552.00000000.E33 1969",
+   "PR-3560.00000000",
+   "PR-3560.00000000 .1765",
+   "PR-3560.00000000 1669",
+   "PR-3560.00000000 1674",
+   "PR-3560.00000000 1678",
+   "PR-3560.00000000 1711",
+   "PR-3560.00000000 1749",
+   "PR-3560.00000000 1750"
+  ]
+ },
+ "Poetry Is Not a Luxury||OL42404630W": {
+  "status": "pinned",
+  "key": "OL42404630W",
+  "title": "Poetry Is Not a Luxury",
+  "authors": [
+   "Anonymous"
+  ],
+  "year": 2025,
+  "pages": 224,
+  "cover": null,
+  "lcc": [
+   "PN-6101.00000000.P5424 2025"
+  ]
+ },
+ "Predictably Irrational|Dan Ariely|": {
+  "status": "confident",
+  "key": "OL20366709W",
+  "title": "Predictably irrational",
+  "authors": [
+   "Dan Ariely"
+  ],
+  "year": 2008,
+  "pages": 306,
+  "cover": 15447638,
+  "lcc": [
+   "BF-0442.00000000",
+   "BF-0448.00000000.A75 2009"
+  ]
+ },
+ "Principles|Ray Dalio|OL18147675W": {
+  "status": "pinned",
+  "key": "OL18147675W",
+  "title": "Principles",
+  "authors": [
+   "Ray Dalio"
+  ],
+  "year": 2017,
+  "pages": 592,
+  "cover": 14839594,
+  "lcc": [
+   "HD-0031.20000000",
+   "HF-5386.00000000.D167 2017"
+  ]
+ },
+ "Prisoner's Dilemma|William Poundstone|": {
+  "status": "confident",
+  "key": "OL118148W",
+  "title": "Prisoner's dilemma",
+  "authors": [
+   "William Poundstone"
+  ],
+  "year": 1992,
+  "pages": 290,
+  "cover": 10003999,
+  "lcc": [
+   "QA-0029.00000000.V66 P68 1992",
+   "QA-0029.00000000.V66 P68 1993",
+   "QA-0029.00000000.V66P68 1993"
+  ]
+ },
+ "Provinces of Night|William Gay|": {
+  "status": "confident",
+  "key": "OL464028W",
+  "title": "Provinces of Night",
+  "authors": [
+   "William Gay"
+  ],
+  "year": 2000,
+  "pages": 304,
+  "cover": 8272360,
+  "lcc": [
+   "PS-3557.00000000.A985",
+   "PS-3557.00000000.A985 P76 2000"
+  ]
+ },
+ "Proving Darwin|Gregory Chaitin|": {
+  "status": "confident",
+  "key": "OL16263045W",
+  "title": "Proving Darwin",
+  "authors": [
+   "Gregory J. Chaitin"
+  ],
+  "year": 2012,
+  "pages": 123,
+  "cover": 9834798,
+  "lcc": [
+   "QH-0371.30000000.M37 C42 2012"
+  ]
+ },
+ "Pulphead|John Jeremiah Sullivan|": {
+  "status": "confident",
+  "key": "OL15980842W",
+  "title": "Pulphead",
+  "authors": [
+   "John Jeremiah Sullivan"
+  ],
+  "year": 2011,
+  "pages": 393,
+  "cover": 11418732,
+  "lcc": [
+   "AC-0008.00000000.S78135 2011",
+   "AC-0008.00000000.S78135 2012"
+  ]
+ },
+ "Quiet|Susan Cain|": {
+  "status": "confident",
+  "key": "OL16484595W",
+  "title": "Quiet",
+  "authors": [
+   "Susan Cain"
+  ],
+  "year": 2012,
+  "pages": 368,
+  "cover": 15777896,
+  "lcc": [
+   "BF-0698.35000000.I59",
+   "BF-0698.35000000.I59 C35 2012",
+   "BF-0698.35000000.I59 C35 2012b",
+   "BF-0698.35000000.I59 C35 2013",
+   "BF-0698.35000000.I59C35 2012",
+   "BF-0698.35000000.I59C35 2013"
+  ]
+ },
+ "Rabbit, Run|John Updike|": {
+  "status": "confident",
+  "key": "OL463709W",
+  "title": "Rabbit, Run",
+  "authors": [
+   "John Updike"
+  ],
+  "year": 1960,
+  "pages": 308,
+  "cover": 13028908,
+  "lcc": [
+   "PS-3541.00000000.P47 R27 1966x",
+   "PS-3571.00000000.P4",
+   "PS-3571.00000000.P4 A6 1981",
+   "PS-3571.00000000.P4 A6 2003b",
+   "PS-3571.00000000.P4 A6 2018",
+   "PS-3571.00000000.P4 R16 1994",
+   "PS-3571.00000000.P4 R3 1960",
+   "PS-3571.00000000.P4 R3 1961",
+   "PS-3571.00000000.P4 R3 1962",
+   "PS-3571.00000000.P4 R3 1964",
+   "PS-3571.00000000.P4 R3 1964b",
+   "PS-3571.00000000.P4 R3 1972"
+  ]
+ },
+ "Ralph Waldo Emerson Collection|Ralph Waldo Emerson|": {
+  "status": "confident",
+  "key": "OL28396809W",
+  "title": "Ralph Waldo Emerson Collection",
+  "authors": [
+   "Ralph Waldo Emerson"
+  ],
+  "year": 2021,
+  "pages": null,
+  "cover": null,
+  "lcc": []
+ },
+ "Range|David Epstein|": {
+  "status": "confident",
+  "key": "OL20803380W",
+  "title": "Range",
+  "authors": [
+   "David Epstein"
+  ],
+  "year": 2019,
+  "pages": 352,
+  "cover": 14371600,
+  "lcc": [
+   "BF-0378.00000000.E94",
+   "BF-0378.00000000.E94E67 2019"
+  ]
+ },
+ "Republic|Plato|OL51831W": {
+  "status": "pinned",
+  "key": "OL51831W",
+  "title": "πολιτεία",
+  "authors": [
+   "Plato"
+  ],
+  "year": 1554,
+  "pages": 397,
+  "cover": 15098143,
+  "lcc": [
+   "AC-0001.00000000.E8 no. 64",
+   "B--0023.00000000.P55 27. Bd.",
+   "B--0023.00000000.P55 27.bd.",
+   "B--0383.00000000.A2 A4",
+   "B--0383.00000000.A5 J8 1921",
+   "JA-0071.00000000",
+   "JC-0000.00000000",
+   "JC-0071.00000000",
+   "JC-0071.00000000 P34 1999",
+   "JC-0071.00000000 P35 1901",
+   "JC-0071.00000000 P35 1906A",
+   "JC-0071.00000000 P35 1923"
+  ]
+ },
+ "Rubicon|Tom Holland|": {
+  "status": "confident",
+  "key": "OL5188679W",
+  "title": "Rubicon",
+  "authors": [
+   "Tom Holland"
+  ],
+  "year": 2003,
+  "pages": 432,
+  "cover": 746976,
+  "lcc": [
+   "DG-0254.00000000.H65 2003",
+   "DG-0254.00000000.H65 2004",
+   "DG-0266.00000000.H64 2004",
+   "DG-0266.00000000.H64 2005",
+   "DG-0266.00000000.H65 2003",
+   "DG-0266.00000000.H65 2003b"
+  ]
+ },
+ "Rules for Radicals|Saul D. Alinsky|": {
+  "status": "confident",
+  "key": "OL4782340W",
+  "title": "Rules for radicals",
+  "authors": [
+   "Saul David Alinsky"
+  ],
+  "year": 1971,
+  "pages": 196,
+  "cover": 419761,
+  "lcc": [
+   "HN-0065.00000000 A675 1972",
+   "HN-0065.00000000.A675",
+   "HN-0065.00000000.A675 1972",
+   "HN-0065.00000000.A675 1989"
+  ]
+ },
+ "Sapiens|Yuval Noah Harari|": {
+  "status": "confident",
+  "key": "OL17075811W",
+  "title": "Sapiens",
+  "authors": [
+   "Yuval Noah Harari"
+  ],
+  "year": 2011,
+  "pages": 456,
+  "cover": 9137127,
+  "lcc": [
+   "CB-0025.00000000.H3713 2014",
+   "CB-0025.00000000.H3713 2020 v.1",
+   "CB-0113.00000000.H4 H3713 2014",
+   "CB-0113.00000000.H4 H3713 2015",
+   "CB-0113.00000000.H4 H3713 2018",
+   "CB-0113.00000000.H4 H3716 2015",
+   "CB-0113.00000000.H4 H37413 2020",
+   "CB-0113.00000000.H4H3713 2015",
+   "GN-0050.40000000"
+  ]
+ },
+ "Scale|Geoffrey West|": {
+  "status": "confident",
+  "key": "OL17826327W",
+  "title": "Scale",
+  "authors": [
+   "Geoffrey West"
+  ],
+  "year": 2015,
+  "pages": 479,
+  "cover": 13856931,
+  "lcc": [
+   "H--0061.27000000.W47 2017",
+   "H--0061.27000000.W47 2018",
+   "H--0061.27000000.W474 2018"
+  ]
+ },
+ "Seize the Day|Saul Bellow|": {
+  "status": "confident",
+  "key": "OL506115W",
+  "title": "Seize the Day",
+  "authors": [
+   "Saul Bellow"
+  ],
+  "year": 1956,
+  "pages": 126,
+  "cover": 10002896,
+  "lcc": [
+   "PR-6019.00000000.O9",
+   "PS-3503.00000000.E4488",
+   "PS-3503.00000000.E4488 S4",
+   "PS-3503.00000000.E4488 S4 1956b",
+   "PS-3503.00000000.E4488 S4 1976",
+   "PS-3503.00000000.E4488 S4 1996",
+   "PS-3503.00000000.E4488 S4 2001",
+   "PS-3503.00000000.E4488 S4 2003",
+   "PS-3503.00000000.E4488S4 1996"
+  ]
+ },
+ "Sex, Death, and Fly-Fishing|John Gierach|OL1977215W": {
+  "status": "pinned",
+  "key": "OL1977215W",
+  "title": "Sex, Death and Flyfishing",
+  "authors": [
+   "John Gierach"
+  ],
+  "year": 1990,
+  "pages": 238,
+  "cover": 4030873,
+  "lcc": [
+   "SH-0456.00000000.G577",
+   "SH-0456.00000000.G577 1990"
+  ]
+ },
+ "Slack|Tom DeMarco|": {
+  "status": "confident",
+  "key": "OL8526427W",
+  "title": "Slack",
+  "authors": [
+   "Tom DeMarco"
+  ],
+  "year": 2001,
+  "pages": 240,
+  "cover": 527969,
+  "lcc": [
+   "HD-0031.00000000 D4222 2001",
+   "HD-0031.00000000.D4222 2001"
+  ]
+ },
+ "Slaughterhouse-Five|Kurt Vonnegut|": {
+  "status": "confident",
+  "key": "OL98459W",
+  "title": "Slaughterhouse-Five",
+  "authors": [
+   "Kurt Vonnegut"
+  ],
+  "year": 1956,
+  "pages": 200,
+  "cover": 15229614,
+  "lcc": [
+   "PN-6733.00000000",
+   "PS-3572.00000000 O48 S5 1969",
+   "PS-3572.00000000 O65 S4 1972",
+   "PS-3572.00000000.O5",
+   "PS-3572.00000000.O5 A6 1980",
+   "PS-3572.00000000.O5 S52 1991",
+   "PS-3572.00000000.O5 S55 1991",
+   "PS-3572.00000000.O5 S6 1969",
+   "PS-3572.00000000.O5 S6 1970",
+   "PS-3572.00000000.O5 S6 1994",
+   "PS-3572.00000000.O5 S6 1998",
+   "PS-3572.00000000.O5 S6 2005"
+  ]
+ },
+ "Smiley's People|John le Carré|": {
+  "status": "confident",
+  "key": "OL15723133W",
+  "title": "Smiley's People",
+  "authors": [
+   "John le Carré"
+  ],
+  "year": 1979,
+  "pages": 388,
+  "cover": 6751545,
+  "lcc": [
+   "PR-6005.00000000.O76 S53",
+   "PR-6015.00000000.I3",
+   "PR-6062.00000000.E3 S62",
+   "PR-6062.00000000.E33",
+   "PR-6062.00000000.E33 S57 1980",
+   "PR-6062.00000000.E33 S6 2002",
+   "PR-6062.00000000.E33 S62 1980b",
+   "PR-6062.00000000.E33 Sn 1979",
+   "PR-6062.00000000.E33 Sn 1980",
+   "PZ-0004.00000000.L4526 Sn 1979",
+   "PZ-0004.00000000.L4526 Sn 1980"
+  ]
+ },
+ "Something Wicked This Way Comes|Ray Bradbury|": {
+  "status": "confident",
+  "key": "OL103194W",
+  "title": "Something Wicked This Way Comes",
+  "authors": [
+   "Ray Bradbury"
+  ],
+  "year": 1962,
+  "pages": 278,
+  "cover": 14831324,
+  "lcc": [
+   "PS-3503.00000000.R167",
+   "PS-3503.00000000.R167 S66 1983",
+   "PS-3503.00000000.R167 S66 1988",
+   "PS-3503.00000000.R167 S66 1998",
+   "PS-3503.00000000.R167 S66 1999",
+   "PS-3503.00000000.R167 S66 2000",
+   "PS-3503.00000000.R167 S66 2017",
+   "PS-3503.00000000.R167 So",
+   "PS-3503.00000000.R167S66 1999",
+   "PS-3503.00000000.R167S66 2017",
+   "PZ-0003.00000000.B72453",
+   "PZ-0003.00000000.B72453 So"
+  ]
+ },
+ "South of Broad|Pat Conroy|": {
+  "status": "confident",
+  "key": "OL2908759W",
+  "title": "South of Broad",
+  "authors": [
+   "Pat Conroy"
+  ],
+  "year": 2009,
+  "pages": 647,
+  "cover": 6258846,
+  "lcc": [
+   "PS-3553.00000000.O5198 S68 2009",
+   "PS-3553.00000000.O5198 S68 2009b",
+   "PS-3553.00000000.O5198 S68 2010",
+   "PS-3553.00000000.O5198S68 2009"
+  ]
+ },
+ "Speak Like Churchill, Stand Like Lincoln|James C. Humes|": {
+  "status": "confident",
+  "key": "OL2668155W",
+  "title": "Speak like Churchill, stand like Lincoln",
+  "authors": [
+   "James C. Humes"
+  ],
+  "year": 2002,
+  "pages": 208,
+  "cover": 511098,
+  "lcc": [
+   "PN-4129.15000000.H86 2000",
+   "PN-4129.15000000.H86 2002"
+  ]
+ },
+ "Stoner|John Williams|": {
+  "status": "confident",
+  "key": "OL3511459W",
+  "title": "Stoner",
+  "authors": [
+   "John Williams"
+  ],
+  "year": 1965,
+  "pages": 293,
+  "cover": 15245132,
+  "lcc": [
+   "PS-3545.00000000.I5286",
+   "PS-3545.00000000.I5286 S7 1988",
+   "PS-3545.00000000.I5286 S7 2003",
+   "PS-3545.00000000.I5286 S7 2006",
+   "PS-3545.00000000.I5286 S7 2015",
+   "PS-3545.00000000.I5286 St",
+   "PS-3545.00000000.I5286 St6",
+   "PS-3545.00000000.I5286S7 1988",
+   "PS-3545.00000000.I5286S7 2006",
+   "PZ-0003.00000000.W6744 St",
+   "PZ-0003.00000000.W6744 St PS3545.I5286",
+   "PZ-0003.00000000.W6744 St6"
+  ]
+ },
+ "Superforecasting|Philip E. Tetlock, Dan Gardner|": {
+  "status": "confident",
+  "key": "OL18233878W",
+  "title": "Superforecasting",
+  "authors": [
+   "Philip E. Tetlock",
+   "Dan Gardner"
+  ],
+  "year": 2015,
+  "pages": 338,
+  "cover": 8142156,
+  "lcc": [
+   "CB-0158.00000000",
+   "HB-3730.00000000.T47 2015"
+  ]
+ },
+ "Surely You're Joking, Mr. Feynman!|Richard P. Feynman|": {
+  "status": "confident",
+  "key": "OL514629W",
+  "title": "\"Surely You're Joking, Mr. Feynman\"",
+  "authors": [
+   "Richard Phillips Feynman",
+   "Ralph Leighton"
+  ],
+  "year": 1984,
+  "pages": 352,
+  "cover": 7886767,
+  "lcc": [
+   "QC-0016.00000000.F49",
+   "QC-0016.00000000.F49 A3 2005",
+   "QC-0016.00000000.F49 A3 2008",
+   "QC-0016.00000000.F49 A37 1985",
+   "QC-0016.00000000.F49 A37 1986",
+   "QC-0016.00000000.F49 A37 1989",
+   "QC-0016.00000000.F49 A37 1992",
+   "QC-0016.00000000.F49 A37 1997",
+   "QC-0016.00000000.F49 A37 2015",
+   "QC-0016.00000000.F49 A37166 2000",
+   "QC-0016.00000000.F49A37 1985",
+   "QC-0016.00000000.F49A37 2007"
+  ]
+ },
+ "Surviving the Extremes|Kenneth Kamler|": {
+  "status": "confident",
+  "key": "OL225321W",
+  "title": "Surviving the Extremes",
+  "authors": [
+   "Kenneth Kamler"
+  ],
+  "year": 2004,
+  "pages": 320,
+  "cover": 178093,
+  "lcc": [
+   "QP-0082.00000000.K296 2003",
+   "QP-0082.00000000.K296 2004",
+   "QP-0082.00000000.K296 2004eb"
+  ]
+ },
+ "Takeaways|Lacy Edwards|": {
+  "status": "confident",
+  "key": "OL27814190W",
+  "title": "Takeaways",
+  "authors": [
+   "Lacy Edwards"
+  ],
+  "year": 2021,
+  "pages": null,
+  "cover": null,
+  "lcc": []
+ },
+ "The 48 Laws of Power|Robert Greene|": {
+  "status": "confident",
+  "key": "OL1968368W",
+  "title": "The 48 Laws of Power",
+  "authors": [
+   "Robert Greene"
+  ],
+  "year": 1998,
+  "pages": 452,
+  "cover": 15284965,
+  "lcc": [
+   "BD-0438.00000000",
+   "BD-0438.00000000.G74 1998",
+   "BD-0438.00000000.G74 2000"
+  ]
+ },
+ "The 7 Habits of Highly Effective People|Stephen R. Covey|": {
+  "status": "confident",
+  "key": "OL2629977W",
+  "title": "The 7 Habits of Highly Effective People",
+  "authors": [
+   "Stephen R. Covey",
+   "Sean Covey"
+  ],
+  "year": 1989,
+  "pages": 374,
+  "cover": 15134031,
+  "lcc": [
+   "BF-0637.00000000.S8",
+   "BF-0637.00000000.S8 .C68166 1994",
+   "BF-0637.00000000.S8 C68 1989",
+   "BF-0637.00000000.S8 C68 1989a",
+   "BF-0637.00000000.S8 C68 1990",
+   "BF-0637.00000000.S8 C68 1997",
+   "BF-0637.00000000.S8 C68 2003",
+   "BF-0637.00000000.S8 C68 2004",
+   "BF-0637.00000000.S8 C68 2013",
+   "BF-0637.00000000.S8 C68 2020",
+   "BF-0637.00000000.S8 C68'1989",
+   "BF-0637.00000000.S8 C6817 2006"
+  ]
+ },
+ "The Adventures of Tom Sawyer|Mark Twain|": {
+  "status": "confident",
+  "key": "OL53919W",
+  "title": "The Adventures of Tom Sawyer",
+  "authors": [
+   "Mark Twain"
+  ],
+  "year": 1817,
+  "pages": 253,
+  "cover": 12621885,
+  "lcc": [
+   "J--0000.00000000",
+   "ND-0553.00000000.G45 T5",
+   "PE-1128.00000000",
+   "PN-6727.00000000.H255 A38 2007",
+   "PS-0000.00000000",
+   "PS-1300.00000000",
+   "PS-1300.00000000 E99",
+   "PS-1300.00000000.F22 1922 vol. 8",
+   "PS-1302.00000000 1982b",
+   "PS-1302.00000000 1991",
+   "PS-1306.00000000",
+   "PS-1306.00000000 .1 1986"
+  ]
+ },
+ "The Anti-Federalist Papers|Ralph Ketcham|": {
+  "status": "confident",
+  "key": "OL16447052W",
+  "title": "The Anti-Federalist papers ; and, The constitutional convention debates",
+  "authors": [
+   "Ralph Louis Ketcham"
+  ],
+  "year": 1986,
+  "pages": 406,
+  "cover": 295899,
+  "lcc": [
+   "JK-0155.00000000.A57 1986"
+  ]
+ },
+ "The Antidote|Oliver Burkeman|": {
+  "status": "confident",
+  "key": "OL16681873W",
+  "title": "The antidote",
+  "authors": [
+   "Oliver Burkeman",
+   "Martín Rodríguez-Courel Ginzo"
+  ],
+  "year": 2012,
+  "pages": 256,
+  "cover": 8089907,
+  "lcc": [
+   "BF-0575.00000000.H27 B86 2012",
+   "BF-0575.00000000.H27 B87 2012",
+   "BF-0575.00000000.H27 B875 2012",
+   "BF-0575.00000000.H27B86 2012",
+   "BF-0637.00000000.S4",
+   "BF-0637.00000000.S4 .B87 2013"
+  ]
+ },
+ "The Art of Strategy|Avinash K. Dixit, Barry J. Nalebuff|": {
+  "status": "confident",
+  "key": "OL2979491W",
+  "title": "The Art of Strategy",
+  "authors": [
+   "Avinash K. Dixit",
+   "Barry J. Nalebuff",
+   "Matthew Dudley"
+  ],
+  "year": 2008,
+  "pages": 512,
+  "cover": 2412719,
+  "lcc": [
+   "HD-0030.28000000.D587 2008",
+   "QA-0269.00000000"
+  ]
+ },
+ "The Back Channel|William J. Burns|": {
+  "status": "confident",
+  "key": "OL20161575W",
+  "title": "The Back Channel",
+  "authors": [
+   "William J. Burns",
+   "Ambassador William J. Burns"
+  ],
+  "year": 2019,
+  "pages": 416,
+  "cover": 8807292,
+  "lcc": [
+   "CT-0000.00000000",
+   "E--0183.70000000",
+   "E--0840.80000000.B857 A3 2019",
+   "E--0840.80000000.B857A3 2019"
+  ]
+ },
+ "The Best American Short Stories of the Century|John Updike, Katrina Kenison|": {
+  "status": "confident",
+  "key": "OL18153260W",
+  "title": "The best American short stories of the century",
+  "authors": [
+   "John Updike",
+   "Katrina Kenison"
+  ],
+  "year": 2000,
+  "pages": 835,
+  "cover": 257079,
+  "lcc": [
+   "PS-0648.00000000.S5 B45 2000",
+   "PS-0648.00000000.S5B45 2000"
+  ]
+ },
+ "The Big Book of Big Secrets|William Poundstone|": {
+  "status": "confident",
+  "key": "OL14914014W",
+  "title": "The Big Book of Big Secrets",
+  "authors": [
+   "William Poundstone"
+  ],
+  "year": 1985,
+  "pages": null,
+  "cover": 10007027,
+  "lcc": [
+   "E--0169.10000000.P729 2001"
+  ]
+ },
+ "The Book of My Lives|Aleksandar Hemon|": {
+  "status": "confident",
+  "key": "OL19963644W",
+  "title": "The book of my lives",
+  "authors": [
+   "Aleksandar Hemon"
+  ],
+  "year": 2013,
+  "pages": 214,
+  "cover": 10735075,
+  "lcc": [
+   "PS-3608.00000000.E48 B66 2013",
+   "PS-3608.00000000.E48B66 2013"
+  ]
+ },
+ "The Catcher in the Rye|J. D. Salinger|": {
+  "status": "confident",
+  "key": "OL3335245W",
+  "title": "The Catcher in the Rye",
+  "authors": [
+   "J. D. Salinger"
+  ],
+  "year": 1951,
+  "pages": 240,
+  "cover": 15172466,
+  "lcc": [
+   "PS-3537.00000000.A426",
+   "PS-3537.00000000.A426 C3",
+   "PS-3537.00000000.A426 C3 1951",
+   "PS-3537.00000000.A426 C3 1964",
+   "PS-3537.00000000.A426 C3 1993",
+   "PS-3537.00000000.A426 C3 2001",
+   "PS-3537.00000000.A426 C3 2013",
+   "PS-3537.00000000.A426 C312 1998",
+   "PS-3537.00000000.A426 C312 2007",
+   "PS-3537.00000000.A426 C3127 2014",
+   "PS-3537.00000000.A426 C316 2003x",
+   "PS-3537.00000000.A426 C32 2001"
+  ]
+ },
+ "The Civil War, Vol. 1: Fort Sumter to Perryville|Shelby Foote|OL88779W": {
+  "status": "pinned",
+  "key": "OL88779W",
+  "title": "The Civil War",
+  "authors": [
+   "Shelby Foote"
+  ],
+  "year": 1958,
+  "pages": 1112,
+  "cover": 253654,
+  "lcc": [
+   "E--0468.00000000.F7"
+  ]
+ },
+ "The Coddling of the American Mind|Greg Lukianoff, Jonathan Haidt|": {
+  "status": "confident",
+  "key": "OL19664112W",
+  "title": "The Coddling of the American Mind",
+  "authors": [
+   "Greg Lukianoff",
+   "Jonathan Haidt"
+  ],
+  "year": 2018,
+  "pages": 352,
+  "cover": 15775495,
+  "lcc": [
+   "JC-0599.00000000.U5",
+   "JC-0599.00000000.U5 L85 2018",
+   "JC-0599.00000000.U5L85 2018",
+   "LB-3609.00000000"
+  ]
+ },
+ "The Code Book|Simon Singh|": {
+  "status": "confident",
+  "key": "OL31157W",
+  "title": "The Code Book",
+  "authors": [
+   "Simon Singh"
+  ],
+  "year": 1999,
+  "pages": 416,
+  "cover": 241815,
+  "lcc": [
+   "Z--0103.00000000.S56 1999",
+   "Z--0103.00000000.S56 2000",
+   "Z--0103.00000000.S561 1999b",
+   "Z--0104.00000000.S56 2000"
+  ]
+ },
+ "The Complete C. S. Lewis Signature Classics|C. S. Lewis|OL71093W": {
+  "status": "pinned",
+  "key": "OL71093W",
+  "title": "C. S. Lewis",
+  "authors": [
+   "C. S. Lewis"
+  ],
+  "year": 2002,
+  "pages": 752,
+  "cover": 26067,
+  "lcc": [
+   "BV-4501.30000000.L4922 2017",
+   "BX-5199.00000000.L53 A25 2002",
+   "PR-6023.00000000.E926 A6 2002"
+  ]
+ },
+ "The Complete Short Stories of Ernest Hemingway|Ernest Hemingway|OL384908W": {
+  "status": "pinned",
+  "key": "OL384908W",
+  "title": "The Complete Short Stories",
+  "authors": [
+   "Ernest Hemingway"
+  ],
+  "year": 1992,
+  "pages": 672,
+  "cover": null,
+  "lcc": []
+ },
+ "The Complete Short Stories, Volume One: 1944–1953|Roald Dahl|OL21059172W": {
+  "status": "pinned",
+  "key": "OL21059172W",
+  "title": "Complete Short Stories, 1944 -1953",
+  "authors": [
+   "Roald Dahl",
+   "Charles Higson"
+  ],
+  "year": 2013,
+  "pages": 624,
+  "cover": null,
+  "lcc": [
+   "PR-6054.00000000.A35"
+  ]
+ },
+ "The Contortionist's Handbook|Craig Clevenger|": {
+  "status": "confident",
+  "key": "OL20378776W",
+  "title": "The Contortionist's Handbook",
+  "authors": [
+   "Craig Clevenger"
+  ],
+  "year": 2003,
+  "pages": 254,
+  "cover": 9046307,
+  "lcc": [
+   "PS-3603.00000000.L49"
+  ]
+ },
+ "The Count of Monte Cristo|Alexandre Dumas|": {
+  "status": "confident",
+  "key": "OL20201553W",
+  "title": "The Count of Monte Cristo",
+  "authors": [
+   "Alexandre Dumas"
+  ],
+  "year": 1920,
+  "pages": 1156,
+  "cover": 15344999,
+  "lcc": []
+ },
+ "The Crucible|Arthur Miller|": {
+  "status": "confident",
+  "key": "OL66347W",
+  "title": "The Crucible",
+  "authors": [
+   "Arthur Miller"
+  ],
+  "year": 1953,
+  "pages": 151,
+  "cover": 15265349,
+  "lcc": [
+   "BT-0303.00000000.F61213",
+   "PS-3525.00000000 I5156 C7 1971",
+   "PS-3525.00000000 I5156 C7 1972",
+   "PS-3525.00000000.I316",
+   "PS-3525.00000000.I5156",
+   "PS-3525.00000000.I5156 C7",
+   "PS-3525.00000000.I5156 C7 1953",
+   "PS-3525.00000000.I5156 C7 1954",
+   "PS-3525.00000000.I5156 C7 1956",
+   "PS-3525.00000000.I5156 C7 1959a",
+   "PS-3525.00000000.I5156 C7 1966",
+   "PS-3525.00000000.I5156 C7 1971"
+  ]
+ },
+ "The Death of Ivan Ilyich and Other Stories|Leo Tolstoy|OL267162W": {
+  "status": "pinned",
+  "key": "OL267162W",
+  "title": "The Death of Ivan Ilych and other stories",
+  "authors": [
+   "Leo Tolstoy",
+   "Richard Pevear (translator)",
+   "Larissa Volokhonsky (translator)",
+   "David Goldfarb"
+  ],
+  "year": 1902,
+  "pages": 304,
+  "cover": 7982609,
+  "lcc": [
+   "PG-3365.00000000.A15",
+   "PG-3366.00000000.A13",
+   "PG-3366.00000000.A13 2003",
+   "PG-3366.00000000.A13 M32 1960",
+   "PG-3366.00000000.A13 P47 2009",
+   "PG-3366.00000000.A13 S53 2015",
+   "PG-3366.00000000.A13 S57 2015",
+   "PG-3366.00000000.A13 W55 2008",
+   "PG-3366.00000000.A15 G3 2004",
+   "PZ-0003.00000000.T588",
+   "PZ-0003.00000000.T588 D",
+   "PZ-0003.00000000.T588 D16"
+  ]
+ },
+ "The Deming Management Method|Mary Walton|": {
+  "status": "confident",
+  "key": "OL3353838W",
+  "title": "The Deming management method",
+  "authors": [
+   "Mary Walton",
+   "Nick Thornely",
+   "Dan Lees",
+   "John Cope FCA MP"
+  ],
+  "year": 1986,
+  "pages": 262,
+  "cover": 8028275,
+  "lcc": [
+   "HD-0038.00000000",
+   "HD-0038.00000000.D439",
+   "HD-0038.00000000.D439 W241 1989",
+   "HD-0038.00000000.D439 W35 1986",
+   "HD-0038.00000000.D439 W35 1986b",
+   "HD-0038.00000000.D439 W35 1988",
+   "HD-0038.00000000.D439W35 1986b"
+  ]
+ },
+ "The Drunkard's Walk|Leonard Mlodinow|": {
+  "status": "confident",
+  "key": "OL12404493W",
+  "title": "The Drunkard's Walk",
+  "authors": [
+   "Leonard Mlodinow"
+  ],
+  "year": 2008,
+  "pages": 252,
+  "cover": 2411494,
+  "lcc": [
+   "QA-0273.00000000",
+   "QA-0273.00000000.M63 2008",
+   "QA-0273.00000000.M63 2009"
+  ]
+ },
+ "The Elements of Style|William Strunk, E. B. White|": {
+  "status": "confident",
+  "key": "OL38285W",
+  "title": "The Elements of Style",
+  "authors": [
+   "William Strunk, Jr.",
+   "E. B. White"
+  ],
+  "year": 1920,
+  "pages": 76,
+  "cover": 10519550,
+  "lcc": [
+   "PE-1408.00000000 S772 1959",
+   "PE-1408.00000000 S772 1962",
+   "PE-1408.00000000 S772 1969",
+   "PE-1408.00000000 S772 1979",
+   "PE-1408.00000000.S772 1959",
+   "PE-1408.00000000.S772 1972",
+   "PE-1408.00000000.S772 1979",
+   "PE-1408.00000000.S772 1999",
+   "PE-1408.00000000.S772 2000",
+   "PE-1408.00000000.S772 2005",
+   "PE-1408.00000000.S772 2007",
+   "PE-1408.00000000.S772 2009"
+  ]
+ },
+ "The End Is Always Near|Dan Carlin|": {
+  "status": "confident",
+  "key": "OL20464435W",
+  "title": "The End Is Always Near",
+  "authors": [
+   "Dan Carlin"
+  ],
+  "year": 2019,
+  "pages": 136,
+  "cover": 9129926,
+  "lcc": [
+   "D--0021.30000000.C247 2019"
+  ]
+ },
+ "The End of the Affair|Graham Greene|": {
+  "status": "confident",
+  "key": "OL106013W",
+  "title": "The End of the Affair",
+  "authors": [
+   "Graham Greene"
+  ],
+  "year": 1951,
+  "pages": 237,
+  "cover": 15251789,
+  "lcc": [
+   "PR-6013.00000000.R44",
+   "PR-6013.00000000.R44 E5 1951",
+   "PR-6013.00000000.R44 E5 1962",
+   "PR-6013.00000000.R44 E5 1975",
+   "PR-6013.00000000.R44 E5 1981",
+   "PR-6013.00000000.R44 E5 2001",
+   "PR-6013.00000000.R44 E5 2003",
+   "PR-6013.00000000.R44 E5 2004",
+   "PR-6013.00000000.R44 E5 2012",
+   "PR-6013.00000000.R44 E5167 2000x",
+   "PR-6013.00000000.R44 E518 2005",
+   "PR-6013.00000000.R44 El2"
+  ]
+ },
+ "The Enigma of Reason|Hugo Mercier, Dan Sperber|": {
+  "status": "confident",
+  "key": "OL20056917W",
+  "title": "The enigma of reason",
+  "authors": [
+   "Hugo Mercier",
+   "Dan Sperber",
+   "Liam Gerrard"
+  ],
+  "year": 2017,
+  "pages": 396,
+  "cover": 13178845,
+  "lcc": [
+   "B--0833.00000000",
+   "B--0833.00000000.M47 2017",
+   "BC-0177.00000000"
+  ]
+ },
+ "The Federalist Papers|Alexander Hamilton, James Madison, John Jay|": {
+  "status": "confident",
+  "key": "OL22453065W",
+  "title": "The Federalist papers",
+  "authors": [
+   "Alexander Hamilton",
+   "Roy P. Fairfield"
+  ],
+  "year": 1966,
+  "pages": 346,
+  "cover": 15201458,
+  "lcc": [
+   "KF-4515.00000000.F4 1966"
+  ]
+ },
+ "The Fifty Year War|Norman Friedman|": {
+  "status": "confident",
+  "key": "OL116237W",
+  "title": "The Fifty-Year War",
+  "authors": [
+   "Norman Friedman"
+  ],
+  "year": 2000,
+  "pages": 597,
+  "cover": 780485,
+  "lcc": [
+   "D--0842.00000000.D75 2000",
+   "D--0842.00000000.F75 2000"
+  ]
+ },
+ "The Giver|Lois Lowry|": {
+  "status": "confident",
+  "key": "OL1846076W",
+  "title": "The Giver",
+  "authors": [
+   "Lois Lowry"
+  ],
+  "year": 1993,
+  "pages": 200,
+  "cover": 15176861,
+  "lcc": [
+   "PE-0000.00000000",
+   "PN-6727.00000000.R85 G584 2019",
+   "PN-6727.00000000.R85G58 2019",
+   "PS-3562.00000000.L64 2002",
+   "PS-3562.00000000.O923 G58 1993",
+   "PZ-0007.00000000.L9673 Gi 1993",
+   "PZ-0007.00000000.L9673 Gi 1993b",
+   "PZ-0007.00000000.L9673 Gi 1999",
+   "PZ-0007.00000000.L9673 Gi 2002",
+   "PZ-0007.00000000.L9673 Gi 2004",
+   "PZ-0007.00000000.L9673 Gi 2011",
+   "PZ-0007.00000000.L9673 Gi 2012"
+  ]
+ },
+ "The Glorious American Essay|Phillip Lopate|": {
+  "status": "confident",
+  "key": "OL21905535W",
+  "title": "Glorious American Essay",
+  "authors": [
+   "Phillip Lopate"
+  ],
+  "year": 2020,
+  "pages": 928,
+  "cover": 10918738,
+  "lcc": [
+   "PS-0682.00000000.G58 2020"
+  ]
+ },
+ "The Golden Ratio|Mario Livio|": {
+  "status": "confident",
+  "key": "OL8227996W",
+  "title": "The Golden Ratio",
+  "authors": [
+   "Mario Livio"
+  ],
+  "year": 2002,
+  "pages": 310,
+  "cover": 6794989,
+  "lcc": [
+   "QA-0466.00000000",
+   "QA-0466.00000000.L58 2002",
+   "QA-0466.00000000.L5812 2004b"
+  ]
+ },
+ "The Great Gatsby|F. Scott Fitzgerald|": {
+  "status": "confident",
+  "key": "OL468431W",
+  "title": "The Great Gatsby",
+  "authors": [
+   "F. Scott Fitzgerald"
+  ],
+  "year": 1920,
+  "pages": 187,
+  "cover": 14635758,
+  "lcc": [
+   "LEC0000.00000000 no. 516",
+   "PE-1126.00000000.A4W54755 2013",
+   "PR-6119.00000000.H37",
+   "PR-6119.00000000.H37 G74 2015",
+   "PS-3511.00000000 I9 G7 1953",
+   "PS-3511.00000000.I9",
+   "PS-3511.00000000.I9 A6 1990 vol. 3",
+   "PS-3511.00000000.I9 A6 vol. 3",
+   "PS-3511.00000000.I9 G7",
+   "PS-3511.00000000.I9 G7 1950",
+   "PS-3511.00000000.I9 G7 1953",
+   "PS-3511.00000000.I9 G7 1961"
+  ]
+ },
+ "The Greatest Beer Run Ever|John \"Chick\" Donohue, J. T. Molloy|": {
+  "status": "confident",
+  "key": "OL21874076W",
+  "title": "Greatest Beer Run Ever",
+  "authors": [
+   "J. T. Molloy",
+   "John (Chick) Donohue"
+  ],
+  "year": 2020,
+  "pages": 272,
+  "cover": 10528493,
+  "lcc": []
+ },
+ "The Greatest Short Stories of Anton Chekhov|Anton Chekhov|OL35783672W": {
+  "status": "pinned",
+  "key": "OL35783672W",
+  "title": "Greatest Short Stories of Anton Chekhov",
+  "authors": [
+   "Антон Павлович Чехов"
+  ],
+  "year": 2019,
+  "pages": null,
+  "cover": null,
+  "lcc": []
+ },
+ "The Guns at Last Light|Rick Atkinson|": {
+  "status": "confident",
+  "key": "OL16804185W",
+  "title": "The Guns at Last Light",
+  "authors": [
+   "Rick Atkinson"
+  ],
+  "year": 2013,
+  "pages": 896,
+  "cover": 7257271,
+  "lcc": [
+   "D--0756.00000000",
+   "D--0756.00000000.A78 2013",
+   "D--0756.00000000.A78 2013b"
+  ]
+ },
+ "The Guns of August|Barbara W. Tuchman|": {
+  "status": "confident",
+  "key": "OL3378527W",
+  "title": "The Guns of August",
+  "authors": [
+   "Barbara Tuchman"
+  ],
+  "year": 1962,
+  "pages": 575,
+  "cover": 8261438,
+  "lcc": [
+   "D--0521.00000000",
+   "D--0530.00000000",
+   "D--0530.00000000 T8 1963",
+   "D--0530.00000000 T8 1988",
+   "D--0530.00000000.T8",
+   "D--0530.00000000.T8 1962",
+   "D--0530.00000000.T8 1963",
+   "D--0530.00000000.T8 1971",
+   "D--0530.00000000.T8 1976",
+   "D--0530.00000000.T8 1982",
+   "D--0530.00000000.T8 1988",
+   "D--0530.00000000.T8 1994"
+  ]
+ },
+ "The Handmaid's Tale|Margaret Atwood|": {
+  "status": "confident",
+  "key": "OL675783W",
+  "title": "The Handmaid's Tale",
+  "authors": [
+   "Margaret Atwood"
+  ],
+  "year": 1985,
+  "pages": 352,
+  "cover": 15154656,
+  "lcc": [
+   "DK-0451.70000000.J3 1969",
+   "PN-6734.00000000",
+   "PR-0000.00000000",
+   "PR-9199.30000000.A8",
+   "PR-9199.30000000.A8 H3 1985",
+   "PR-9199.30000000.A8 H3 1986",
+   "PR-9199.30000000.A8 H3 1987",
+   "PR-9199.30000000.A8 H3 1996",
+   "PR-9199.30000000.A8 H3 1998",
+   "PR-9199.30000000.A8 H3 2006",
+   "PR-9199.30000000.A8 H3 2017",
+   "PR-9199.30000000.A8 H3617 2006"
+  ]
+ },
+ "The Hobbit|J. R. R. Tolkien|": {
+  "status": "confident",
+  "key": "OL27482W",
+  "title": "The Hobbit",
+  "authors": [
+   "J.R.R. Tolkien"
+  ],
+  "year": 1937,
+  "pages": 310,
+  "cover": 9261044,
+  "lcc": [
+   "PR-6039.00000000 O33 H6",
+   "PR-6039.00000000 O33 H6 1971",
+   "PR-6039.00000000.O32",
+   "PR-6039.00000000.O32 H6 1978b",
+   "PR-6039.00000000.O32 H6 1981",
+   "PR-6039.00000000.O32 H6 1988",
+   "PR-6039.00000000.O32 H6 2002",
+   "PR-6039.00000000.O32 H6 2012",
+   "PR-6039.00000000.O32 H612 1987",
+   "PR-6039.00000000.O32 H615 2015",
+   "PR-6039.00000000.O32 H6165 2012",
+   "PR-6039.00000000.O32 H63"
+  ]
+ },
+ "The Holographic Universe|Michael Talbot|": {
+  "status": "confident",
+  "key": "OL2372019W",
+  "title": "The Holographic Universe",
+  "authors": [
+   "Michael Talbot"
+  ],
+  "year": 1991,
+  "pages": 338,
+  "cover": 15167631,
+  "lcc": [
+   "BF-1045.00000000.S33 T35 1992",
+   "QC-0449.00000000.T35 1991",
+   "QC-0449.00000000.T35 2011"
+  ]
+ },
+ "The Honourable Schoolboy|John le Carré|": {
+  "status": "confident",
+  "key": "OL181823W",
+  "title": "The Honourable Schoolboy",
+  "authors": [
+   "John le Carré"
+  ],
+  "year": 1977,
+  "pages": 576,
+  "cover": 9806464,
+  "lcc": [
+   "DS-0557.20000000.L33 H6",
+   "PR-6015.00000000.I3",
+   "PR-6062.00000000.E33",
+   "PR-6062.00000000.E33 H6 2002",
+   "PR-6062.00000000.E33 Ho",
+   "PR-6062.00000000.E33 Ho 1977b",
+   "PR-6062.00000000.E33 Ho3",
+   "PR-6062.00000000.E33; Ho3",
+   "PZ-0004.00000000.L4526 Ho",
+   "PZ-0004.00000000.L4526 Ho 1977b",
+   "PZ-0004.00000000.L4526 Ho3",
+   "PZ-0004.00000000.L4526Ho"
+  ]
+ },
+ "The Idiot|Fyodor Dostoevsky|OL166925W": {
+  "status": "pinned",
+  "key": "OL166925W",
+  "title": "Идиот",
+  "authors": [
+   "Фёдор Достоевский"
+  ],
+  "year": 1874,
+  "pages": 620,
+  "cover": 15166240,
+  "lcc": [
+   "AC-0001.00000000.E8 no. 682",
+   "DD-0801.00000000.R75 J88",
+   "NA-5621.00000000.M5 T25",
+   "PG-3325.00000000 I3 1931",
+   "PG-3325.00000000 P7 1931",
+   "PG-3325.00000000.I3 1931",
+   "PG-3325.00000000.I3 1931a",
+   "PG-3325.00000000.I3 1971",
+   "PG-3326.00000000",
+   "PG-3326.00000000 I3 1980",
+   "PG-3326.00000000 I45",
+   "PG-3326.00000000 I49"
+  ]
+ },
+ "The Imperfectionists|Tom Rachman|": {
+  "status": "confident",
+  "key": "OL18181898W",
+  "title": "The imperfectionists",
+  "authors": [
+   "Tom Rachman"
+  ],
+  "year": 2010,
+  "pages": 288,
+  "cover": 10591789,
+  "lcc": [
+   "PR-0000.00000000",
+   "PR-9199.40000000.R323 I57 2010",
+   "PR-9199.40000000.R323 I57 2010b"
+  ]
+ },
+ "The Importance of Being Earnest and Other Plays|Oscar Wilde|": {
+  "status": "confident",
+  "key": "OL14877853W",
+  "title": "The Importance of Being Earnest and Other Plays",
+  "authors": [
+   "Oscar Wilde"
+  ],
+  "year": 1924,
+  "pages": 196,
+  "cover": 10966797,
+  "lcc": [
+   "PR-5812.00000000.B34 1985",
+   "PR-5812.00000000.C38 2000",
+   "PR-5815.00000000 1985",
+   "PR-5815.00000000 2003",
+   "PR-5818.00000000.I4 1985",
+   "PR-5818.00000000.I4 2010eb"
+  ]
+ },
+ "The Intelligent Investor|Benjamin Graham|": {
+  "status": "confident",
+  "key": "OL273184W",
+  "title": "The Intelligent Investor",
+  "authors": [
+   "Benjamin Graham"
+  ],
+  "year": 1949,
+  "pages": 368,
+  "cover": 15101160,
+  "lcc": [
+   "HG-4521.00000000.G665",
+   "HG-4521.00000000.G665 1954",
+   "HG-4521.00000000.G665 1959",
+   "HG-4521.00000000.G665 1965",
+   "HG-4521.00000000.G665 1973",
+   "HG-4521.00000000.G665 1985",
+   "HG-4521.00000000.G665 1986",
+   "HG-4521.00000000.G665 2003",
+   "HG-4521.00000000.G665 2005",
+   "HG-4521.00000000.G665 2024"
+  ]
+ },
+ "The Knowledge Illusion|Steven Sloman, Philip Fernbach|": {
+  "status": "confident",
+  "key": "OL20179405W",
+  "title": "The Knowledge Illusion",
+  "authors": [
+   "Steven Sloman",
+   "Philip Fernbach"
+  ],
+  "year": 2017,
+  "pages": 304,
+  "cover": 8826867,
+  "lcc": [
+   "B--0105.00000000.T54S56 2017",
+   "BF-0431.00000000"
+  ]
+ },
+ "The Language of God|Francis S. Collins|": {
+  "status": "confident",
+  "key": "OL8453997W",
+  "title": "The Language of God",
+  "authors": [
+   "Francis S. Collins"
+  ],
+  "year": 2006,
+  "pages": 304,
+  "cover": 475226,
+  "lcc": [
+   "BL-0240.30000000.C66 2006",
+   "BL-0240.30000000.C66 2006b",
+   "BL-0240.30000000.C66 2007",
+   "BL-0240.30000000.C6618 2007"
+  ]
+ },
+ "The Lexus and the Olive Tree|Thomas L. Friedman|": {
+  "status": "confident",
+  "key": "OL3740414W",
+  "title": "The Lexus and The Olive Tree, Revised Edition",
+  "authors": [
+   "Thomas L. Friedman"
+  ],
+  "year": 1999,
+  "pages": 464,
+  "cover": 8355902,
+  "lcc": [
+   "HF-1359.00000000.F74 1999",
+   "HF-1359.00000000.F74 1999b",
+   "HF-1359.00000000.F74 2000",
+   "HF-1359.00000000.F74 2000b",
+   "HF-1359.00000000.F74 2012"
+  ]
+ },
+ "The Lion, the Witch and the Wardrobe|C. S. Lewis|": {
+  "status": "confident",
+  "key": "OL71037W",
+  "title": "The Lion, the Witch and the Wardrobe",
+  "authors": [
+   "C. S. Lewis"
+  ],
+  "year": 1950,
+  "pages": 186,
+  "cover": 13470581,
+  "lcc": [
+   "LB-1573.00000000.C65 1995 gr.4",
+   "PR-6023.00000000.E926",
+   "PR-6023.00000000.E93 L56 1950",
+   "PR-6063.00000000.I77",
+   "PZ-0007.00000000",
+   "PZ-0007.00000000.L438218 Li 1987",
+   "PZ-0007.00000000.L58474",
+   "PZ-0007.00000000.L58474 Ch 1988",
+   "PZ-0007.00000000.L58474 Ch 1988 bk. 1",
+   "PZ-0007.00000000.L58474 Li 1970",
+   "PZ-0007.00000000.L58474 Li 1983",
+   "PZ-0007.00000000.L58474 Li 1986"
+  ]
+ },
+ "The Lost Art of the Great Speech|Richard Dowis|": {
+  "status": "confident",
+  "key": "OL16976944W",
+  "title": "The Lost Art of the Great Speech",
+  "authors": [
+   "Richard Dowis"
+  ],
+  "year": 1999,
+  "pages": 288,
+  "cover": 610768,
+  "lcc": [
+   "PN-4121.00000000"
+  ]
+ },
+ "The Making of the Atomic Bomb|Richard Rhodes|": {
+  "status": "confident",
+  "key": "OL2617750W",
+  "title": "The making of the atomic bomb",
+  "authors": [
+   "Richard Rhodes"
+  ],
+  "year": 1986,
+  "pages": 886,
+  "cover": 12678742,
+  "lcc": [
+   "QC-0773.00000000.R46 1986",
+   "QC-0773.00000000.R46 2012",
+   "UG-1282.00000000.A8"
+  ]
+ },
+ "The Mind's Eye|Oliver Sacks|": {
+  "status": "confident",
+  "key": "OL15424083W",
+  "title": "The Mind's Eye",
+  "authors": [
+   "Oliver Sacks"
+  ],
+  "year": 2010,
+  "pages": 278,
+  "cover": 10787201,
+  "lcc": [
+   "BF-0000.00000000",
+   "BF-0241.00000000",
+   "RC-0423.00000000 S24514.2012",
+   "RC-0423.00000000.S23 2010",
+   "RC-0423.00000000.S23 2010b",
+   "RC-0423.00000000.S23 2011"
+  ]
+ },
+ "The Moral Animal|Robert Wright|": {
+  "status": "confident",
+  "key": "OL93479W",
+  "title": "The moral animal",
+  "authors": [
+   "Wright, Robert"
+  ],
+  "year": 1994,
+  "pages": 467,
+  "cover": 5001547,
+  "lcc": [
+   "BF-0698.95000000.W75 1994",
+   "GN-0365.30000000",
+   "GN-0365.30000000.W75 1994",
+   "GN-0365.30000000.W75 1995x"
+  ]
+ },
+ "The Moviegoer|Walker Percy|": {
+  "status": "confident",
+  "key": "OL38282W",
+  "title": "The Moviegoer",
+  "authors": [
+   "Walker Percy"
+  ],
+  "year": 1961,
+  "pages": 241,
+  "cover": 9822064,
+  "lcc": [
+   "PS-3566.00000000.E6912 M68",
+   "PS-3566.00000000.E6912 M68 1963",
+   "PS-3566.00000000.E6912 M68 1980",
+   "PS-3566.00000000.E6912 M68 1996",
+   "PS-3566.00000000.E6912 M68 1998",
+   "PS-3566.00000000.E6912 Mo",
+   "PS-3566.00000000.E6912M68 2003",
+   "PZ-0004.00000000.P43115 Mo"
+  ]
+ },
+ "The Myth of Sisyphus and Other Essays|Albert Camus|": {
+  "status": "confident",
+  "key": "OL1230690W",
+  "title": "The Myth of Sisyphus and Other Essays",
+  "authors": [
+   "Albert Camus"
+  ],
+  "year": 1955,
+  "pages": 191,
+  "cover": 14651375,
+  "lcc": [
+   "PQ-2605.00000000 A3734 M913 1961",
+   "PQ-2605.00000000 A3734 M93 1967",
+   "PQ-2605.00000000 A3734 M93 1972",
+   "PQ-2605.00000000.A3734 M91 1955a",
+   "PQ-2605.00000000.A3734 M913 1955",
+   "PQ-2605.00000000.A3734 M913 1991",
+   "PQ-2605.00000000.A3734 M93"
+  ]
+ },
+ "The Odyssey|Homer|OL26446888W": {
+  "status": "pinned",
+  "key": "OL26446888W",
+  "title": "The Odyssey",
+  "authors": [
+   "Ὅμηρος"
+  ],
+  "year": 1946,
+  "pages": 352,
+  "cover": 15128618,
+  "lcc": [
+   "PA-4024.00000000",
+   "PA-4025.00000000.A5",
+   "PA-4025.00000000.A5.B88 2008",
+   "PA-4025.00000000.A5B88 2005",
+   "PA-4025.00000000.A5B88 2008",
+   "PA-4025.00000000.A5P69 2014"
+  ]
+ },
+ "The Old Man and the Sea|Ernest Hemingway|": {
+  "status": "confident",
+  "key": "OL63073W",
+  "title": "The Old Man and the Sea",
+  "authors": [
+   "Ernest Hemingway"
+  ],
+  "year": 1952,
+  "pages": 132,
+  "cover": 15565123,
+  "lcc": [
+   "LEC0000.00000000 no. 559",
+   "PS-3515.00000000 E37 O5 1964",
+   "PS-3515.00000000 E37 O514",
+   "PS-3515.00000000 H37oSw 1981",
+   "PS-3515.00000000.E37",
+   "PS-3515.00000000.E37 O4",
+   "PS-3515.00000000.E37 O4 1952",
+   "PS-3515.00000000.E37 O4 1955",
+   "PS-3515.00000000.E37 O4 1980",
+   "PS-3515.00000000.E37 O4 1985",
+   "PS-3515.00000000.E37 O4 1990",
+   "PS-3515.00000000.E37 O4 1994"
+  ]
+ },
+ "The Orchid and the Dandelion|W. Thomas Boyce|": {
+  "status": "confident",
+  "key": "OL22682032W",
+  "title": "The Orchid and the Dandelion",
+  "authors": [
+   "W. Thomas Boyce MD"
+  ],
+  "year": 2019,
+  "pages": 312,
+  "cover": 11161837,
+  "lcc": [
+   "HQ-0755.80000000.B694 2019"
+  ]
+ },
+ "The Order of Time|Carlo Rovelli|": {
+  "status": "doubtful",
+  "key": "OL17870579W",
+  "title": "L'ordine del tempo",
+  "authors": [
+   "Carlo Rovelli"
+  ],
+  "year": 2017,
+  "pages": 234,
+  "cover": 10050559,
+  "lcc": [
+   "QB-0209.00000000",
+   "QC-0173.59000000.S65 R6813 2018",
+   "QC-0173.59000000.S65 R6813 2018ab",
+   "QC-0173.59000000.S65 R6813 2018b",
+   "QC-0173.59000000.S65R6813"
+  ]
+ },
+ "The Origins of Order|Stuart A. Kauffman|": {
+  "status": "confident",
+  "key": "OL3493377W",
+  "title": "The Origins of Order",
+  "authors": [
+   "Stuart A. Kauffman"
+  ],
+  "year": 1993,
+  "pages": 729,
+  "cover": 15274080,
+  "lcc": [
+   "QH-0325.00000000.K39 1992",
+   "QH-0325.00000000.K39 1993"
+  ]
+ },
+ "The Path to Power|Robert A. Caro|": {
+  "status": "confident",
+  "key": "OL4195862W",
+  "title": "The Path To Power",
+  "authors": [
+   "Robert A. Caro"
+  ],
+  "year": 1982,
+  "pages": 882,
+  "cover": 12869907,
+  "lcc": [
+   "E--0846.00000000",
+   "E--0847.00000000.C34 1982",
+   "E--0847.00000000.C34 1982 vol. 1",
+   "E--0847.00000000.C34 1983",
+   "E--0847.00000000.C34 1983 vol. 1"
+  ]
+ },
+ "The Plague|Albert Camus|": {
+  "status": "confident",
+  "key": "OL46797772W",
+  "title": "the plague",
+  "authors": [
+   "Albert Camus"
+  ],
+  "year": 1948,
+  "pages": 294,
+  "cover": 15387795,
+  "lcc": []
+ },
+ "The Pleasure of Finding Things Out|Richard P. Feynman|": {
+  "status": "confident",
+  "key": "OL271751W",
+  "title": "The Pleasure of Finding Things Out",
+  "authors": [
+   "Richard Phillips Feynman",
+   "Sean Runnette",
+   "Freeman Dyson"
+  ],
+  "year": 1999,
+  "pages": 270,
+  "cover": 10656394,
+  "lcc": [
+   "Q--0171.00000000.F385 1999",
+   "QC-0021.20000000"
+  ]
+ },
+ "The Portable Atheist|Christopher Hitchens|": {
+  "status": "confident",
+  "key": "OL2974359W",
+  "title": "The portable atheist",
+  "authors": [
+   "Christopher Hitchens"
+  ],
+  "year": 2007,
+  "pages": 499,
+  "cover": 1165075,
+  "lcc": [
+   "BL-2747.30000000.P64 2007",
+   "BL-2747.30000000.P67 2007"
+  ]
+ },
+ "The Power and the Glory|Graham Greene|": {
+  "status": "confident",
+  "key": "OL106084W",
+  "title": "The Power and the Glory",
+  "authors": [
+   "Graham Greene"
+  ],
+  "year": 1940,
+  "pages": 254,
+  "cover": 14907324,
+  "lcc": [
+   "PR-6013.00000000 R44 L3 1970",
+   "PR-6013.00000000.R44",
+   "PR-6013.00000000.R44 Lab",
+   "PR-6013.00000000.R44 P6",
+   "PR-6013.00000000.R44 P6 1968",
+   "PR-6013.00000000.R44 P6 1981",
+   "PR-6013.00000000.R44 P6 1990",
+   "PR-6013.00000000.R44 P6 1991",
+   "PR-6013.00000000.R44 P6 1996",
+   "PR-6013.00000000.R44 P6 2002",
+   "PR-6013.00000000.R44 P6 2003",
+   "PR-6013.00000000.R44 P6 2015"
+  ]
+ },
+ "The Prince|Niccolò Machiavelli|OL21456413W": {
+  "status": "pinned",
+  "key": "OL21456413W",
+  "title": "Prince",
+  "authors": [
+   "Niccolò Machiavelli"
+  ],
+  "year": 1998,
+  "pages": 139,
+  "cover": 13345917,
+  "lcc": [
+   "JA-0071.00000000",
+   "JC-0143.00000000",
+   "JC-0143.00000000.M213 2009",
+   "JC-0143.00000000.M38 2005",
+   "JC-0143.00000000.M38 2009",
+   "JC-0143.00000000.M38 2010"
+  ]
+ },
+ "The Principles of Political Economy and Taxation|David Ricardo|": {
+  "status": "confident",
+  "key": "OL18475463W",
+  "title": "The principles of political economy and taxation",
+  "authors": [
+   "David Ricardo"
+  ],
+  "year": 1937,
+  "pages": 527,
+  "cover": 12091911,
+  "lcc": []
+ },
+ "The Professor and the Madman|Simon Winchester|": {
+  "status": "confident",
+  "key": "OL1840019W",
+  "title": "The Professor and the Madman",
+  "authors": [
+   "Simon Winchester"
+  ],
+  "year": 1998,
+  "pages": 242,
+  "cover": 12134117,
+  "lcc": [
+   "PE-1617.00000000.O94 W56 1998",
+   "PE-1617.00000000.O94 W56 1998b",
+   "PE-1617.00000000.O94 W56 1999",
+   "PE-1617.00000000.O94 W56 2005",
+   "PE-1617.00000000.O94 W57 1999",
+   "PE-1617.00000000.O94W56 1998",
+   "PE-1617.00000000.O94W56 1999"
+  ]
+ },
+ "The Psychology of Money|Morgan Housel|OL21640039W": {
+  "status": "pinned",
+  "key": "OL21640039W",
+  "title": "No, original English-language work",
+  "authors": [
+   "Morgan Housel"
+  ],
+  "year": 2020,
+  "pages": 264,
+  "cover": 15215448,
+  "lcc": [
+   "HG-0222.30000000.H68 2020",
+   "HG-0222.30000000.H68 2020eb",
+   "HG-0222.30000000.H68 2022"
+  ]
+ },
+ "The Reason for God|Timothy Keller|": {
+  "status": "confident",
+  "key": "OL2674787W",
+  "title": "The Reason for God",
+  "authors": [
+   "Timothy J. Keller"
+  ],
+  "year": 2008,
+  "pages": 291,
+  "cover": 2471062,
+  "lcc": [
+   "BT-1103.00000000.K45 2008",
+   "BT-1212.00000000.K46 2009"
+  ]
+ },
+ "The Recursive Universe|William Poundstone|": {
+  "status": "confident",
+  "key": "OL118152W",
+  "title": "The recursive universe",
+  "authors": [
+   "William Poundstone"
+  ],
+  "year": 1984,
+  "pages": 252,
+  "cover": 4656675,
+  "lcc": [
+   "BD-0511.00000000",
+   "Q--0325.00000000.P68 1985",
+   "Q--0325.00000000.P68 1985b"
+  ]
+ },
+ "The Rise and Fall of the Great Powers|Paul Kennedy|": {
+  "status": "confident",
+  "key": "OL3907743W",
+  "title": "The Rise and Fall of the Great Powers",
+  "authors": [
+   "Paul M. Kennedy"
+  ],
+  "year": 1987,
+  "pages": 730,
+  "cover": 14572547,
+  "lcc": [
+   "D--0210.00000000",
+   "D--0210.00000000.K46 1987",
+   "D--0210.00000000.K46 1988",
+   "D--0210.00000000.K46 1989",
+   "D--0210.00000000.K46 1989a",
+   "D--0210.00000000.K4612",
+   "D--0210.00000000.K46x 1988",
+   "D--0217.00000000"
+  ]
+ },
+ "The Rise and Fall of the Third Reich|William L. Shirer|": {
+  "status": "confident",
+  "key": "OL47181W",
+  "title": "The Rise and Fall of the Third Reich",
+  "authors": [
+   "William L. Shirer"
+  ],
+  "year": 1734,
+  "pages": 1249,
+  "cover": 14912416,
+  "lcc": [
+   "DD-0256.50000000",
+   "DD-0256.50000000.S414 1960",
+   "DD-0256.50000000.S414 1966",
+   "DD-0256.50000000.S48",
+   "DD-0256.50000000.S48 1960",
+   "DD-0256.50000000.S48 1964",
+   "DD-0256.50000000.S48 1981",
+   "DD-0256.50000000.S48 1990",
+   "DD-0256.50000000.S48 2011",
+   "DD-0256.50000000.S48163 1961",
+   "DD-0256.50000000.S4817",
+   "DD-0256.50000000.S482 1987b"
+  ]
+ },
+ "The Rise of Theodore Roosevelt|Edmund Morris|": {
+  "status": "confident",
+  "key": "OL1962001W",
+  "title": "The rise of Theodore Roosevelt",
+  "authors": [
+   "Edmund Morris"
+  ],
+  "year": 1979,
+  "pages": 886,
+  "cover": 7266418,
+  "lcc": [
+   "BL-0060.00000000.S63",
+   "E--0757.00000000",
+   "E--0757.00000000.M883 1979",
+   "E--0757.00000000.M883 1980x",
+   "E--0757.00000000.M883 2001",
+   "E--0757.00000000.M883 2010"
+  ]
+ },
+ "The River of Consciousness|Oliver Sacks|": {
+  "status": "confident",
+  "key": "OL19716743W",
+  "title": "The River of Consciousness",
+  "authors": [
+   "Oliver Sacks"
+  ],
+  "year": 2017,
+  "pages": 232,
+  "cover": 10832512,
+  "lcc": [
+   "QP-0411.00000000.S23 2017",
+   "QP-0411.00000000.S23 2018"
+  ]
+ },
+ "The Road to Serfdom|F. A. Hayek|": {
+  "status": "confident",
+  "key": "OL1165001W",
+  "title": "The Road to Serfdom",
+  "authors": [
+   "Friedrich A. von Hayek"
+  ],
+  "year": 1944,
+  "pages": 248,
+  "cover": 13063576,
+  "lcc": [
+   "HB-0171.00000000.H426",
+   "HB-0171.00000000.H426 1989 vol. 2",
+   "HD-0082.00000000",
+   "HD-0082.00000000.H38 1944",
+   "HD-0082.00000000.H38 1944a",
+   "HD-0082.00000000.H38 1945",
+   "HD-0082.00000000.H38 1972",
+   "HD-0082.00000000.H38 1980",
+   "HD-0082.00000000.H38 1994",
+   "HD-0082.00000000.H38 2001eb",
+   "HD-0082.00000000.H38 2005",
+   "HD-0082.00000000.H38 2007"
+  ]
+ },
+ "The Road|Cormac McCarthy|": {
+  "status": "confident",
+  "key": "OL40873W",
+  "title": "The Road",
+  "authors": [
+   "Cormac McCarthy"
+  ],
+  "year": 2006,
+  "pages": 256,
+  "cover": 14818120,
+  "lcc": [
+   "PS-3563.00000000.C337",
+   "PS-3563.00000000.C337 R63 2006",
+   "PS-3563.00000000.C337 R63 2007",
+   "PS-3563.00000000.C337 R63 2008",
+   "PS-3563.00000000.C337 R63 2009",
+   "PS-3563.00000000.C337 R63 2009b",
+   "PS-3563.00000000.C337 R63*",
+   "PS-3563.00000000.C337 R6316 2007",
+   "PS-3563.00000000.C337R63 2006",
+   "PS-3563.00000000.C337R63 2006e",
+   "PS-3563.00000000.C337R63 2008",
+   "PS-3563.00000000.C337R63 2009"
+  ]
+ },
+ "The Scarlet Letter|Nathaniel Hawthorne|": {
+  "status": "confident",
+  "key": "OL455305W",
+  "title": "The Scarlet Letter",
+  "authors": [
+   "Nathaniel Hawthorne"
+  ],
+  "year": 1800,
+  "pages": 272,
+  "cover": 15057343,
+  "lcc": [
+   "HC-0286.40000000.K8",
+   "PE-0000.00000000",
+   "PE-1126.00000000.A4 E83744 2008",
+   "PE-1126.00000000.A4E83744 2008",
+   "PE-1128.00000000.R456 2008",
+   "PN-6727.00000000.R85 S3 1990",
+   "PN-6727.00000000.R85S3 1990",
+   "PS-0658.00000000",
+   "PS-1850.00000000",
+   "PS-1850.00000000 F00",
+   "PS-1850.00000000.F00 vol. 6",
+   "PS-1850.00000000.F62 v.1"
+  ]
+ },
+ "The Science of Success|Charles G. Koch|": {
+  "status": "confident",
+  "key": "OL8206622W",
+  "title": "The Science of Success",
+  "authors": [
+   "Charles G. Koch"
+  ],
+  "year": 2007,
+  "pages": 208,
+  "cover": 299802,
+  "lcc": [
+   "HD-0031.00000000.K598214 2007",
+   "HD-0031.00000000.K626 2007"
+  ]
+ },
+ "The Scout Mindset|Julia Galef|": {
+  "status": "confident",
+  "key": "OL21690394W",
+  "title": "Scout Mindset",
+  "authors": [
+   "Julia Galef"
+  ],
+  "year": 2021,
+  "pages": 288,
+  "cover": 14792523,
+  "lcc": [
+   "BF-0311.00000000.G266 2021",
+   "HD-0030.23000000"
+  ]
+ },
+ "The Social Contract|Jean-Jacques Rousseau|": {
+  "status": "confident",
+  "key": "OL24775695W",
+  "title": "The Social Contract",
+  "authors": [
+   "Jean-Jacques Rousseau",
+   "G. D. H. (George Douglas Howard) Cole"
+  ],
+  "year": 2008,
+  "pages": 122,
+  "cover": 11530565,
+  "lcc": []
+ },
+ "The Sound and the Fury|William Faulkner|": {
+  "status": "confident",
+  "key": "OL82870W",
+  "title": "The Sound and the Fury",
+  "authors": [
+   "William Faulkner"
+  ],
+  "year": 1929,
+  "pages": 358,
+  "cover": 9327782,
+  "lcc": [
+   "PS-3511.00000000 A86 S6 1956",
+   "PS-3511.00000000 A86 S614",
+   "PS-3511.00000000 A86S6",
+   "PS-3511.00000000.A86",
+   "PS-3511.00000000.A86 .S7 1992b",
+   "PS-3511.00000000.A86 1986 vol. 6",
+   "PS-3511.00000000.A86 S6164 2003",
+   "PS-3511.00000000.A86 S68'F7",
+   "PS-3511.00000000.A86 S6814'F7'1966",
+   "PS-3511.00000000.A86 S7 1956",
+   "PS-3511.00000000.A86 S7 1984",
+   "PS-3511.00000000.A86 S7 1987"
+  ]
+ },
+ "The Splendid and the Vile|Erik Larson|": {
+  "status": "confident",
+  "key": "OL20651950W",
+  "title": "The Splendid and the Vile",
+  "authors": [
+   "Erik Larson"
+  ],
+  "year": 2020,
+  "pages": 608,
+  "cover": 9293917,
+  "lcc": [
+   "DA-0566.90000000.C5",
+   "DA-0566.90000000.C5 L326 2020",
+   "DA-0566.90000000.C5L326 2020"
+  ]
+ },
+ "The Spy Who Came in from the Cold|John le Carré|": {
+  "status": "confident",
+  "key": "OL15723140W",
+  "title": "The Spy Who Came in from the Cold",
+  "authors": [
+   "John le Carré"
+  ],
+  "year": 1962,
+  "pages": 247,
+  "cover": 13070970,
+  "lcc": [
+   "PE-1128.00000000",
+   "PR-6015.00000000.I3",
+   "PR-6053.00000000 O74 S58",
+   "PR-6062.00000000.E33",
+   "PR-6062.00000000.E33 .S7 2005",
+   "PR-6062.00000000.E33 S6 1964",
+   "PR-6062.00000000.E33 S6 2009ab",
+   "PR-6062.00000000.E33 S617",
+   "PR-6062.00000000.E33 S65 2001x",
+   "PR-6062.00000000.E33 S69",
+   "PR-6062.00000000.E33 S69 1964",
+   "PR-6062.00000000.E33 S69 2013"
+  ]
+ },
+ "The Stranger|Albert Camus|": {
+  "status": "confident",
+  "key": "OL46714250W",
+  "title": "The Stranger",
+  "authors": [
+   "Albert Camus"
+  ],
+  "year": 1942,
+  "pages": 162,
+  "cover": 15344654,
+  "lcc": []
+ },
+ "The Sun Also Rises|Ernest Hemingway|": {
+  "status": "confident",
+  "key": "OL62979W",
+  "title": "The Sun Also Rises",
+  "authors": [
+   "Ernest Hemingway"
+  ],
+  "year": 1926,
+  "pages": 248,
+  "cover": 15072812,
+  "lcc": [
+   "PS-0000.00000000",
+   "PS-3515.00000000 E37 S9 1953",
+   "PS-3515.00000000.E37",
+   "PS-3515.00000000.E37 F54 1941",
+   "PS-3515.00000000.E37 S8 1926",
+   "PS-3515.00000000.E37 S8 1972",
+   "PS-3515.00000000.E37 S8 1986",
+   "PS-3515.00000000.E37 S8 1990",
+   "PS-3515.00000000.E37 S8 1990b",
+   "PS-3515.00000000.E37 S8 1994",
+   "PS-3515.00000000.E37 S8 1995",
+   "PS-3515.00000000.E37 S8 1996"
+  ]
+ },
+ "The Tao of Charlie Munger|David Clark|": {
+  "status": "confident",
+  "key": "OL20047648W",
+  "title": "The tao of Charlie Munger",
+  "authors": [
+   "David Clark"
+  ],
+  "year": 2017,
+  "pages": 240,
+  "cover": null,
+  "lcc": [
+   "HG-0172.00000000",
+   "HG-0172.00000000.M84 C53 2017"
+  ]
+ },
+ "The Theory of Everything|Stephen Hawking|": {
+  "status": "confident",
+  "key": "OL1892616W",
+  "title": "The theory of everything",
+  "authors": [
+   "Stephen Hawking"
+  ],
+  "year": 2002,
+  "pages": 132,
+  "cover": 942436,
+  "lcc": [
+   "QB-0985.00000000.H39 2002",
+   "QB-0985.00000000.H39216 2014"
+  ]
+ },
+ "The Thin Red Line|James Jones|": {
+  "status": "confident",
+  "key": "OL4461211W",
+  "title": "The Thin Red Line",
+  "authors": [
+   "James Jones"
+  ],
+  "year": 1962,
+  "pages": 477,
+  "cover": 6569454,
+  "lcc": [
+   "PR-6019.00000000.O9",
+   "PS-3560.00000000.O49",
+   "PS-3560.00000000.O49 Th",
+   "PZ-0004.00000000.J77 Th"
+  ]
+ },
+ "The Time Machine|H. G. Wells|": {
+  "status": "confident",
+  "key": "OL52267W",
+  "title": "The Time Machine",
+  "authors": [
+   "H. G. Wells"
+  ],
+  "year": 1895,
+  "pages": 120,
+  "cover": 12621679,
+  "lcc": [
+   "AC-0149.00000000.M564 2012 vol. T92",
+   "LB-1575.00000000.G5 1991",
+   "PN-6727.00000000.D36T56 2008",
+   "PN-6727.00000000.D89 T56 2008",
+   "PN-6727.00000000.D89T56 2008",
+   "PN-6728.00000000",
+   "PR-5770.00000000",
+   "PR-5772.00000000 2010",
+   "PR-5772.00000000.T5 1963",
+   "PR-5774.00000000",
+   "PR-5774.00000000 Ti14",
+   "PR-5774.00000000 Ti15"
+  ]
+ },
+ "The Wealth of Nations|Adam Smith|": {
+  "status": "confident",
+  "key": "OL76827W",
+  "title": "The Wealth of Nations",
+  "authors": [
+   "Adam Smith"
+  ],
+  "year": 1776,
+  "pages": 590,
+  "cover": 6123745,
+  "lcc": [
+   "AC-0001.00000000.G72 1990 vol. 36",
+   "AC-0001.00000000.G72 vol. 39",
+   "AC-0001.00000000.H3",
+   "AC-0007.00000000.S59 1976",
+   "AC-0007.00000000.S59 1976 vol. 2",
+   "AC-0007.00000000.S59 1981, vol. 2",
+   "HB-0103.00000000.S6",
+   "HB-0161.00000000",
+   "HB-0161.00000000 S65 1799",
+   "HB-0161.00000000 S65 1819",
+   "HB-0161.00000000 S65 1822",
+   "HB-0161.00000000 S65 1834"
+  ]
+ },
+ "The Winter of Our Discontent|John Steinbeck|": {
+  "status": "confident",
+  "key": "OL23190W",
+  "title": "The Winter of Our Discontent",
+  "authors": [
+   "John Steinbeck"
+  ],
+  "year": 1961,
+  "pages": 304,
+  "cover": 14908926,
+  "lcc": [
+   "PS-3537.00000000",
+   "PS-3537.00000000.T3234 W5 1961",
+   "PS-3537.00000000.T3234 W5 1961g",
+   "PS-3537.00000000.T3234 W5 1982",
+   "PS-3537.00000000.T3234 W5 1983",
+   "PS-3537.00000000.T3234 W5 1986",
+   "PS-3537.00000000.T3234 W5 1988",
+   "PS-3537.00000000.T3234 W5 1996",
+   "PS-3537.00000000.T3234 W5 2002",
+   "PS-3537.00000000.T3234 W5 2008",
+   "PS-3537.00000000.T3234 Wi5",
+   "PS-3537.00000000.T3234W5 2008"
+  ]
+ },
+ "The World Is Flat|Thomas L. Friedman|": {
+  "status": "confident",
+  "key": "OL3740416W",
+  "title": "The World Is Flat -A Brief History OF THE TWENTY-FIRST CENTURY",
+  "authors": [
+   "Thomas L. Friedman"
+  ],
+  "year": 2005,
+  "pages": 512,
+  "cover": 11702178,
+  "lcc": [
+   "HM-0000.00000000",
+   "HM-0846.00000000",
+   "HM-0846.00000000.F74 2005",
+   "HM-0846.00000000.F74 2006",
+   "HM-0846.00000000.F74 2007",
+   "HM-0846.00000000.F74 2007c",
+   "HM-0846.00000000.F74 2008",
+   "HM-0846.00000000.F7412 2006",
+   "HM-0846.00000000.F7412 2007",
+   "HM-0846.00000000.F7412 2008",
+   "HM-0846.00000000.F74125 2006",
+   "HM-0846.00000000.F74157 2006"
+  ]
+ },
+ "The World's Greatest Short Stories|James Daley|": {
+  "status": "confident",
+  "key": "OL16024820W",
+  "title": "The world's greatest short stories",
+  "authors": [
+   "James Daley"
+  ],
+  "year": 2006,
+  "pages": null,
+  "cover": 314634,
+  "lcc": [
+   "PN-6120.20000000 W6637 2006",
+   "PN-6120.20000000.W6637 2006"
+  ]
+ },
+ "The Worst-Case Scenario Survival Handbook|Joshua Piven, David Borgenicht|OL6032770W": {
+  "status": "pinned",
+  "key": "OL6032770W",
+  "title": "The worst-case scenario survival handbook",
+  "authors": [
+   "Joshua Piven"
+  ],
+  "year": 1999,
+  "pages": 176,
+  "cover": 8349065,
+  "lcc": [
+   "G--0151.00000000.P5 2001",
+   "GF-0086.00000000",
+   "GF-0086.00000000.P58 1999",
+   "HQ-0801.00000000.P597 2001"
+  ]
+ },
+ "Thinking Strategically|Avinash K. Dixit, Barry J. Nalebuff|": {
+  "status": "confident",
+  "key": "OL2979495W",
+  "title": "Thinking Strategically",
+  "authors": [
+   "Avinash K. Dixit",
+   "Barry J. Nalebuff"
+  ],
+  "year": 1991,
+  "pages": 408,
+  "cover": 6617108,
+  "lcc": [
+   "HD-0030.28000000.D59 1991",
+   "HD-0030.28000000.D59 1993",
+   "HD-0030.28000000.D59157 2006"
+  ]
+ },
+ "Thinking in Systems|Donella H. Meadows|": {
+  "status": "confident",
+  "key": "OL3737036W",
+  "title": "Thinking in systems",
+  "authors": [
+   "Donella H. Meadows",
+   "Diana Wright"
+  ],
+  "year": 2008,
+  "pages": 240,
+  "cover": 15208489,
+  "lcc": [
+   "HN-0018.30000000",
+   "HN-0018.30000000.M433 2009",
+   "HV-0040.00000000.M43 2008eb",
+   "QA-0402.00000000",
+   "QA-0402.00000000.M425 2008",
+   "QA-0402.00000000.M425 200eb"
+  ]
+ },
+ "Thinking, Fast and Slow|Daniel Kahneman|": {
+  "status": "confident",
+  "key": "OL15992072W",
+  "title": "Thinking, Fast and Slow",
+  "authors": [
+   "Daniel Kahneman"
+  ],
+  "year": 2011,
+  "pages": 528,
+  "cover": 15129456,
+  "lcc": [
+   "BF-0441.00000000.K238 2011",
+   "BF-0441.00000000.K238 2013",
+   "BF-0441.00000000.K23812 2012",
+   "BF-0441.00000000.K3420 2011",
+   "BF-0448.00000000",
+   "GI-0056.00000000"
+  ]
+ },
+ "Tinker Tailor Soldier Spy|John le Carré|": {
+  "status": "confident",
+  "key": "OL15723131W",
+  "title": "Tinker Tailor Soldier Spy",
+  "authors": [
+   "John le Carré"
+  ],
+  "year": 1974,
+  "pages": 369,
+  "cover": 253664,
+  "lcc": [
+   "PR-6015.00000000.I3",
+   "PR-6062.00000000 E33 T5 2011",
+   "PR-6062.00000000.E33 T5 1975",
+   "PR-6062.00000000.E33 T5 1975b",
+   "PR-6062.00000000.E33 T56",
+   "PR-6062.00000000.E33 Ti3",
+   "PR-6062.00000000.E33 Ti4",
+   "PR-6062.00000000.E33 Ti5",
+   "PR-6062.00000000.E33T5 2011",
+   "PZ-0004.00000000.L4526 Ti3",
+   "PZ-0004.00000000.L4526 Ti4",
+   "PZ-0004.00000000.L4526 Ti5"
+  ]
+ },
+ "To Win a Nuclear War|Michio Kaku, Daniel Axelrod|": {
+  "status": "confident",
+  "key": "OL14861734W",
+  "title": "To win a nuclear war",
+  "authors": [
+   "Michio Kaku",
+   "Daniel Axelrod"
+  ],
+  "year": 1986,
+  "pages": 357,
+  "cover": 5493302,
+  "lcc": [
+   "UA-0023.00000000.K294 1987",
+   "UA-0023.00000000.K34 1985"
+  ]
+ },
+ "Train Dreams|Denis Johnson|": {
+  "status": "confident",
+  "key": "OL15916948W",
+  "title": "Train dreams",
+  "authors": [
+   "Denis Johnson"
+  ],
+  "year": 2006,
+  "pages": 116,
+  "cover": 11377019,
+  "lcc": [
+   "PS-3560.00000000.O3745",
+   "PS-3560.00000000.O3745 T73 2011",
+   "PS-3560.00000000.O3745T73 2011"
+  ]
+ },
+ "Travels with Charley in Search of America|John Steinbeck|": {
+  "status": "confident",
+  "key": "OL46912756W",
+  "title": "Travels with Charley in Search of America ",
+  "authors": [
+   "John Steinbeck "
+  ],
+  "year": 1997,
+  "pages": 246,
+  "cover": 15517860,
+  "lcc": []
+ },
+ "Truman|David McCullough|": {
+  "status": "confident",
+  "key": "OL2820747W",
+  "title": "Truman",
+  "authors": [
+   "David McCullough"
+  ],
+  "year": 1992,
+  "pages": 1117,
+  "cover": 6258452,
+  "lcc": [
+   "E--0814.00000000.M26 1992"
+  ]
+ },
+ "Tuesdays with Morrie|Mitch Albom|": {
+  "status": "confident",
+  "key": "OL1822313W",
+  "title": "Tuesdays with Morrie",
+  "authors": [
+   "Mitch Albom"
+  ],
+  "year": 1994,
+  "pages": 202,
+  "cover": 14534277,
+  "lcc": [
+   "E--0840.60000000",
+   "LD-0571.00000000.B418 .S38 1997",
+   "LD-0571.00000000.B418 ALB",
+   "LD-0571.00000000.B418 S383 1997",
+   "LD-0571.00000000.B418 S383 1997eb",
+   "LD-0571.00000000.B418 S383 1998",
+   "LD-0571.00000000.B418 S383 2007",
+   "LD-0571.00000000.B418 S38312 2005",
+   "LD-0571.00000000.B418 S383166 2002",
+   "LD-0571.00000000.B418 S38318 1998",
+   "LD-0571.00000000.B418S383 1997",
+   "LD-0571.00000000.B418S383 1998"
+  ]
+ },
+ "Two Treatises of Government|John Locke|OL880131W": {
+  "status": "pinned",
+  "key": "OL880131W",
+  "title": "Two Treatises on Government",
+  "authors": [
+   "John Locke",
+   "Ian Shapiro",
+   "Lee Ward"
+  ],
+  "year": 1689,
+  "pages": 394,
+  "cover": 8217115,
+  "lcc": [
+   "AC-0001.00000000.E8 no. 751",
+   "BR-1610.00000000",
+   "JC-0000.00000000",
+   "JC-0153.00000000 L8 1772",
+   "JC-0153.00000000 L8 1960",
+   "JC-0153.00000000 L8 1964",
+   "JC-0153.00000000 L8 1967",
+   "JC-0153.00000000.L63 2005",
+   "JC-0153.00000000.L8 1690",
+   "JC-0153.00000000.L8 1764",
+   "JC-0153.00000000.L8 1821",
+   "JC-0153.00000000.L8 1924"
+  ]
+ },
+ "Up in the Old Hotel|Joseph Mitchell|": {
+  "status": "confident",
+  "key": "OL2953345W",
+  "title": "Up in the old hotel, and other stories",
+  "authors": [
+   "Joseph Mitchell"
+  ],
+  "year": 1992,
+  "pages": 717,
+  "cover": 14858998,
+  "lcc": [
+   "PS-3525.00000000.I9714",
+   "PS-3525.00000000.I9714 U6 1992",
+   "PS-3525.00000000.I9714 U6 1993"
+  ]
+ },
+ "Utopia|Thomas More|": {
+  "status": "confident",
+  "key": "OL15366912W",
+  "title": "Utopia",
+  "authors": [
+   "Thomas More"
+  ],
+  "year": 1518,
+  "pages": 176,
+  "cover": 6572855,
+  "lcc": [
+   "HQ-0810.50000000.E54 1893",
+   "HQ-0811.00000000 1516 .E893",
+   "HX-0810.00000000.M67 1999",
+   "HX-0810.50000000.E5",
+   "HX-0810.50000000.E54 1684",
+   "HX-0810.50000000.E54 1808",
+   "HX-0810.50000000.E54 1904",
+   "HX-0810.50000000.E54 1985",
+   "HX-0810.50000000.E54 1988",
+   "HX-0810.50000000.E54 1989",
+   "HX-0810.50000000.E54 1991",
+   "HX-0810.50000000.E54 1992"
+  ]
+ },
+ "Voices from Chernobyl|Svetlana Alexievich|OL1725867W": {
+  "status": "pinned",
+  "key": "OL1725867W",
+  "title": "Чернобыльская молитва",
+  "authors": [
+   "Светлана Алексиевич"
+  ],
+  "year": 1997,
+  "pages": 304,
+  "cover": 14341210,
+  "lcc": [
+   "D--0000.00000000",
+   "TD-0186.50000000.B35",
+   "TD-0186.50000000.B35 A44 1997",
+   "TD-0186.50000000.B35 A4413 2005",
+   "TD-0186.50000000.B35 A4417 2006",
+   "TD-0186.50000000.B35A4413",
+   "TK-1362.00000000",
+   "TK-1362.00000000.U38",
+   "TK-1362.00000000.U38 A43 1999",
+   "TK-1362.00000000.U38 A44 1999",
+   "TK-1362.00000000.U38 A44185 1998"
+  ]
+ },
+ "Welcome to the Monkey House|Kurt Vonnegut|": {
+  "status": "confident",
+  "key": "OL98480W",
+  "title": "Welcome to the Monkey House",
+  "authors": [
+   "Kurt Vonnegut"
+  ],
+  "year": 1950,
+  "pages": 308,
+  "cover": 6633930,
+  "lcc": [
+   "PS-3572.00000000.O5",
+   "PS-3572.00000000.O5 A6 1981",
+   "PS-3572.00000000.O5 A6 2014b",
+   "PS-3572.00000000.O5 W3 1970",
+   "PS-3572.00000000.O5 W45 2006",
+   "PS-3572.00000000.O5 W45 2010",
+   "PS-3572.00000000.O5 We",
+   "PS-3572.00000000.O5W4",
+   "PS-3572.00000000.O66 W4 1988",
+   "PZ-0004.00000000.V948 We",
+   "PZ-0004.00000000.V948We"
+  ]
+ },
+ "What We Talk About When We Talk About Love|Raymond Carver|": {
+  "status": "confident",
+  "key": "OL1865851W",
+  "title": "What We Talk About When We Talk About Love",
+  "authors": [
+   "Raymond Carver"
+  ],
+  "year": 1981,
+  "pages": 159,
+  "cover": 6989117,
+  "lcc": [
+   "PS-3553.00000000.A7894",
+   "PS-3553.00000000.A7894 W4 1981",
+   "PS-3553.00000000.A7894 W4 1982",
+   "PS-3553.00000000.A7894 W4 1989",
+   "PS-3553.00000000.A7894 W4*",
+   "PS-3553.00000000.A7894 W412 2010",
+   "PS-3568.00000000.O243"
+  ]
+ },
+ "When We Cease to Understand the World|Benjamín Labatut|": {
+  "status": "doubtful",
+  "key": "OL28769111W",
+  "title": "Quando deixamos de entender o mundo",
+  "authors": [
+   "Benjamín Labatut",
+   "Adrian Nathan West"
+  ],
+  "year": 2019,
+  "pages": 191,
+  "cover": 14827592,
+  "lcc": [
+   "PQ-8098.42200000.A215",
+   "PQ-8098.42200000.A215 V4713 2021",
+   "PQ-8098.42200000.A215 V4713 2021eb",
+   "PQ-8098.42200000.A215V4713"
+  ]
+ },
+ "When You Are Engulfed in Flames|David Sedaris|": {
+  "status": "confident",
+  "key": "OL2693090W",
+  "title": "When You Are Engulfed in Flames",
+  "authors": [
+   "David Sedaris"
+  ],
+  "year": 2007,
+  "pages": 320,
+  "cover": 8351530,
+  "lcc": [
+   "CC-0115.00000000.W58",
+   "PS-3569.00000000.E314",
+   "PS-3569.00000000.E314 W48 2008",
+   "PS-3569.00000000.E314 W4818 2015",
+   "PS-3569.00000000.E314I53 2008",
+   "PS-3569.00000000.E314W48 2008"
+  ]
+ },
+ "Why Don't We Learn from History?|B. H. Liddell Hart|": {
+  "status": "confident",
+  "key": "OL89106W",
+  "title": "Why don't we learn from history?",
+  "authors": [
+   "B. H. Liddell Hart"
+  ],
+  "year": 1944,
+  "pages": 95,
+  "cover": 9778455,
+  "lcc": [
+   "D--0016.80000000",
+   "D--0016.90000000.L44",
+   "D--0016.90000000.L44 1972",
+   "D--0016.90000000.L44 1972b"
+  ]
+ },
+ "Winning Through Intimidation|Robert J. Ringer|": {
+  "status": "confident",
+  "key": "OL2044942W",
+  "title": "Winning through intimidation",
+  "authors": [
+   "Robert J. Ringer"
+  ],
+  "year": 1974,
+  "pages": 236,
+  "cover": 6972943,
+  "lcc": [
+   "BF-0637.00000000.S8 R48",
+   "HF-5386.00000000",
+   "HF-5386.00000000.R564 1974"
+  ]
+ },
+ "Zen and the Art of Motorcycle Maintenance|Robert M. Pirsig|": {
+  "status": "confident",
+  "key": "OL827357W",
+  "title": "Zen and the Art of Motorcycle Maintenance",
+  "authors": [
+   "Robert M. Pirsig"
+  ],
+  "year": 1974,
+  "pages": 421,
+  "cover": 13011762,
+  "lcc": [
+   "BJ-1547.50000000.P648 A3 1974",
+   "CT-0275.00000000.P648",
+   "CT-0275.00000000.P648 A3 1974",
+   "CT-0275.00000000.P648 A3 1984",
+   "CT-0275.00000000.P648 A3 1999",
+   "CT-0275.00000000.P648 A3 1999b",
+   "CT-0275.00000000.P648 A3 2002",
+   "CT-0275.00000000.P648 A3 2008",
+   "CT-0275.00000000.P648 A33",
+   "CT-0275.00000000.P648 A33 1981",
+   "CT-0275.00000000.P648.A3 1974",
+   "CT-0275.00000000.P648A3 1999"
+  ]
+ }
+}

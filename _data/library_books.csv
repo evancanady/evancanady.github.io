@@ -1,0 +1,271 @@
+id,title,author,fiction,read,note,subject,year,color,photo,ol_key,cover_id
+1,How to Read a Book,"Mortimer J. Adler, Charles Van Doren",no,,,,,#b5762a,IMG_1122,,10096208
+2,Voices from Chernobyl,Svetlana Alexievich,no,,,History & biography,,#d9cfc6,IMG_1122,OL1725867W,
+3,Rules for Radicals,Saul D. Alinsky,no,,,,,#e2d6cd,IMG_1122,,
+4,Getting Things Done,David Allen,no,,,Economics & business,,#e6dcd3,IMG_1122,,7892515
+5,Classic American Autobiographies,William L. Andrews,no,,,History & biography,,#a3262a,IMG_1122,,
+6,How to Stay Alive in the Woods,Bradford Angier,no,,,Nature & outdoors,,#8c1f24,IMG_1122,,
+7,Predictably Irrational,Dan Ariely,no,,,,,#1f66b0,IMG_1122,,
+8,Meditations,Marcus Aurelius,no,,,,180,#d23a3f,IMG_1122,,
+9,How to Live,Sarah Bakewell,no,,,Philosophy,,#5a4235,IMG_1122,OL15406919W,
+10,Against the Gods,Peter L. Bernstein,no,,,,,#17161a,IMG_1122,,
+11,American Prometheus,"Kai Bird, Martin J. Sherwin",no,,,History & biography,,#2a1f1e,IMG_1122,,
+12,Kitchen Confidential,Anthony Bourdain,no,,,History & biography,,#e8cf3a,IMG_1122,,
+13,The Orchid and the Dandelion,W. Thomas Boyce,no,,,Psychology,,#e4ebe6,IMG_1122,,
+14,The Antidote,Oliver Burkeman,no,,,,,#e9bd2c,IMG_1122,,10075947
+15,The Back Channel,William J. Burns,no,,,,,#e9e6e8,IMG_1122,,
+16,Quiet,Susan Cain,no,,,,,#8d8a88,IMG_1124,,10524725
+17,The End Is Always Near,Dan Carlin,no,,,,,#e0d3cd,IMG_1124,,
+18,The Path to Power,Robert A. Caro,no,,,,,#1b191c,IMG_1124,,
+19,Finite and Infinite Games,James P. Carse,no,,,,,#cf2b2c,IMG_1124,,
+20,Proving Darwin,Gregory Chaitin,no,,,,,#8fdccb,IMG_1124,,
+21,Influence,Robert B. Cialdini,no,,,,,#11595a,IMG_1124,,
+22,The Language of God,Francis S. Collins,no,,,,,#232a5e,IMG_1124,,
+23,The 7 Habits of Highly Effective People,Stephen R. Covey,no,,,,,#1f4f9c,IMG_1124,,
+24,Principles,Ray Dalio,no,,,,,#26242a,IMG_1124,OL18147675W,8315355
+25,On the Origin of Species,Charles Darwin,no,,,,,#62c3e0,IMG_1124,,12627680
+26,Gray Fox,Burke Davis,no,,,,,#2a6da8,IMG_1124,,
+27,Slack,Tom DeMarco,no,,,,,#2f1f6e,IMG_1124,,
+28,"Guns, Germs, and Steel",Jared Diamond,no,,,History & biography,,#ea8425,IMG_1124,,
+29,Thinking Strategically,"Avinash K. Dixit, Barry J. Nalebuff",no,,,,,#1c2f66,IMG_1124,,
+30,Econoclasts,Brian Domitrovic,no,,,,,#e8dfd8,IMG_1124,,0
+31,The Lost Art of the Great Speech,Richard Dowis,no,,,,,#38312c,IMG_1124,,
+32,One Long River of Song,Brian Doyle,no,,,,,#e3ab35,IMG_1124,,
+33,Fallen Leaves,Will Durant,no,,,,,#d5e6ea,IMG_1124,,
+34,Takeaways,Lacy Edwards,no,,,Economics & business,,#1f3a86,IMG_1124,,
+35,American Sphinx,Joseph J. Ellis,no,,,,,#2d2224,IMG_1124,,
+36,Founding Brothers,Joseph J. Ellis,no,,,,,#2f2724,IMG_1124,,
+37,Range,David Epstein,no,,,,,#24332d,IMG_1124,,
+38,The Pleasure of Finding Things Out,Richard P. Feynman,no,,,,,#a85a3c,IMG_1124,,
+39,"Surely You're Joking, Mr. Feynman!",Richard P. Feynman,no,,,,,#efca2f,IMG_1124,,
+40,"The Civil War, Vol. 1: Fort Sumter to Perryville",Shelby Foote,no,,,,,#a37f45,IMG_1125,OL88779W,10861596
+41,Capitalism and Freedom,Milton Friedman,no,,,,,#1b1a22,IMG_1125,,
+42,Free to Choose,"Milton Friedman, Rose Friedman",no,,,,,#b5ab98,IMG_1125,,116168
+43,The Fifty Year War,Norman Friedman,no,,,,,#2741a3,IMG_1125,,
+44,The Lexus and the Olive Tree,Thomas L. Friedman,no,,,,,#c4252b,IMG_1125,,
+45,The World Is Flat,Thomas L. Friedman,no,,,Economics & business,,#e6e8dc,IMG_1125,,
+46,On Grand Strategy,John Lewis Gaddis,no,,,History & biography,,#d6d1cc,IMG_1125,,
+47,The Scout Mindset,Julia Galef,no,,,Psychology,,#eadfd4,IMG_1125,,
+48,Outliers,Malcolm Gladwell,no,,,,,#e9e5e3,IMG_1125,,6422007
+49,Other Minds,Peter Godfrey-Smith,no,,,Science & technology,,#d9cfc9,IMG_1125,,
+50,The 48 Laws of Power,Robert Greene,no,,,,,#ee7a28,IMG_1125,,
+51,The Intelligent Investor,Benjamin Graham,no,,,,,#8b8d93,IMG_1125,,6404280
+52,The Federalist Papers,"Alexander Hamilton, James Madison, John Jay",no,,,,1788,#eae6e4,IMG_1125,,
+53,Sapiens,Yuval Noah Harari,no,,,,,#cf2330,IMG_1125,,
+54,A Brief History of Time,Stephen Hawking,no,,,,,#cfc4d6,IMG_1125,,
+55,The Theory of Everything,Stephen Hawking,no,,,,,#2b2a2a,IMG_1125,,
+56,The Road to Serfdom,F. A. Hayek,no,,,,,#1d1c21,IMG_1125,,
+57,Churchill on Leadership,Steven F. Hayward,no,,,,,#e8e2de,IMG_1125,,
+58,Economics in One Lesson,Henry Hazlitt,no,,,,,#77756a,IMG_1126,,
+59,Leviathan,Thomas Hobbes,no,,,,,#1c2528,IMG_1126,,9725875
+60,"Gödel, Escher, Bach",Douglas R. Hofstadter,no,,,,,#2a2024,IMG_1126,,
+61,I Am a Strange Loop,Douglas R. Hofstadter,no,,,,,#a9cf74,IMG_1126,,
+62,Hidden Order,John H. Holland,no,,,Science & technology,,#6b5140,IMG_1126,,3808805
+63,Rubicon,Tom Holland,no,,,,,#b98a2a,IMG_1126,,
+64,The Psychology of Money,Morgan Housel,no,,,,,#dcdcda,IMG_1126,OL21640039W,
+65,"Speak Like Churchill, Stand Like Lincoln",James C. Humes,no,,,,,#e6e0db,IMG_1126,,
+66,A Guide to the Good Life,William B. Irvine,no,,,,,#9aa5ac,IMG_1126,,
+67,Noise,"Daniel Kahneman, Olivier Sibony, Cass R. Sunstein",no,,,,,#dfdfe6,IMG_1126,,
+68,"Thinking, Fast and Slow",Daniel Kahneman,no,,,,,#ebe4dc,IMG_1126,,
+69,To Win a Nuclear War,"Michio Kaku, Daniel Axelrod",no,,,History & biography,,#df7f78,IMG_1126,,
+70,Surviving the Extremes,Kenneth Kamler,no,,,Nature & outdoors,,#3a302e,IMG_1126,,
+71,At Home in the Universe,Stuart Kauffman,no,,,,,#221e25,IMG_1126,,
+72,The Reason for God,Timothy Keller,no,,,,,#e6e3e3,IMG_1126,,
+73,The Rise and Fall of the Great Powers,Paul Kennedy,no,,,,,#eeecee,IMG_1126,,
+74,The Anti-Federalist Papers,Ralph Ketcham,no,,,,,#23211f,IMG_1126,,
+75,Why Don't We Learn from History?,B. H. Liddell Hart,no,,,,,#c79c22,IMG_1125,,10545446
+76,Good Profit,Charles G. Koch,no,,,,,#cfc6cf,IMG_1127,,
+77,The Science of Success,Charles G. Koch,no,,,,,#25253a,IMG_1127,,
+78,Classic Krakauer,Jon Krakauer,no,,,Nature & outdoors,2018,#e6ddd5,IMG_1127,,
+79,Into the Wild,Jon Krakauer,no,,,,,#e8dfd3,IMG_1127,,
+80,Into Thin Air,Jon Krakauer,no,,,,,#1e1d20,IMG_1127,,
+81,Endurance,Alfred Lansing,no,,,,,#3a332e,IMG_1127,,
+82,If Then,Jill Lepore,no,,,History & biography,,#eadfce,IMG_1127,,
+83,Complexity,Roger Lewin,no,,,Science & technology,,#24262b,IMG_1127,,14136
+84,The Complete C. S. Lewis Signature Classics,C. S. Lewis,no,,,Religion,2002,#8b7c62,IMG_1127,OL71093W,26067
+85,The Golden Ratio,Mario Livio,no,,,,,#d93a36,IMG_1127,,
+86,Two Treatises of Government,John Locke,no,,,Society & politics,1689,#2a35b8,IMG_1127,OL880131W,334692
+87,The Glorious American Essay,Phillip Lopate,no,,,,,#2b3fae,IMG_1127,,
+88,The Coddling of the American Mind,"Greg Lukianoff, Jonathan Haidt",no,,,,,#ee5a24,IMG_1127,,
+89,The Prince,Niccolò Machiavelli,no,,,,1532,#1a1718,IMG_1127,OL21456413W,14850533
+90,Thinking in Systems,Donella H. Meadows,no,,,,,#dfe3f0,IMG_1127,,
+91,The Enigma of Reason,"Hugo Mercier, Dan Sperber",no,,,Psychology,,#dfe4f2,IMG_1127,,
+92,The Drunkard's Walk,Leonard Mlodinow,no,,,,,#e3e8f0,IMG_1127,,
+93,Truman,David McCullough,no,,,,,#6d5a44,IMG_1127,,
+94,Elastic,Leonard Mlodinow,no,,,Psychology,,#e9e1d6,IMG_1128,,
+95,Born to Run,Christopher McDougall,no,,,,,#5f86c0,IMG_1128,,
+96,The Rise of Theodore Roosevelt,Edmund Morris,no,,,,,#2f2622,IMG_1128,,
+97,The Tao of Charlie Munger,David Clark,no,,,,,#4a1a1f,IMG_1128,,
+98,A Voyage for Madmen,Peter Nichols,no,,,,,#e9c94a,IMG_1128,,6417157
+99,On the Wealth of Nations,P. J. O'Rourke,no,,,,,#b39a8c,IMG_1128,,
+100,"Common Sense, Rights of Man, and Other Essential Writings",Thomas Paine,no,,,Society & politics,1776,#e3d3ae,IMG_1128,,
+101,Lincoln on Leadership,Donald T. Phillips,no,,,,,#1f1a18,IMG_1128,,
+102,The Worst-Case Scenario Survival Handbook,"Joshua Piven, David Borgenicht",no,,,,1999,#c98a2b,IMG_1128,OL6032770W,8349065
+103,Republic,Plato,no,,,Philosophy,-375,#d9d3d0,IMG_1128,OL51831W,15773239
+104,Nothing Is True and Everything Is Possible,Peter Pomerantsev,no,,,,2014,#d2232f,IMG_1128,,
+105,The Big Book of Big Secrets,William Poundstone,no,,,Society & politics,,#ece4da,IMG_1128,,
+106,Prisoner's Dilemma,William Poundstone,no,,,,,#1b1819,IMG_1128,,
+107,The Recursive Universe,William Poundstone,no,,,,1985,#1c1a1a,IMG_1128,,
+108,Nobody Wants to Read Your Sh*t,Steven Pressfield,no,,,Language & literature,,#dcdcec,IMG_1128,,
+109,Energy,Richard Rhodes,no,,,Science & technology,,#7f908d,IMG_1128,,
+110,The Making of the Atomic Bomb,Richard Rhodes,no,,,,,#1d1a1a,IMG_1128,,
+111,The Principles of Political Economy and Taxation,David Ricardo,no,,,Economics & business,1817,#6b6a70,IMG_1128,,
+112,Winning Through Intimidation,Robert J. Ringer,no,,,,,#16181a,IMG_1128,,
+113,The Social Contract,Jean-Jacques Rousseau,no,,,Society & politics,1762,#1a1715,IMG_1128,,
+114,The Order of Time,Carlo Rovelli,no,,,,,#2b2b33,IMG_1128,,
+115,Forty Ways to Look at Winston Churchill,Gretchen Rubin,no,,,,,#e4e2d3,IMG_1128,,
+116,The Art of Strategy,"Avinash K. Dixit, Barry J. Nalebuff",no,,,,,#e8dfd9,IMG_1129,,
+117,How to Solve It,G. Polya,no,,,,1945,#2a2530,IMG_1129,,
+118,A Supposedly Fun Thing I'll Never Do Again,David Foster Wallace,no,,,,,#b5682f,IMG_1129,,
+119,Marathon: The Ultimate Training Guide,Hal Higdon,no,,,,,#f0cf2a,IMG_1129,,873396
+120,"Sex, Death, and Fly-Fishing",John Gierach,no,,,Nature & outdoors,,#7fa58c,IMG_1129,OL1977215W,15176688
+121,The Origins of Order,Stuart A. Kauffman,no,,,,,#16151a,IMG_1129,,
+122,How Democracies Die,"Steven Levitsky, Daniel Ziblatt",no,,,,2018,#1a1a26,IMG_1129,,
+123,A Long Way Gone,Ishmael Beah,no,,,,,#7f9a2c,IMG_1129,,
+124,The Greatest Beer Run Ever,"John ""Chick"" Donohue, J. T. Molloy",no,,,History & biography,,#1c2230,IMG_1129,,
+125,The Guns at Last Light,Rick Atkinson,no,,,,,#d3dbe4,IMG_1129,,
+126,When We Cease to Understand the World,Benjamín Labatut,yes,,,,2020,#dcb56a,IMG_1129,,
+127,Basic Writings of Kant,Immanuel Kant,no,,,,1781,#3a8fb0,IMG_1129,,
+128,Lost in the Cosmos,Walker Percy,no,,,Philosophy,,#1a1214,IMG_1130,,
+129,Superforecasting,"Philip E. Tetlock, Dan Gardner",no,,,Psychology,,#231d1f,IMG_1130,,
+130,100 Deadly Skills,Clint Emerson,no,,,Nature & outdoors,,#ecc56a,IMG_1130,,
+131,The Moral Animal,Robert Wright,no,,,,,#1b1a26,IMG_1130,,14617000
+132,Pale Blue Dot,Carl Sagan,no,,,,,#22344f,IMG_1131,,
+133,Behave,Robert M. Sapolsky,no,,,,,#d9501e,IMG_1131,,8814831
+134,When You Are Engulfed in Flames,David Sedaris,no,,,,2008,#4b4652,IMG_1131,,
+135,Naked,David Sedaris,no,,,,,#e6dcbc,IMG_1131,,
+136,The Code Book,Simon Singh,no,,,Science & technology,,#b58f45,IMG_1131,,
+137,The Wealth of Nations,Adam Smith,no,,,,,#b8925c,IMG_1131,,12816911
+138,The Knowledge Illusion,"Steven Sloman, Philip Fernbach",no,,,Psychology,,#e9e6d2,IMG_1131,,
+139,The Guns of August,Barbara W. Tuchman,no,,,,,#e3e0e4,IMG_1131,,
+140,How to Calculate Quickly,Henry Sticker,no,,,,,#22232b,IMG_1131,,
+141,The Elements of Style,"William Strunk, E. B. White",no,,,,1959,#7c7888,IMG_1131,,13080855
+142,The Holographic Universe,Michael Talbot,no,,,,,#25221c,IMG_1131,,
+143,Agent Garbo,Stephan Talty,no,,,,,#3b3c4c,IMG_1131,,
+144,Democracy in America and Two Essays on America,Alexis de Tocqueville,no,,,Society & politics,1835,#1a1c26,IMG_1131,OL278001W,42029
+145,A History of Knowledge,Charles Van Doren,no,,,History & biography,1991,#1c1b20,IMG_1131,,
+146,Complexity,M. Mitchell Waldrop,no,,,,,#1b1a1e,IMG_1131,,
+147,The Deming Management Method,Mary Walton,no,,,,,#19191c,IMG_1131,,
+148,Scale,Geoffrey West,no,,,Science & technology,2017,#e06a1f,IMG_1131,,
+149,Night,Elie Wiesel,no,,,,1958,#e3e8f0,IMG_1131,,
+150,The Professor and the Madman,Simon Winchester,no,,,,,#23202a,IMG_1131,,
+151,Tuesdays with Morrie,Mitch Albom,no,,,History & biography,1997,#a3302c,IMG_1132,,
+152,The Handmaid's Tale,Margaret Atwood,yes,,,,,#a52a26,IMG_1132,,
+153,Seize the Day,Saul Bellow,yes,,,,,#d3c2a8,IMG_1132,,
+154,A Man for All Seasons,Robert Bolt,yes,,,,,#8e8a80,IMG_1132,,
+155,Something Wicked This Way Comes,Ray Bradbury,yes,,,,,#1e1a1c,IMG_1132,,
+156,Jane Eyre,Charlotte Brontë,yes,,,,,#e0503f,IMG_1132,,
+157,The Plague,Albert Camus,yes,,,Language & literature,1947,#e8e8ea,IMG_1132,,
+158,The Stranger,Albert Camus,yes,,,Language & literature,,#dcdcdc,IMG_1132,,
+159,What We Talk About When We Talk About Love,Raymond Carver,yes,,,,,#1c1c20,IMG_1132,,
+160,The Greatest Short Stories of Anton Chekhov,Anton Chekhov,yes,,,Language & literature,1899,#e2c592,IMG_1132,OL35783672W,
+161,The Contortionist's Handbook,Craig Clevenger,yes,,,,2002,#5a2520,IMG_1132,,
+162,Heart of Darkness and The Secret Sharer,Joseph Conrad,yes,,,Language & literature,1899,#9cb8c0,IMG_1132,,
+163,South of Broad,Pat Conroy,yes,,,,,#8a9a7a,IMG_1132,,
+164,The World's Greatest Short Stories,James Daley,yes,,,,,#1f4a86,IMG_1132,,
+165,Crime and Punishment,Fyodor Dostoevsky,yes,,,Language & literature,1866,#e2a52a,IMG_1132,,15352821
+166,The Idiot,Fyodor Dostoevsky,yes,,,Language & literature,1869,#3d3c4a,IMG_1132,OL166925W,902138
+167,As I Lay Dying,William Faulkner,yes,,,,1930,#8a7a52,IMG_1132,,
+168,The Great Gatsby,F. Scott Fitzgerald,yes,,,,1925,#d9cfc0,IMG_1134,,
+169,The Power and the Glory,Graham Greene,yes,,,,,#1d1a1a,IMG_1134,,
+170,Life and Fate,Vasily Grossman,yes,,,Language & literature,1980,#1f3f3a,IMG_1134,OL157104W,859222
+171,Jude the Obscure,Thomas Hardy,yes,,,,,#7f8a32,IMG_1134,,12972956
+172,The Scarlet Letter,Nathaniel Hawthorne,yes,,,,1850,#4a1f22,IMG_1134,,15544742
+173,Catch-22,Joseph Heller,yes,,,,,#c0564a,IMG_1134,,
+174,The Complete Short Stories of Ernest Hemingway,Ernest Hemingway,yes,,,Language & literature,1987,#e0dedc,IMG_1134,OL384908W,
+175,The Old Man and the Sea,Ernest Hemingway,yes,,,,,#5a8aa0,IMG_1134,,
+176,A Farewell to Arms,Ernest Hemingway,yes,,,,,#dcd9d4,IMG_1134,,15203186
+177,The Sun Also Rises,Ernest Hemingway,yes,,,,,#a5481e,IMG_1134,,
+178,Demian,Hermann Hesse,yes,,,,,#e5b02c,IMG_1134,,
+179,Narcissus and Goldmund,Hermann Hesse,yes,,,Language & literature,1930,#ece4d6,IMG_1134,,
+180,The Odyssey,Homer,yes,,,,-700,#b9bcc2,IMG_1134,OL26446888W,14022209
+181,Train Dreams,Denis Johnson,yes,,,,,#d9d6d3,IMG_1134,,
+182,The Thin Red Line,James Jones,yes,,,,,#d0b48a,IMG_1134,,203663
+183,Dubliners,James Joyce,yes,,,,,#d0982f,IMG_1134,,403713
+184,A Portrait of the Artist as a Young Man,James Joyce,yes,,,,1916,#d9cfc2,IMG_1134,,
+185,In the Garden of Beasts,Erik Larson,no,,,,,#1f1a17,IMG_1134,,
+186,The Splendid and the Vile,Erik Larson,no,,,,,#2e3236,IMG_1134,,
+187,The Honourable Schoolboy,John le Carré,yes,,,,,#e3dbd6,IMG_1134,,
+188,Smiley's People,John le Carré,yes,,,,,#4a2358,IMG_1134,,
+189,The Spy Who Came in from the Cold,John le Carré,yes,,,,1963,#b9bccb,IMG_1134,,
+190,Tinker Tailor Soldier Spy,John le Carré,yes,,,,,#e8602c,IMG_1134,,
+191,Moby-Dick,Herman Melville,yes,,,,,#332e2e,IMG_1135,,12606488
+192,Blood Meridian,Cormac McCarthy,yes,,,,,#d9952f,IMG_1135,,
+193,The Road,Cormac McCarthy,yes,,,,,#211e1f,IMG_1135,,
+194,Billy Budd and The Piazza Tales,Herman Melville,yes,,,Language & literature,1856,#3c4a44,IMG_1135,,
+195,The Crucible,Arthur Miller,yes,,,,,#9fd0b4,IMG_1135,,
+196,Death of a Salesman,Arthur Miller,yes,,,,1949,#1f201f,IMG_1135,,107697
+197,Paradise Lost,John Milton,yes,,,,,#24505a,IMG_1135,,119077
+198,Cloud Atlas,David Mitchell,yes,,,,,#d9b983,IMG_1135,,8764871
+199,Up in the Old Hotel,Joseph Mitchell,no,,,,,#3a3030,IMG_1135,,
+200,Utopia,Thomas More,yes,,,,1516,#4a2526,IMG_1135,,103730
+201,Everything That Rises Must Converge,Flannery O'Connor,yes,,,,1965,#e6ddd2,IMG_1135,OL65289W,6258585
+202,1984,George Orwell,yes,,,,,#3f3423,IMG_1135,,
+203,Animal Farm,George Orwell,yes,,,,,#a0506a,IMG_1135,,
+204,A Day No Pigs Would Die,Robert Newton Peck,yes,,,,,#e3dccb,IMG_1135,,
+205,The Moviegoer,Walker Percy,yes,,,,,#d3d3d6,IMG_1135,,
+206,Zen and the Art of Motorcycle Maintenance,Robert M. Pirsig,no,,,Philosophy,,#dfe2ea,IMG_1135,,
+207,The Imperfectionists,Tom Rachman,yes,,,,,#1d1b1d,IMG_1135,,
+208,Atlas Shrugged,Ayn Rand,yes,,,,1957,#8a6a22,IMG_1135,,
+209,Gilead,Marilynne Robinson,yes,,,,,#e0a878,IMG_1136,,
+210,The Catcher in the Rye,J. D. Salinger,yes,,,,,#dcc8b4,IMG_1136,,
+211,Franny and Zooey,J. D. Salinger,yes,,,,,#dcc8b4,IMG_1136,,
+212,Julius Caesar,William Shakespeare,yes,,,,1599,#a9c0b8,IMG_1136,,
+213,Frankenstein,Mary Shelley,yes,,,,,#7fa5bd,IMG_1136,,
+214,A Light in the Attic,Shel Silverstein,yes,,,,,#e3dcd8,IMG_1136,,
+215,The Hobbit,J. R. R. Tolkien,yes,,,,,#1a1717,IMG_1136,,
+216,Anna Karenina,Leo Tolstoy,yes,,,Language & literature,1878,#1f2f86,IMG_1136,,
+217,A Confederacy of Dunces,John Kennedy Toole,yes,,,,,#86bccb,IMG_1136,,14823257
+218,The Adventures of Tom Sawyer,Mark Twain,yes,,,,1876,#191616,IMG_1136,,
+219,Breakfast of Champions,Kurt Vonnegut,yes,,,,,#1f4aa5,IMG_1136,,
+220,Slaughterhouse-Five,Kurt Vonnegut,yes,,,,1969,#eda023,IMG_1136,,
+221,Welcome to the Monkey House,Kurt Vonnegut,yes,,,,1968,#ecd868,IMG_1136,,
+222,All the King's Men,Robert Penn Warren,yes,,,,,#d9b8a0,IMG_1136,,
+223,The Time Machine,H. G. Wells,yes,,,,,#b3bda8,IMG_1136,,
+224,The Importance of Being Earnest and Other Plays,Oscar Wilde,yes,,,,1895,#1c1817,IMG_1136,,
+225,Butcher's Crossing,John Williams,yes,,,,,#1f4a2c,IMG_1136,,
+226,The Best American Short Stories of the Century,"John Updike, Katrina Kenison",yes,,,,1999,#cfd9dc,IMG_1137,,
+227,Pulphead,John Jeremiah Sullivan,no,,,Language & literature,,#8f6b42,IMG_1137,,
+228,A Sport and a Pastime,James Salter,yes,,,,,#6b4a2e,IMG_1137,,
+229,The Death of Ivan Ilyich and Other Stories,Leo Tolstoy,yes,,,,1886,#1f1d22,IMG_1137,OL267162W,7492390
+230,The Giver,Lois Lowry,yes,,,,,#2a211d,IMG_1137,,
+231,How Fascism Works,Jason Stanley,no,,,,,#e9e1dc,IMG_1137,,
+232,"The Lion, the Witch and the Wardrobe",C. S. Lewis,yes,,,,,#c9b43a,IMG_1137,,8441504
+233,Factfulness,"Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",no,,,,,#ead9d4,IMG_1137,,10121574
+234,The End of the Affair,Graham Greene,yes,,,,,#4f5a34,IMG_1137,,4961044
+235,Brave New World,Aldous Huxley,yes,,,,,#a79db5,IMG_1137,,
+236,The Myth of Sisyphus and Other Essays,Albert Camus,no,,,Philosophy,1942,#e5e5e5,IMG_1137,,
+237,Fahrenheit 451,Ray Bradbury,yes,,,,,#b5803f,IMG_1137,,
+238,The Count of Monte Cristo,Alexandre Dumas,yes,,,Language & literature,1844,#2b2c33,IMG_1138,,15456851
+239,"The Complete Short Stories, Volume One: 1944–1953",Roald Dahl,yes,,,Language & literature,2013,#c3ccd2,IMG_1138,OL21059172W,
+240,A Short Stay in Hell,Steven L. Peck,yes,,,,,#d8341f,IMG_1138,,
+241,I Will Bear Witness 1933–1941,Victor Klemperer,no,,,,1995,#6d2226,IMG_1138,,
+242,The River of Consciousness,Oliver Sacks,no,,,,,#d9dcea,IMG_1138,,
+243,The Mind's Eye,Oliver Sacks,no,,,Psychology,,#2f9a94,IMG_1138,,
+244,Provinces of Night,William Gay,yes,,,,,#23252b,IMG_1138,,
+245,I Will Bear Witness 1942–1945,Victor Klemperer,no,,,,1995,#1f5660,IMG_1138,,
+246,Norwood,Charles Portis,yes,,,,,#e4ebe8,IMG_1138,,
+247,No Country for Old Men,Cormac McCarthy,yes,,,,2005,#6a5575,IMG_1138,,
+248,Last Orders,Graham Swift,yes,,,,,#d9b98a,IMG_1138,,
+249,Stoner,John Williams,yes,,,,,#9c9894,IMG_1138,,
+250,East of Eden,John Steinbeck,yes,,,,,#e6e1cf,IMG_1138,,14813437
+251,Lonesome Dove,Larry McMurtry,yes,,,,,#a03c28,IMG_1138,,
+252,A Collection of Essays,George Orwell,no,,,,1954,#7a4f42,IMG_1138,,
+253,Alexander Hamilton,Ron Chernow,no,,,,,#c9a95c,IMG_1138,,
+254,The Rise and Fall of the Third Reich,William L. Shirer,no,,,,1960,#1a1718,IMG_1138,,14607252
+255,The Portable Atheist,Christopher Hitchens,no,,,,,#d9d6d8,IMG_1138,,
+256,One Hundred Years of Solitude,Gabriel García Márquez,yes,,,Language & literature,1967,#a9ddd9,IMG_1139,OL274505W,45605
+257,"Rabbit, Run",John Updike,yes,,,,,#ece3d2,IMG_1139,,
+258,American Pastoral,Philip Roth,yes,,,,,#9a2a7a,IMG_1139,,
+259,Travels with Charley in Search of America,John Steinbeck,no,,,Language & literature,1962,#1d1c20,IMG_1139,,
+260,Critical Thinking,Jonathan Haber,no,,,Philosophy,,#4a4d52,IMG_1139,,
+261,Poetry Is Not a Luxury,,yes,,,,,#7cc4b4,IMG_1139,OL42404630W,
+262,Collected Essays,James Baldwin,no,,,Language & literature,1998,#1a1715,IMG_1139,,
+263,The Book of My Lives,Aleksandar Hemon,no,,,,,#6b6560,IMG_1139,,
+264,A Confession and Other Religious Writings,Leo Tolstoy,no,,,Religion,1882,#23262c,IMG_1139,,
+265,Ralph Waldo Emerson Collection,Ralph Waldo Emerson,no,,,Philosophy,1841,#3d3a2e,IMG_1139,,
+266,A Clockwork Orange,Anthony Burgess,yes,,,,,#1c1f26,IMG_1139,,
+267,Fight Club,Chuck Palahniuk,yes,,,,,#1a1718,IMG_1139,,
+268,As Consciousness Is Harnessed to Flesh,Susan Sontag,no,,,,,#1b191b,IMG_1139,,
+269,The Sound and the Fury,William Faulkner,yes,,,Language & literature,1929,#1c1b1c,IMG_1132,,15271701
+270,The Winter of Our Discontent,John Steinbeck,yes,,,Language & literature,1961,,,,111515

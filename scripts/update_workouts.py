@@ -14,18 +14,18 @@ import importlib.util
 import io
 import json
 import re
-import subprocess
 import sys
 import tempfile
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parent.parent
+sys.dont_write_bytecode = True   # keep scripts/ free of __pycache__
+from site_publish import REPO, publish
+
 OUTPUT = REPO / "_data" / "workouts.json"
 LOG_DIR = (Path.home() / "Library/Mobile Documents"
            / "iCloud~dk~simonbs~RunestoneEditor/Documents")
-BRANCH = "master"
 
 WINDOW_DAYS = 28       # "current best" = best of this many days
 MAX_1RM_REPS = 10      # 1RM estimates get unreliable above this
@@ -254,44 +254,6 @@ def summarize(old, new):
             print(f"New best: {lift['name']} {best} lb (was {old_best.get(lift['name'], 0)})")
 
 
-# --- Publishing ------------------------------------------------------------
-
-def git(*args):
-    r = subprocess.run(["git", "-C", str(REPO), *args], capture_output=True, text=True)
-    if r.returncode:
-        sys.exit(f"git {args[0]} failed:\n{r.stderr.strip() or r.stdout.strip()}")
-    return r.stdout.strip()
-
-
-def publish(last):
-    path = str(OUTPUT.relative_to(REPO))
-    if not git("status", "--porcelain", "--", path):
-        print("\nNo changes to publish.")
-        return
-    branch = git("rev-parse", "--abbrev-ref", "HEAD")
-    if branch != BRANCH:
-        sys.exit(f"\nNot published: on branch '{branch}', expected '{BRANCH}'.")
-    git("fetch", "origin", BRANCH)
-    behind, ahead = git("rev-list", "--left-right", "--count",
-                        f"origin/{BRANCH}...HEAD").split()
-    if behind != "0":
-        sys.exit("\nNot published: GitHub has newer commits. Pull first, then rerun.")
-    if ahead != "0":
-        sys.exit(f"\nNot published: {ahead} other unpushed commit(s) would go out too. "
-                 "Push those first, then rerun.")
-    try:
-        answer = input("\nPublish to the live site? [y/N] ")
-    except EOFError:
-        answer = ""
-    if answer.strip().lower() not in ("y", "yes"):
-        print("Not published. The data file is updated locally.")
-        return
-    git("add", "--", path)
-    git("commit", "-m", f"Update workout data through {last}", "--", path)
-    git("push", "origin", BRANCH)
-    print("Pushed. GitHub Pages usually updates within a few minutes.")
-
-
 def main():
     ap = argparse.ArgumentParser(description="Update the workouts page.")
     ap.add_argument("--no-push", action="store_true", help="only write the data file")
@@ -324,7 +286,7 @@ def main():
     summarize(old, new)
     print(f"Wrote {OUTPUT.relative_to(REPO)}")
     if not args.no_push:
-        publish(new["last"])
+        publish([OUTPUT], f"Update workout data through {new['last']}")
 
 
 if __name__ == "__main__":
