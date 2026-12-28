@@ -1,0 +1,74 @@
+---
+title: "Workouts"
+excerpt: "How my main lifts, training volume and consistency have changed over time."
+permalink: /workouts/
+layout: single
+classes: wide
+author_profile: true
+---
+<style>
+.wk {
+  --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --up: #006c10;
+  --push: #257de0; --pull: #f47230; --legs: #00b894; --other: #9c9c9c;
+  color: var(--ink);
+}
+.wk h2 { margin: 2.5rem 0 .25rem; padding: 0; border: 0; font-size: 1.25rem; }
+.wk h3 { margin: 0; font-size: .95rem; }
+.wk p.wk-sub { margin: 0 0 1rem; font-size: .8rem; color: var(--ink-2); }
+.wk-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 768px) { .wk-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.wk-tile { padding: 12px 14px; border: 1px solid var(--grid); border-radius: 6px; }
+.wk-tile div { line-height: 1.35; }
+.wk-label, .wk-delta { font-size: .75rem; color: var(--ink-2); }
+.wk-value { font-size: 1.5rem; font-weight: 600; }
+.wk-value small { font-size: .8rem; font-weight: 400; color: var(--ink-2); }
+.wk-delta.is-up { color: var(--up); }
+.wk-lifts { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 28px 24px; }
+.wk-lifts > div { min-width: 0; }
+.wk-lifts p { margin: 0; font-size: .75rem; color: var(--ink-2); }
+.wk-chart { position: relative; }
+.wk-chart svg { display: block; width: 100%; overflow: visible; touch-action: pan-y; }
+.wk-chart svg:focus { outline: none; }
+.wk-chart svg:focus-visible { outline: 2px solid var(--push); outline-offset: 4px; }
+.wk-chart text { font-size: 11px; fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.wk-tip {
+  position: absolute; top: 0; left: 0; z-index: 5; pointer-events: none;
+  padding: 6px 9px; background: var(--surface); border: 1px solid var(--axis);
+  border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  font-size: .75rem; line-height: 1.45; white-space: nowrap; color: var(--ink-2);
+}
+.wk-tip[hidden] { display: none; }
+.wk-tip strong { color: var(--ink); }
+.wk-key { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
+.wk-tip .wk-key { height: 3px; vertical-align: middle; }
+.wk-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 8px; font-size: .75rem; color: var(--ink-2); }
+.wk details { margin-top: 12px; font-size: .8rem; }
+.wk summary { cursor: pointer; color: var(--ink-2); }
+.wk-scroll { max-height: 320px; margin-top: 8px; overflow: auto; }
+.wk .wk-scroll table { display: table; width: 100%; margin: 0; font-size: .75rem; font-variant-numeric: tabular-nums; }
+</style>
+
+<div class="wk" id="workouts">
+  <noscript><p>The charts on this page need JavaScript.</p></noscript>
+  <p class="wk-sub" id="wk-range"></p>
+  <div class="wk-tiles" id="wk-tiles"></div>
+
+  <h2>Strength</h2>
+  <p class="wk-sub" id="wk-strength-note"></p>
+  <div class="wk-lifts" id="wk-lifts"></div>
+  <div id="wk-lifts-table"></div>
+
+  <h2>Weekly volume</h2>
+  <p class="wk-sub">Completed sets per week, all exercises.</p>
+  <div class="wk-legend" id="wk-legend"></div>
+  <div class="wk-chart" id="wk-volume"></div>
+  <div id="wk-volume-table"></div>
+
+  <h2>Consistency</h2>
+  <p class="wk-sub">Each square is a day. Filled squares are days I trained.</p>
+  <div class="wk-chart" id="wk-calendar"></div>
+</div>
+
+<script type="application/json" id="wk-data">{{ site.data.workouts | jsonify }}</script>
+<script src="{{ '/assets/js/workouts.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
