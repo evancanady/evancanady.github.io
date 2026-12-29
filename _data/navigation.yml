@@ -1,20 +1,21 @@
-# main links
+# The site's sections: each one is a link in the top menu and a card on the homepage.
+# To add a section, make its page in _pages/ and add it here.
+#   description: one line for the card
+#   preview: optional, shows _includes/home/<preview>.html on the card
 main:
-  # - title: "About"
-  #   url: https://mmistakes.github.io/minimal-mistakes/about/
-   - title: "Workouts"
-     url: /workouts/
-   - title: "Library"
-     url: /library/
-   - title: "Photos"
-     url: /photos/
-   - title: "Posts By Year"
-     url: /year-archive/
-   - title: "Posts by Tag"
-     url: /tags/
-   - title: "Posts by Category"
-     url: /categories/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: "Workouts"
+    url: /workouts/
+    description: "What I've been lifting."
+    preview: workouts
+  - title: "Library"
+    url: /library/
+    description: "The books on my shelves."
+    preview: library
+  - title: "Photos"
+    url: /photos/
+    description: "Pictures I've taken."
+    preview: photos
+  - title: "Drinks"
+    url: /drinks/
+    description: "What I make at home."
+    preview: drinks

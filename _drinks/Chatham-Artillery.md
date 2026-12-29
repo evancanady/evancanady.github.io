@@ -1,9 +1,7 @@
 ---
 title: "Chatham Artillery Punch"
 excerpt: "There will be casualties."
-categories:
-tags:
-    - Cocktails
+spirits: [Whiskey, Brandy, Rum]
 ---
 
 * Oleo Saccharum from 8 lemons (see recipe below)
@@ -15,4 +13,4 @@ tags:
 
 Fill a large punch bowl with ice; add the whiskey, cognac, rum, lemon juice, and oleo saccharum; add bubbly and stir together.
 
-*[Oleo Saccharum](https://evancanady.com/Oleo-Saccharum/) recipe*
+*[Oleo Saccharum](/drinks/#oleo-saccharum) recipe*

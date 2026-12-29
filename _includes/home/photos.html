@@ -1,0 +1,2 @@
+<div class="home-photos">{% for p in site.data.photos limit: 3 %}<img src="{{ '/assets/photos/' | append: p.id | append: '-s.jpg' | relative_url }}" alt="" style="background:{{ p.color }}">{% endfor %}</div>
+<p class="home-fact">{{ site.data.photos.size }} photos</p>

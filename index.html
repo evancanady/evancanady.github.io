@@ -1,4 +1,52 @@
 ---
-layout: home
+layout: single
+classes: wide
 author_profile: true
 ---
+<style>
+.home { --ink: #191919; --ink-2: #666666; --line: #dcdcdc; --accent: #257de0; color: var(--ink); }
+.home-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+@media (min-width: 640px) { .home-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.home-card { position: relative; display: flex; flex-direction: column; box-sizing: border-box; min-width: 0; padding: 18px; border: 1px solid var(--line); border-radius: 8px; transition: border-color .15s, box-shadow .15s; }
+.home-card:hover { border-color: #9c9c9c; box-shadow: 0 3px 14px rgba(0,0,0,.1); }
+.home-card:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.home-card h2 { margin: 0; padding: 0; border: 0; font-size: 1.15rem; }
+.home-card h2 a { color: inherit; text-decoration: none; outline: none; }
+.home-card h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; } /* the whole card is the link */
+.home-card p { margin: 2px 0 0; font-size: .8rem; color: var(--ink-2); }
+.home-view { display: flex; flex: 1; flex-direction: column; justify-content: space-between; margin-top: 14px; }
+.home-view p.home-fact { margin-top: 10px; font-size: .75rem; }
+.home-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.home-photos img { display: block; width: 100%; height: 130px; object-fit: cover; border-radius: 3px; }
+.home-shelf { display: flex; flex-wrap: wrap; align-content: space-between; height: 130px; }
+.home-shelf i { flex: none; width: calc(100% / 90); height: 40px; }
+.home-weeks { display: flex; align-items: flex-end; gap: 2px; height: 130px; border-bottom: 1px solid #c2c2c2; }
+.home-weeks i { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; }
+.home ul.home-menu { height: 130px; margin: 0; padding: 0; list-style: none; font-size: .9rem; line-height: 26px; }
+.home-menu li { margin: 0; font-size: inherit; line-height: inherit; }
+.home h2.home-writing { margin: 2.25rem 0 .4rem; padding: 0; border: 0; font-size: 1rem; }
+.home ul.home-posts { margin: 0; padding: 0; list-style: none; font-size: .85rem; }
+.home-posts li { margin: 0 0 .3rem; font-size: inherit; }
+.home-posts span { color: var(--ink-2); }
+@media (prefers-reduced-motion: reduce) { .home-card { transition: none; } }
+</style>
+
+<div class="home">
+  <h1 class="visually-hidden">{{ site.title }}</h1>
+  <div class="home-cards">
+    {% for s in site.data.navigation.main %}
+    <section class="home-card">
+      <h2><a href="{{ s.url | relative_url }}">{{ s.title }}</a></h2>
+      {% if s.description %}<p>{{ s.description }}</p>{% endif %}
+      {% if s.preview %}<div class="home-view">{% include home/{{ s.preview }}.html %}</div>{% endif %}
+    </section>
+    {% endfor %}
+  </div>
+  {% if site.posts.size > 0 %}
+  <h2 class="home-writing">Writing</h2>
+  <ul class="home-posts">
+    {% for post in site.posts limit: 3 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span>{{ post.date | date: "%Y" }}</span></li>
+    {% endfor %}<li><a href="{{ '/writing/' | relative_url }}">All posts</a></li>
+  </ul>
+  {% endif %}
+</div>

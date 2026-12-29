@@ -1,0 +1,3 @@
+{%- assign all = site.drinks | where_exp: "d", "d.kind != 'ingredient'" | sort: "title" -%}
+<ul class="home-menu">{% for d in all limit: 5 %}<li>{{ d.title }}</li>{% endfor %}</ul>
+<p class="home-fact">{{ all.size }} recipes</p>

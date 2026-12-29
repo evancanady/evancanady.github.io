@@ -1,0 +1,2 @@
+<div class="home-shelf" aria-hidden="true">{% for b in site.data.library %}<i style="background:{{ b.color | default: '#8a8a8a' }}"></i>{% endfor %}</div>
+<p class="home-fact">{{ site.data.library.size }} books, by the color of their spines</p>

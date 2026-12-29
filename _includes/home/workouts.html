@@ -1,0 +1,15 @@
+{%- comment -%} Sets per week. The latest week is left out until it is over. {%- endcomment -%}
+{%- assign w = site.data.workouts -%}
+{%- assign weeks = w.weeks -%}
+{%- assign last_start = weeks.last.week | date: "%s" | plus: 0 -%}
+{%- assign age = site.time | date: "%s" | minus: last_start -%}
+{%- if age < 604800 -%}{%- assign full = weeks.size | minus: 1 -%}{%- else -%}{%- assign full = weeks.size -%}{%- endif -%}
+{%- assign skip = full | minus: 26 | at_least: 0 -%}
+{%- assign top = 1 -%}
+{%- for k in weeks limit: full offset: skip -%}
+  {%- assign n = k.sets.push | plus: k.sets.pull | plus: k.sets.legs | plus: k.sets.other -%}
+  {%- assign top = top | at_least: n -%}
+{%- endfor -%}
+{%- assign shown = full | minus: skip -%}
+<div class="home-weeks" aria-hidden="true">{% for k in weeks limit: shown offset: skip %}{% assign n = k.sets.push | plus: k.sets.pull | plus: k.sets.legs | plus: k.sets.other %}<i style="height:{{ n | times: 100.0 | divided_by: top | round: 1 }}%"></i>{% endfor %}</div>
+<p class="home-fact">Sets per week. {{ w.sessions }} sessions since {{ w.first | date: "%B %Y" }}, about {{ w.per_week }} a week</p>
