@@ -43,6 +43,8 @@ author_profile: true
 .wk-tip strong { color: var(--ink); }
 .wk-key { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
 .wk-tip .wk-key { height: 3px; vertical-align: middle; }
+.wk-key.is-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--push); opacity: .5; }
+.wk-key.is-line { width: 16px; height: 2px; vertical-align: middle; background: var(--push); }
 .wk-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 8px; font-size: .75rem; color: var(--ink-2); }
 .wk details { margin-top: 12px; font-size: .8rem; }
 .wk summary { cursor: pointer; color: var(--ink-2); }
@@ -57,6 +59,10 @@ author_profile: true
 
   <h2>Strength</h2>
   <p class="wk-sub" id="wk-strength-note"></p>
+  <div class="wk-legend">
+    <span><span class="wk-key is-dot"></span>Each session’s best set</span>
+    <span><span class="wk-key is-line"></span><span id="wk-best-label"></span></span>
+  </div>
   <div class="wk-lifts" id="wk-lifts"></div>
   <div id="wk-lifts-table"></div>
 

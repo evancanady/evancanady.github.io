@@ -143,17 +143,25 @@
 
   // --- Strength ---
 
-  // Best over the trailing window at each session. Splits where a lift was
-  // not trained for longer than the window, so breaks stay visible.
-  function rollingBest(points) {
-    var runs = [], run = null, span = data.window_days * DAY;
-    points.forEach(function (p, i) {
-      if (!run || p.t - points[i - 1].t >= span) runs.push(run = []);
-      var best = points.reduce(function (m, q) {
-        return q.t <= p.t && q.t > p.t - span ? Math.max(m, q.value) : m;
-      }, 0);
-      run.push({ t: p.t, value: best });
-    });
+  // Best session in the trailing window at time t, or null if there was none
+  function bestAt(points, t) {
+    return points.reduce(function (m, q) {
+      return q.t <= t && q.t > t - data.window_days * DAY ? Math.max(m, q.value) : m;
+    }, null);
+  }
+
+  // The best can only change on a day with a session, or the day one leaves the
+  // window. Returns runs of steps; breaks in training longer than the window split them.
+  function bestSteps(points, to) {
+    var runs = [], run = null, days = {};
+    points.forEach(function (p) { days[p.t] = days[p.t + data.window_days * DAY] = true; });
+    Object.keys(days).map(Number).filter(function (t) { return t <= to; })
+      .sort(function (a, b) { return a - b; }).forEach(function (t) {
+        var best = bestAt(points, t);
+        if (best !== null && !run) runs.push(run = { steps: [], end: to });
+        if (best !== null) run.steps.push({ t: t, value: best });
+        else if (run) { run.end = t; run = null; }
+      });
     return runs;
   }
 
@@ -180,9 +188,11 @@
     points.forEach(function (p) {
       svg(c.root, "circle", { cx: x(p.t), cy: y(p.value), r: 2.5, fill: "var(--push)", opacity: 0.4 });
     });
-    rollingBest(points).forEach(function (run) {
+    bestSteps(points, to).forEach(function (run) {
       svg(c.root, "path", {
-        d: run.map(function (p, i) { return (i ? "L" : "M") + x(p.t) + " " + y(p.value); }).join(""),
+        d: run.steps.map(function (p, i) {
+          return i ? "H" + x(p.t) + "V" + y(p.value) : "M" + x(p.t) + " " + y(p.value);
+        }).join("") + "H" + x(run.end),
         fill: "none", stroke: "var(--push)", "stroke-width": 2,
         "stroke-linejoin": "round", "stroke-linecap": "round"
       });
@@ -195,7 +205,10 @@
       var lines = lift.metric === "added"
         ? [{ text: setLabel(lift, p.src), strong: true }]
         : [{ text: p.value + " lb", strong: true, after: "est. max" }, { text: setLabel(lift, p.src) }];
-      return { x: x(p.t), y: y(p.value), lines: lines.concat({ text: label(p.t, true) }) };
+      return { x: x(p.t), y: y(p.value), lines: lines.concat(
+        { text: label(p.t, true) },
+        { text: "Best of last " + data.window_days + " days: " + bestAt(points, p.t) + " lb", key: "var(--push)" }
+      ) };
     }), {
       mark: function (item) {
         [cross, dot].forEach(function (n) { n.setAttribute("visibility", item ? "visible" : "hidden"); });
@@ -339,10 +352,11 @@
         (diff ? " lb" : "") + " since start", diff > 0);
   });
   byId("wk-strength-note").textContent =
-    "Dots are the best estimated one-rep max from each session: weight × (1 + reps ÷ 30), using sets of 10 or fewer. " +
-    "Lines, and the figures above, are the best of the previous " + data.window_days +
-    " days; “since start” compares with the first " + data.window_days + " days. " +
-    "Pull-ups show the most weight added in a session. Each chart has its own scale.";
+    "Estimated max is weight × (1 + reps ÷ 30), using sets of 10 or fewer; pull-ups show added weight instead. " +
+    "The line steps up when I beat my recent best and down when that best turns " + data.window_days +
+    " days old, so most dots sit below it. The figures above use the same best; “since start” compares it with my first " +
+    data.window_days + " days. Each chart has its own scale.";
+  byId("wk-best-label").textContent = "Best of last " + data.window_days + " days";
 
   var charts = data.lifts.map(function (l) {
     var wrap = el(byId("wk-lifts"), "div");
