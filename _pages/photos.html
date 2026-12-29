@@ -1,0 +1,39 @@
+---
+title: "Photos"
+permalink: /photos/
+layout: single
+classes: wide
+author_profile: false
+---
+<style>
+/* The theme keeps a sidebar's width free even without one */
+#main .page { float: none; width: 100%; padding-left: 0; padding-right: 0; }
+.ph { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+.ph a { flex: 1 1 340px; display: block; overflow: hidden; border-radius: 3px; cursor: zoom-in; }
+.ph.is-set { display: block; }
+.ph.is-set a { position: absolute; }
+.ph a:focus-visible { outline: 3px solid #257de0; outline-offset: 2px; }
+.ph img { display: block; width: 100%; height: 100%; margin: 0; border-radius: 0; object-fit: cover; transition: transform .5s ease; }
+.ph a:hover img { transform: scale(1.02); }
+.ph-view { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #0b0b0b; color: #fff; overflow: hidden; }
+.ph-view::backdrop { background: #0b0b0b; }
+.ph-stage { width: 100%; height: 100%; overflow: hidden; display: flex; }
+.ph-stage:focus { outline: none; }
+.ph-stage.is-zoomed { overflow: auto; }
+.ph-stage img { display: block; flex: none; margin: auto; max-width: none; border-radius: 0; cursor: zoom-in; background-size: 100% 100%; transition: none; }
+.ph-stage.is-zoomed img { cursor: zoom-out; }
+.ph-view button { position: absolute; z-index: 2; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgba(0,0,0,.5); color: #fff; font: 24px/44px system-ui, sans-serif; cursor: pointer; }
+.ph-view button:hover { background: rgba(70,70,70,.85); }
+.ph-view button:focus-visible { outline: 2px solid #fff; }
+.ph-close { top: 12px; right: 20px; }
+.ph-prev { left: 12px; top: calc(50% - 22px); }
+.ph-next { right: 20px; top: calc(50% - 22px); }
+.ph-view button[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .ph img { transition: none; } .ph a:hover img { transform: none; } }
+</style>
+
+<div class="ph" id="photos">
+{% for p in site.data.photos %}<a href="/assets/photos/{{ p.id }}.jpg?full" data-w="{{ p.w }}" data-h="{{ p.h }}" style="background:{{ p.color }};aspect-ratio:{{ p.w }}/{{ p.h }}"><img src="/assets/photos/{{ p.id }}-s.jpg" data-m="/assets/photos/{{ p.id }}-m.jpg" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async" alt="Photo {{ forloop.index }} of {{ forloop.length }}"></a>
+{% endfor %}</div>
+
+<script src="{{ '/assets/js/photos.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
