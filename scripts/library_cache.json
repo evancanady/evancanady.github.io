@@ -1532,6 +1532,24 @@
    "QA-0009.80000000.H63 1999"
   ]
  },
+ "Hard Rain Falling|Don Carpenter|": {
+  "status": "confident",
+  "key": "OL4655074W",
+  "title": "Hard rain falling",
+  "authors": [
+   "Don Carpenter"
+  ],
+  "year": 1966,
+  "pages": 308,
+  "cover": 13121783,
+  "lcc": [
+   "PS-3553.00000000.A76 H3",
+   "PS-3553.00000000.A76 H37 2009",
+   "PS-3553.00000000.A76 Har",
+   "PS-3553.00000000.A76H37 2009",
+   "PZ-0004.00000000.C2885 Har"
+  ]
+ },
  "Heart of Darkness and The Secret Sharer|Joseph Conrad|": {
   "status": "confident",
   "key": "OL37533424W",
