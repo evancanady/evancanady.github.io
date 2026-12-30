@@ -1,7 +1,7 @@
 {
  "first": "2026-05-04",
- "last": "2026-12-28",
- "sessions": 123,
+ "last": "2026-12-30",
+ "sessions": 124,
  "per_week": 3.6,
  "window_days": 28,
  "days": [
@@ -496,6 +496,10 @@
   {
    "date": "2026-12-28",
    "sets": 21
+  },
+  {
+   "date": "2026-12-30",
+   "sets": 14
   }
  ],
  "lifts": [
@@ -837,7 +841,7 @@
    "name": "Deadlift",
    "metric": "e1rm",
    "start": 443,
-   "current": 470,
+   "current": 476,
    "points": [
     {
      "date": "2026-05-09",
@@ -999,6 +1003,12 @@
      "date": "2026-12-24",
      "value": 470,
      "weight": 415,
+     "reps": 4
+    },
+    {
+     "date": "2026-12-30",
+     "value": 476,
+     "weight": 420,
      "reps": 4
     }
    ]
@@ -2209,15 +2219,15 @@
    "week": "2026-12-28",
    "sets": {
     "push": 12,
-    "pull": 6,
-    "legs": 0,
-    "other": 3
+    "pull": 9,
+    "legs": 8,
+    "other": 6
    },
    "lb": {
     "push": 9900,
-    "pull": 8100,
-    "legs": 0,
-    "other": 2850
+    "pull": 8640,
+    "legs": 13620,
+    "other": 5700
    }
   }
  ]
