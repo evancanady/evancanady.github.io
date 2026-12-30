@@ -18,7 +18,7 @@ minimal_mistakes_skin    : "default" # "default", "air", "aqua", "contrast", "da
 locale                   : "en-US"
 title                    : "Evan Canady"
 title_separator          : "-"
-subtitle                 : "my online notebook"
+subtitle                 : "random interests"
 name                     : "Evan Canady"
 description              : "The personal site of Evan Canady."
 url                      : "https://evancanady.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
