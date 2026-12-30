@@ -781,6 +781,18 @@
    "PS-3572.00000000.O5 Br3"
   ]
  },
+ "Brut|Sam Tallent|": {
+  "status": "confident",
+  "key": "OL46110344W",
+  "title": "Brut: A Novel",
+  "authors": [
+   "Sam Tallent"
+  ],
+  "year": 2026,
+  "pages": null,
+  "cover": null,
+  "lcc": []
+ },
  "Butcher's Crossing|John Williams|": {
   "status": "confident",
   "key": "OL3511457W",
