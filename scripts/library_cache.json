@@ -541,6 +541,23 @@
   "cover": 15381828,
   "lcc": []
  },
+ "Annihilation|Jeff VanderMeer|": {
+  "status": "confident",
+  "key": "OL17268007W",
+  "title": "Annihilation",
+  "authors": [
+   "Jeff VanderMeer"
+  ],
+  "year": 2014,
+  "pages": 208,
+  "cover": 15142260,
+  "lcc": [
+   "PS-3572.00000000.A4284",
+   "PS-3572.00000000.A4284 A55 2014ab",
+   "PS-3572.00000000.A4284 A565 2015",
+   "PS-3572.00000000.A4284 A84 2014"
+  ]
+ },
  "As Consciousness Is Harnessed to Flesh|Susan Sontag|": {
   "status": "confident",
   "key": "OL16215468W",
@@ -1054,6 +1071,21 @@
    "JK-0216.00000000 T7 1969",
    "JK-0216.00000000 T713 2000b",
    "JK-0216.00000000.G72 1990 vol. 44"
+  ]
+ },
+ "Devotions|Mary Oliver|": {
+  "status": "confident",
+  "key": "OL19720501W",
+  "title": "Devotions",
+  "authors": [
+   "Mary Oliver"
+  ],
+  "year": 2017,
+  "pages": 455,
+  "cover": 14801295,
+  "lcc": [
+   "PS-3565.00000000.L5 A6 2017",
+   "PS-3565.00000000.L5A6 2017"
   ]
  },
  "Dubliners|James Joyce|": {
@@ -2306,6 +2338,25 @@
    "U--0162.00000000.G23 2018"
   ]
  },
+ "On Tyranny|Timothy Snyder|": {
+  "status": "confident",
+  "key": "OL17710110W",
+  "title": "On Tyranny",
+  "authors": [
+   "Timothy Snyder"
+  ],
+  "year": 2017,
+  "pages": 128,
+  "cover": 10186935,
+  "lcc": [
+   "JC-0381.00000000",
+   "JC-0381.00000000.S6 2021",
+   "JC-0495.00000000.S55 2017",
+   "JC-0495.00000000.S55127 2019",
+   "JC-0495.00000000.S552 2021",
+   "PN-6727.00000000.S557 O5 2021"
+  ]
+ },
  "On the Origin of Species|Charles Darwin|": {
   "status": "confident",
   "key": "OL515051W",
@@ -2774,6 +2825,23 @@
    "SH-0456.00000000.G577 1990"
   ]
  },
+ "Shop Class as Soulcraft|Matthew B. Crawford|": {
+  "status": "confident",
+  "key": "OL13759269W",
+  "title": "Shop class as soulcraft",
+  "authors": [
+   "Matthew B. Crawford",
+   "Matthew B Crawford"
+  ],
+  "year": 2009,
+  "pages": 246,
+  "cover": 6409055,
+  "lcc": [
+   "HD-4824.00000000.C72 2009",
+   "HD-4824.00000000.C72 2009b",
+   "HD-4824.00000000.C72 2010"
+  ]
+ },
  "Slack|Tom DeMarco|": {
   "status": "confident",
   "key": "OL8526427W",
@@ -2990,6 +3058,23 @@
   "cover": null,
   "lcc": []
  },
+ "Team of Rivals|Doris Kearns Goodwin|": {
+  "status": "confident",
+  "key": "OL1856010W",
+  "title": "Team of Rivals",
+  "authors": [
+   "Doris Kearns Goodwin"
+  ],
+  "year": 2003,
+  "pages": 916,
+  "cover": 14861256,
+  "lcc": [
+   "E--0457.45000000",
+   "E--0457.45000000.G66 2005",
+   "E--0457.45000000.G66 2006x",
+   "E--0457.45000000.G66 2013"
+  ]
+ },
  "The 48 Laws of Power|Robert Greene|": {
   "status": "confident",
   "key": "OL1968368W",
@@ -3089,6 +3174,22 @@
    "BF-0575.00000000.H27B86 2012",
    "BF-0637.00000000.S4",
    "BF-0637.00000000.S4 .B87 2013"
+  ]
+ },
+ "The Art of Doing Science and Engineering|Richard W. Hamming|": {
+  "status": "confident",
+  "key": "OL1185120W",
+  "title": "The art of doing science and engineering",
+  "authors": [
+   "Richard Hamming",
+   "Bret Victor"
+  ],
+  "year": 1996,
+  "pages": 376,
+  "cover": 10096610,
+  "lcc": [
+   "Q--0175.00000000.H263 1997eb",
+   "Q--0181.00000000.H3 2020"
   ]
  },
  "The Art of Strategy|Avinash K. Dixit, Barry J. Nalebuff|": {
@@ -3406,6 +3507,21 @@
    "QA-0273.00000000.M63 2009"
   ]
  },
+ "The Eastern Front|Nick Lloyd|OL37572391W": {
+  "status": "pinned",
+  "key": "OL37572391W",
+  "title": "Eastern Front",
+  "authors": [
+   "Nick Lloyd"
+  ],
+  "year": 2024,
+  "pages": 672,
+  "cover": 14612396,
+  "lcc": [
+   "D--0550.00000000.L5 2024",
+   "D--0550.00000000.L5 2025"
+  ]
+ },
  "The Elements of Style|William Strunk, E. B. White|": {
   "status": "confident",
   "key": "OL38285W",
@@ -3572,6 +3688,23 @@
    "QA-0466.00000000",
    "QA-0466.00000000.L58 2002",
    "QA-0466.00000000.L5812 2004b"
+  ]
+ },
+ "The Great Depression: A Diary|Benjamin Roth|": {
+  "status": "confident",
+  "key": "OL20670062W",
+  "title": "The Great Depression",
+  "authors": [
+   "Benjamin Roth",
+   "James Ledbetter",
+   "Daniel B. Roth"
+  ],
+  "year": 2009,
+  "pages": 288,
+  "cover": 9338546,
+  "lcc": [
+   "HB-3717.00000000",
+   "HB-3717.00000000 1929 .R656 2010"
   ]
  },
  "The Great Gatsby|F. Scott Fitzgerald|": {
@@ -3945,6 +4078,31 @@
    "UG-1282.00000000.A8"
   ]
  },
+ "The Master and Margarita|Mikhail Bulgakov|OL676009W": {
+  "status": "pinned",
+  "key": "OL676009W",
+  "title": "Мастер и Маргарита",
+  "authors": [
+   "Михаил Булгаков"
+  ],
+  "year": 1966,
+  "pages": 439,
+  "cover": 14428415,
+  "lcc": [
+   "PG-3476.00000000.B76 M3 1991",
+   "PG-3476.00000000.B76 M3 1992",
+   "PG-3476.00000000.B76 M3 2000",
+   "PG-3476.00000000.B76 M3 2005",
+   "PG-3476.00000000.B78",
+   "PG-3476.00000000.B78 1982 vol. 8",
+   "PG-3476.00000000.B78 M3 1967",
+   "PG-3476.00000000.B78 M3 1967a",
+   "PG-3476.00000000.B78 M3 1967b",
+   "PG-3476.00000000.B78 M3 1969",
+   "PG-3476.00000000.B78 M3 1970z",
+   "PG-3476.00000000.B78 M3 1974"
+  ]
+ },
  "The Mind's Eye|Oliver Sacks|": {
   "status": "confident",
   "key": "OL15424083W",
@@ -4020,6 +4178,22 @@
    "PQ-2605.00000000.A3734 M913 1955",
    "PQ-2605.00000000.A3734 M913 1991",
    "PQ-2605.00000000.A3734 M93"
+  ]
+ },
+ "The Nasty Bits|Anthony Bourdain|": {
+  "status": "confident",
+  "key": "OL3348007W",
+  "title": "The Nasty Bits",
+  "authors": [
+   "Anthony Bourdain"
+  ],
+  "year": 2006,
+  "pages": 302,
+  "cover": 844138,
+  "lcc": [
+   "TX-0649.00000000",
+   "TX-0652.00000000",
+   "TX-0652.00000000.B67 2006"
   ]
  },
  "The Odyssey|Homer|OL26446888W": {
@@ -4296,6 +4470,21 @@
    "BD-0511.00000000",
    "Q--0325.00000000.P68 1985",
    "Q--0325.00000000.P68 1985b"
+  ]
+ },
+ "The Revenant|Michael Punke|OL5850182W": {
+  "status": "pinned",
+  "key": "OL5850182W",
+  "title": "The Revenant",
+  "authors": [
+   "Michael Punke"
+  ],
+  "year": 2002,
+  "pages": 272,
+  "cover": 1478719,
+  "lcc": [
+   "PS-3616.00000000.U55 R48 2002",
+   "PS-3616.00000000.U55R48 2002"
   ]
  },
  "The Rise and Fall of the Great Powers|Paul Kennedy|": {
@@ -4832,6 +5021,20 @@
    "BF-0441.00000000.K3420 2011",
    "BF-0448.00000000",
    "GI-0056.00000000"
+  ]
+ },
+ "This Is Water|David Foster Wallace|": {
+  "status": "confident",
+  "key": "OL2943591W",
+  "title": "This is water",
+  "authors": [
+   "David Foster Wallace"
+  ],
+  "year": 2009,
+  "pages": 137,
+  "cover": 12183605,
+  "lcc": [
+   "LC-1011.00000000.W25 2009"
   ]
  },
  "Tinker Tailor Soldier Spy|John le Carré|": {
