@@ -129,8 +129,8 @@
    "PS-3570.00000000.O54C66 1987"
   ]
  },
- "A Confession and Other Religious Writings|Leo Tolstoy|": {
-  "status": "doubtful",
+ "A Confession and Other Religious Writings|Leo Tolstoy|OL457378W": {
+  "status": "pinned",
   "key": "OL457378W",
   "title": "A confession and other religious writings",
   "authors": [
@@ -888,8 +888,8 @@
    "PR-6063.00000000.I785C58 2012"
   ]
  },
- "Collected Essays|James Baldwin|": {
-  "status": "doubtful",
+ "Collected Essays|James Baldwin|OL228709W": {
+  "status": "pinned",
   "key": "OL228709W",
   "title": "Nobody Knows My Name",
   "authors": [
@@ -897,7 +897,7 @@
   ],
   "year": 1961,
   "pages": 208,
-  "cover": 929368,
+  "cover": 15368613,
   "lcc": [
    "E--0185.61000000",
    "E--0185.61000000.B197",
@@ -1708,8 +1708,8 @@
    "BF-0311.00000000.H64 2007"
   ]
  },
- "I Will Bear Witness 1933–1941|Victor Klemperer|": {
-  "status": "doubtful",
+ "I Will Bear Witness 1933–1941|Victor Klemperer|OL801444W": {
+  "status": "pinned",
   "key": "OL801444W",
   "title": "Ich will Zeugnis ablegen bis zum letzten",
   "authors": [
@@ -1717,7 +1717,7 @@
   ],
   "year": 1995,
   "pages": 550,
-  "cover": 13808004,
+  "cover": 6723849,
   "lcc": [
    "DD-0247.00000000.H5",
    "DS-0135.00000000",
@@ -1733,8 +1733,8 @@
    "PC-2064.00000000.K5 A3 1998bx"
   ]
  },
- "I Will Bear Witness 1942–1945|Victor Klemperer|": {
-  "status": "doubtful",
+ "I Will Bear Witness 1942–1945|Victor Klemperer|OL801444W": {
+  "status": "pinned",
   "key": "OL801444W",
   "title": "Ich will Zeugnis ablegen bis zum letzten",
   "authors": [
@@ -1742,7 +1742,7 @@
   ],
   "year": 1995,
   "pages": 550,
-  "cover": 227664,
+  "cover": 6723849,
   "lcc": [
    "DD-0247.00000000.H5",
    "DS-0135.00000000",
@@ -4080,8 +4080,8 @@
    "HQ-0755.80000000.B694 2019"
   ]
  },
- "The Order of Time|Carlo Rovelli|": {
-  "status": "doubtful",
+ "The Order of Time|Carlo Rovelli|OL17870579W": {
+  "status": "pinned",
   "key": "OL17870579W",
   "title": "L'ordine del tempo",
   "authors": [
@@ -5078,8 +5078,8 @@
    "PS-3568.00000000.O243"
   ]
  },
- "When We Cease to Understand the World|Benjamín Labatut|": {
-  "status": "doubtful",
+ "When We Cease to Understand the World|Benjamín Labatut|OL28769111W": {
+  "status": "pinned",
   "key": "OL28769111W",
   "title": "Quando deixamos de entender o mundo",
   "authors": [

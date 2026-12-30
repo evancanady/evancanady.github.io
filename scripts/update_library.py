@@ -8,9 +8,10 @@ Edit the CSV to change anything. Columns:
     fiction   yes or no
     read      yes, no, or blank for "not marked"
     note      shown publicly with the book
-    subject, year, cover_id    filled in only to override Open Library
+    subject, year, pages, cover_id    filled in only to override Open Library
     cover_id  0 shows a plain title card instead of a cover
     ol_key    e.g. OL468431W, to pin the right book when the match is wrong
+              or flagged for checking; pinned books are not flagged again
 
 Each book is looked up once and remembered in scripts/library_cache.json.
 """
@@ -195,6 +196,8 @@ def read_books():
             problems.append(f"{name}: fiction should be yes or no, not '{b['fiction']}'")
         if b["year"] and not re.fullmatch(r"-?\d{1,4}", b["year"]):
             problems.append(f"{name}: year '{b['year']}' is not a number")
+        if b.get("pages") and not re.fullmatch(r"[1-9]\d{0,4}", b["pages"]):
+            problems.append(f"{name}: pages '{b['pages']}' is not a number")
         if b["color"] and not re.fullmatch(r"#[0-9a-fA-F]{6}", b["color"]):
             problems.append(f"{name}: color '{b['color']}' is not like #1a2b3c")
         if b["ol_key"] and not re.fullmatch(r"OL\d+W", b["ol_key"]):
@@ -218,7 +221,7 @@ def entry(b, m):
         "title": b["title"],
         "author": b["author"],
         "year": int(b["year"]) if b["year"] else m.get("year"),
-        "pages": m.get("pages"),
+        "pages": int(b["pages"]) if b.get("pages") else m.get("pages"),
         "subject": b["subject"] or subject_from(m.get("lcc", [])) or "Other",
         "fiction": yes_no.get(b["fiction"].lower()),
         "read": yes_no.get(b["read"].lower()),
@@ -300,8 +303,8 @@ def main():
         if s in ("doubtful", "not found") or missing:
             print(f"  #{b['id']} {b['title']}: {s}" + (f", no {', '.join(missing)}" if missing else ""))
     twice = Counter(x["key"] for x in entries if x["key"])
-    for x in entries:
-        if twice.get(x["key"], 0) > 1:
+    for b, x in zip(books, entries):
+        if twice.get(x["key"], 0) > 1 and not b["ol_key"]:   # volumes can share one, if pinned
             print(f"  #{x['id']} {x['title']}: same Open Library book as another row")
     print(f"Review page: {REVIEW}")
     if not args.no_push:

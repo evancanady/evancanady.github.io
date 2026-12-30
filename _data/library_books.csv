@@ -1,4 +1,4 @@
-id,title,author,fiction,read,note,subject,year,color,photo,ol_key,cover_id
+id,title,author,fiction,read,note,subject,year,color,photo,ol_key,cover_id,pages
 1,How to Read a Book,"Mortimer J. Adler, Charles Van Doren",no,,,,,#b5762a,IMG_1122,,10096208
 2,Voices from Chernobyl,Svetlana Alexievich,no,,,History & biography,,#d9cfc6,IMG_1122,OL1725867W,
 3,Rules for Radicals,Saul D. Alinsky,no,,,,,#e2d6cd,IMG_1122,,
@@ -112,7 +112,7 @@ id,title,author,fiction,read,note,subject,year,color,photo,ol_key,cover_id
 111,The Principles of Political Economy and Taxation,David Ricardo,no,,,Economics & business,1817,#6b6a70,IMG_1128,,
 112,Winning Through Intimidation,Robert J. Ringer,no,,,,,#16181a,IMG_1128,,
 113,The Social Contract,Jean-Jacques Rousseau,no,,,Society & politics,1762,#1a1715,IMG_1128,,
-114,The Order of Time,Carlo Rovelli,no,,,,,#2b2b33,IMG_1128,,
+114,The Order of Time,Carlo Rovelli,no,,,,2017,#2b2b33,IMG_1128,OL17870579W,10050559,
 115,Forty Ways to Look at Winston Churchill,Gretchen Rubin,no,,,,,#e4e2d3,IMG_1128,,
 116,The Art of Strategy,"Avinash K. Dixit, Barry J. Nalebuff",no,,,,,#e8dfd9,IMG_1129,,
 117,How to Solve It,G. Polya,no,,,,1945,#2a2530,IMG_1129,,
@@ -124,7 +124,7 @@ id,title,author,fiction,read,note,subject,year,color,photo,ol_key,cover_id
 123,A Long Way Gone,Ishmael Beah,no,,,,,#7f9a2c,IMG_1129,,
 124,The Greatest Beer Run Ever,"John ""Chick"" Donohue, J. T. Molloy",no,,,History & biography,,#1c2230,IMG_1129,,
 125,The Guns at Last Light,Rick Atkinson,no,,,,,#d3dbe4,IMG_1129,,
-126,When We Cease to Understand the World,Benjamín Labatut,yes,,,,2020,#dcb56a,IMG_1129,,
+126,When We Cease to Understand the World,Benjamín Labatut,yes,,,,2020,#dcb56a,IMG_1129,OL28769111W,14827592,
 127,Basic Writings of Kant,Immanuel Kant,no,,,,1781,#3a8fb0,IMG_1129,,
 128,Lost in the Cosmos,Walker Percy,no,,,Philosophy,,#1a1214,IMG_1130,,
 129,Superforecasting,"Philip E. Tetlock, Dan Gardner",no,,,Psychology,,#231d1f,IMG_1130,,
@@ -239,11 +239,11 @@ id,title,author,fiction,read,note,subject,year,color,photo,ol_key,cover_id
 238,The Count of Monte Cristo,Alexandre Dumas,yes,,,Language & literature,1844,#2b2c33,IMG_1138,,15456851
 239,"The Complete Short Stories, Volume One: 1944–1953",Roald Dahl,yes,,,Language & literature,2013,#c3ccd2,IMG_1138,OL21059172W,
 240,A Short Stay in Hell,Steven L. Peck,yes,,,,,#d8341f,IMG_1138,,
-241,I Will Bear Witness 1933–1941,Victor Klemperer,no,,,,1995,#6d2226,IMG_1138,,
+241,I Will Bear Witness 1933–1941,Victor Klemperer,no,,,,1995,#6d2226,IMG_1138,OL801444W,230075,544
 242,The River of Consciousness,Oliver Sacks,no,,,,,#d9dcea,IMG_1138,,
 243,The Mind's Eye,Oliver Sacks,no,,,Psychology,,#2f9a94,IMG_1138,,
 244,Provinces of Night,William Gay,yes,,,,,#23252b,IMG_1138,,
-245,I Will Bear Witness 1942–1945,Victor Klemperer,no,,,,1995,#1f5660,IMG_1138,,
+245,I Will Bear Witness 1942–1945,Victor Klemperer,no,,,,1995,#1f5660,IMG_1138,OL801444W,230319,556
 246,Norwood,Charles Portis,yes,,,,,#e4ebe8,IMG_1138,,
 247,No Country for Old Men,Cormac McCarthy,yes,,,,2005,#6a5575,IMG_1138,,
 248,Last Orders,Graham Swift,yes,,,,,#d9b98a,IMG_1138,,
@@ -260,9 +260,9 @@ id,title,author,fiction,read,note,subject,year,color,photo,ol_key,cover_id
 259,Travels with Charley in Search of America,John Steinbeck,no,,,Language & literature,1962,#1d1c20,IMG_1139,,
 260,Critical Thinking,Jonathan Haber,no,,,Philosophy,,#4a4d52,IMG_1139,,
 261,Poetry Is Not a Luxury,,yes,,,,,#7cc4b4,IMG_1139,OL42404630W,
-262,Collected Essays,James Baldwin,no,,,Language & literature,1998,#1a1715,IMG_1139,,
+262,Collected Essays,James Baldwin,no,,,Language & literature,1998,#1a1715,IMG_1139,OL228709W,929368,869
 263,The Book of My Lives,Aleksandar Hemon,no,,,,,#6b6560,IMG_1139,,
-264,A Confession and Other Religious Writings,Leo Tolstoy,no,,,Religion,1882,#23262c,IMG_1139,,
+264,A Confession and Other Religious Writings,Leo Tolstoy,no,,,Religion,1882,#23262c,IMG_1139,OL457378W,104027,
 265,Ralph Waldo Emerson Collection,Ralph Waldo Emerson,no,,,Philosophy,1841,#3d3a2e,IMG_1139,,
 266,A Clockwork Orange,Anthony Burgess,yes,,,,,#1c1f26,IMG_1139,,
 267,Fight Club,Chuck Palahniuk,yes,,,,,#1a1718,IMG_1139,,
